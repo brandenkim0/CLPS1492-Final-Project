@@ -13,3 +13,7 @@ Focus is on proper implementation and initial testing of the continuous waveform
 Xcal implementation into network. Changed the learning rule from snapshot-based plus-minus phase error calculation to xcal. 
  - We swept Mtau values for xcal and found that optimal Mtau values massively reduce the performance difference between the discrete and continuous theta models.
  - results can be found in ch7/hip/results/xcal
+
+11/26/2026 - Lorine 
+- Added theta noise to the CA1 gate (ECin → CA1 and CA3 → CA1). On each AC training trial, the gate is shifted randomly by up to ±ThetaJitterCA1 steps of the 100-step cycle. The DG gate and learning snapshots stay fixed, and AB training and testing - no noise is out.
+- Sweep  noise levels 0, 10, 25, and 50, 10 runs then 100 runs each, for the continuous and discrete models. Measured AB retention, AC learning, 
