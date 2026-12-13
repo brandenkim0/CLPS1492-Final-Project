@@ -196,6 +196,10 @@ type Config struct {
 	// > 0 = tanh-sharpened cosine (approaches discrete as k grows).
 	ThetaKCA1 float32 `default:"-1"`
 
+	// ThetaJitterCA1 is the maximum random CA1 theta phase shift per AC training trial, in cycles.
+	// Only affects the cosine gate (ThetaKCA1 >= 0): discrete theta ignores the shift.
+	ThetaJitterCA1 float32 `default:"0" min:"0"`
+
 	// ThetaKDG is the sharpness of the DG -> CA3 gate's rising edge
 	// (same convention as ThetaKCA1).
 	ThetaKDG float32 `default:"-1"`
@@ -292,6 +296,9 @@ type Sim struct {
 
 	// netview update parameters
 	ViewUpdate netview.ViewUpdate `display:"add-fields"`
+
+	// the current trial's theta phase shift for CA1 (set in ApplyInputs)
+	thetaCA1Shift float32 `display:"-"`
 
 	// manages all the gui elements
 	GUI egui.GUI `display:"-"`
@@ -497,14 +504,16 @@ func (ss *Sim) InitRandSeed(run int) {
 // k < 0 gives the original discrete switches (EC on for cycles 0-24 and
 // 75-99), k == 0 a pure cosine, and k > 0 the tanh-sharpened cosine
 // tanh(k cos)/tanh(k), which converges pointwise to the discrete switch.
-func thetaEC(cycle int, k float32) float32 {
+// phaseShift delays the cosine gate by that many cycles (theta jitter); the
+// discrete switch (k < 0) ignores it.
+func thetaEC(cycle int, k, phaseShift float32) float32 {
 	if k < 0 {
 		if cycle < 25 || cycle >= 75 {
 			return 1
 		}
 		return 0
 	}
-	x := math32.Cos(2 * math32.Pi * float32(cycle) / 100)
+	x := math32.Cos(2 * math32.Pi * (float32(cycle) - phaseShift) / 100)
 	if k > 0 {
 		x = math32.Tanh(k*x) / math32.Tanh(k)
 	}
@@ -518,7 +527,7 @@ func thetaDG(cycle int, k float32) float32 {
 	if cycle >= 50 {
 		return 1
 	}
-	return 1 - thetaEC(cycle, k)
+	return 1 - thetaEC(cycle, k, 0)
 }
 
 // ConfigLoopsHipContinuous configures the hippocampal theta rhythm with
@@ -543,7 +552,7 @@ func (ss *Sim) ConfigLoopsHipContinuous(ls *looper.Stacks) {
 
 	// Runs at the start of every cycle, before net.Cycle (ctx.Cycle = 0..99).
 	thetaUpdate := func() bool {
-		ec := thetaEC(ctx.Cycle, ss.Config.ThetaKCA1)
+		ec := thetaEC(ctx.Cycle, ss.Config.ThetaKCA1, ss.thetaCA1Shift)
 		dgMax := dgPjScale
 		if ctx.Mode == etime.Test {
 			dgMax = 1 // weaker DG during testing, as in the original
@@ -717,8 +726,11 @@ func (ss *Sim) ConfigPatternLog(ls *looper.Stacks) {
 
 	ss.logPatterns = func(checkpoint string) {
 		restore := ss.saveNetState()
+		shift := ss.thetaCA1Shift
+		ss.thetaCA1Shift = 0 // probes use the unjittered theta gate
 		clear(data)
 		pls.ResetAndRun(etime.Test)
+		ss.thetaCA1Shift = shift
 		restore()
 
 		names := map[string][]string{}
@@ -923,6 +935,17 @@ func (ss *Sim) ApplyInputs() {
 	ev.Step()
 	// note: must save env state for logging / stats due to data parallel re-use of same env
 	ss.Stats.SetString("TrialName", ev.TrialName.Cur)
+	// theta jitter: random CA1 phase shift on AC training trials. No random
+	// number is drawn when jitter is off, so jitter 0 leaves the random
+	// sequence (and results) unchanged.
+	ss.thetaCA1Shift = 0
+	if ctx.Mode == etime.Train &&
+		strings.Contains(strings.ToLower(ev.TrialName.Cur), "ac") {
+		maxShift := ss.Config.ThetaJitterCA1
+		if maxShift > 0 {
+			ss.thetaCA1Shift = (2*rand.Float32() - 1) * maxShift
+		}
+	}
 	for _, lnm := range lays {
 		ly := ss.Net.LayerByName(lnm)
 		pats := ev.State(ly.Name)
