@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="960" height="410" fill="#fcfcfb"/>
+<text x="20.0" y="30.0" font-size="19" fill="#1f1f1d" text-anchor="start" font-weight="600" >CA3 separation score at Switch and End (n = 100 runs, mean and 95% CI)</text>
+<text x="20.0" y="52.0" font-size="12.5" fill="#5f5e5a" text-anchor="start" font-weight="400" >Separation = same-A − baseline, so higher = AB and AC LESS separated. 0 = baseline; below 0 = repulsion (H2).</text>
+<text x="20.0" y="70.0" font-size="12.5" fill="#5f5e5a" text-anchor="start" font-weight="400" >Pearson correlation, mean activity over cycles 25–74. Snapshot (25, 25) was only run with discrete theta.</text>
+<circle cx="26.0" cy="90.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title></title></circle>
+<text x="38.0" y="94.0" font-size="12.5" fill="#1f1f1d" text-anchor="start" font-weight="400" >Both gates discrete</text>
+<polygon points="196.0,84.4 201.6,94.5 190.4,94.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title></title></polygon>
+<text x="208.0" y="94.0" font-size="12.5" fill="#1f1f1d" text-anchor="start" font-weight="400" >Both gates cosine</text>
+<text x="155.0" y="124.0" font-size="14" fill="#1f1f1d" text-anchor="start" font-weight="600" >Switch (before AC training)</text>
+<line x1="196.1" y1="134.0" x2="196.1" y2="338.0" stroke="#9a988f" stroke-width="1" />
+<text x="196.1" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.0</text>
+<line x1="278.3" y1="134.0" x2="278.3" y2="338.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="278.3" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.1</text>
+<line x1="360.6" y1="134.0" x2="360.6" y2="338.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="360.6" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.2</text>
+<line x1="442.8" y1="134.0" x2="442.8" y2="338.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="442.8" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.3</text>
+<line x1="525.0" y1="134.0" x2="525.0" y2="338.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="525.0" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.4</text>
+<text x="145.0" y="155.0" font-size="12" fill="#1f1f1d" text-anchor="end" font-weight="400" >Snapshot (25, 75)</text>
+<line x1="365.7" y1="145.0" x2="376.8" y2="145.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="371.2" cy="145.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, CA3 switch: 0.213 [0.206, 0.220]</title></circle>
+<line x1="310.0" y1="157.0" x2="320.1" y2="157.0" stroke="#eda100" stroke-width="2" />
+<polygon points="315.0,151.4 320.7,161.5 309.4,161.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, CA3 switch: 0.145 [0.139, 0.151]</title></polygon>
+<text x="145.0" y="189.0" font-size="12" fill="#1f1f1d" text-anchor="end" font-weight="400" >Snapshot (25, 25)</text>
+<line x1="375.2" y1="185.0" x2="387.4" y2="185.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="381.3" cy="185.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, CA3 switch: 0.225 [0.218, 0.233]</title></circle>
+<text x="145.0" y="223.0" font-size="12" fill="#1f1f1d" text-anchor="end" font-weight="400" >XCal MTau 60</text>
+<line x1="448.6" y1="213.0" x2="467.9" y2="213.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="458.2" cy="213.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, CA3 switch: 0.319 [0.307, 0.331]</title></circle>
+<line x1="469.4" y1="225.0" x2="490.6" y2="225.0" stroke="#eda100" stroke-width="2" />
+<polygon points="480.0,219.4 485.6,229.5 474.4,229.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, CA3 switch: 0.345 [0.332, 0.358]</title></polygon>
+<text x="145.0" y="257.0" font-size="12" fill="#1f1f1d" text-anchor="end" font-weight="400" >Snapshot (38, 38)</text>
+<line x1="293.5" y1="247.0" x2="303.3" y2="247.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="298.4" cy="247.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, CA3 switch: 0.124 [0.118, 0.130]</title></circle>
+<line x1="296.9" y1="259.0" x2="305.9" y2="259.0" stroke="#eda100" stroke-width="2" />
+<polygon points="301.4,253.4 307.0,263.5 295.8,263.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, CA3 switch: 0.128 [0.123, 0.134]</title></polygon>
+<text x="145.0" y="291.0" font-size="12" fill="#1f1f1d" text-anchor="end" font-weight="400" >XCal MTau 40</text>
+<line x1="404.4" y1="281.0" x2="421.6" y2="281.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="413.0" cy="281.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, CA3 switch: 0.264 [0.253, 0.274]</title></circle>
+<line x1="416.3" y1="293.0" x2="432.0" y2="293.0" stroke="#eda100" stroke-width="2" />
+<polygon points="424.1,287.4 429.8,297.5 418.5,297.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, CA3 switch: 0.277 [0.268, 0.287]</title></polygon>
+<text x="145.0" y="325.0" font-size="12" fill="#1f1f1d" text-anchor="end" font-weight="400" >Snapshot (58, 58)</text>
+<line x1="294.4" y1="315.0" x2="303.5" y2="315.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="298.9" cy="315.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, CA3 switch: 0.125 [0.120, 0.131]</title></circle>
+<line x1="299.4" y1="327.0" x2="307.7" y2="327.0" stroke="#eda100" stroke-width="2" />
+<polygon points="303.6,321.4 309.2,331.5 297.9,331.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, CA3 switch: 0.131 [0.126, 0.136]</title></polygon>
+<text x="560.0" y="124.0" font-size="14" fill="#1f1f1d" text-anchor="start" font-weight="600" >End (after AC training)</text>
+<line x1="601.1" y1="134.0" x2="601.1" y2="338.0" stroke="#9a988f" stroke-width="1" />
+<text x="601.1" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.0</text>
+<line x1="683.3" y1="134.0" x2="683.3" y2="338.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="683.3" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.1</text>
+<line x1="765.6" y1="134.0" x2="765.6" y2="338.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="765.6" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.2</text>
+<line x1="847.8" y1="134.0" x2="847.8" y2="338.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="847.8" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.3</text>
+<line x1="930.0" y1="134.0" x2="930.0" y2="338.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="930.0" y="354.0" font-size="11" fill="#5f5e5a" text-anchor="middle" font-weight="400" >0.4</text>
+<line x1="728.0" y1="145.0" x2="736.0" y2="145.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="732.0" cy="145.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, CA3 end: 0.159 [0.154, 0.164]</title></circle>
+<line x1="702.8" y1="157.0" x2="710.9" y2="157.0" stroke="#eda100" stroke-width="2" />
+<polygon points="706.9,151.4 712.5,161.5 701.2,161.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, CA3 end: 0.129 [0.124, 0.134]</title></polygon>
+<line x1="723.7" y1="185.0" x2="731.3" y2="185.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="727.5" cy="185.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, CA3 end: 0.154 [0.149, 0.158]</title></circle>
+<line x1="834.9" y1="213.0" x2="848.4" y2="213.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="841.6" cy="213.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, CA3 end: 0.293 [0.284, 0.301]</title></circle>
+<line x1="844.2" y1="225.0" x2="859.7" y2="225.0" stroke="#eda100" stroke-width="2" />
+<polygon points="851.9,219.4 857.6,229.5 846.3,229.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, CA3 end: 0.305 [0.296, 0.314]</title></polygon>
+<line x1="693.4" y1="247.0" x2="701.0" y2="247.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="697.2" cy="247.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, CA3 end: 0.117 [0.112, 0.121]</title></circle>
+<line x1="693.1" y1="259.0" x2="701.0" y2="259.0" stroke="#eda100" stroke-width="2" />
+<polygon points="697.1,253.4 702.7,263.5 691.4,263.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, CA3 end: 0.117 [0.112, 0.121]</title></polygon>
+<line x1="787.1" y1="281.0" x2="798.5" y2="281.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="792.8" cy="281.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, CA3 end: 0.233 [0.226, 0.240]</title></circle>
+<line x1="797.6" y1="293.0" x2="810.6" y2="293.0" stroke="#eda100" stroke-width="2" />
+<polygon points="804.1,287.4 809.8,297.5 798.5,297.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, CA3 end: 0.247 [0.239, 0.255]</title></polygon>
+<line x1="695.4" y1="315.0" x2="702.6" y2="315.0" stroke="#2a78d6" stroke-width="2" />
+<circle cx="699.0" cy="315.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, CA3 end: 0.119 [0.115, 0.123]</title></circle>
+<line x1="698.9" y1="327.0" x2="705.9" y2="327.0" stroke="#eda100" stroke-width="2" />
+<polygon points="702.4,321.4 708.0,331.5 696.8,331.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, CA3 end: 0.123 [0.119, 0.127]</title></polygon>
+<text x="543.0" y="376.0" font-size="12" fill="#5f5e5a" text-anchor="middle" font-weight="400" >separation score (same-A − baseline)</text>
+</svg>

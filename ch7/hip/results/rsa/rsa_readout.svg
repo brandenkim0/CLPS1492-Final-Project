@@ -1,0 +1,578 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="750" viewBox="0 0 1300 750" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1300" height="750" fill="#fcfcfb"/>
+<text x="20.0" y="30.0" font-size="19" fill="#1f1f1d" text-anchor="start" font-weight="600" >CA3 separation score by readout cycle (n = 100 runs, mean and 95% CI)</text>
+<text x="20.0" y="52.0" font-size="12.5" fill="#5f5e5a" text-anchor="start" font-weight="400" >Separation = same-A − baseline, so higher = AB and AC LESS separated. 0 = baseline; below 0 = repulsion (H2).</text>
+<text x="20.0" y="70.0" font-size="12.5" fill="#5f5e5a" text-anchor="start" font-weight="400" >Pearson correlation. “mean” is the mean activity over cycles 25–74 (headline readout). Bottom row: below 0 = AB and AC became more separated.</text>
+<circle cx="26.0" cy="90.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title></title></circle>
+<text x="38.0" y="94.0" font-size="12.5" fill="#1f1f1d" text-anchor="start" font-weight="400" >Both gates discrete</text>
+<polygon points="196.0,84.4 201.6,94.5 190.4,94.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title></title></polygon>
+<text x="208.0" y="94.0" font-size="12.5" fill="#1f1f1d" text-anchor="start" font-weight="400" >Both gates cosine</text>
+<text x="85.0" y="124.0" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="600" >Snapshot (25, 75)</text>
+<line x1="85.0" y1="286.0" x2="250.0" y2="286.0" stroke="#9a988f" stroke-width="1" />
+<text x="77.0" y="290.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0</text>
+<line x1="85.0" y1="248.5" x2="250.0" y2="248.5" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="252.5" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.10</text>
+<line x1="85.0" y1="211.0" x2="250.0" y2="211.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="215.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.20</text>
+<line x1="85.0" y1="173.5" x2="250.0" y2="173.5" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="177.5" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.30</text>
+<line x1="85.0" y1="136.0" x2="250.0" y2="136.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="140.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.40</text>
+<text x="0.0" y="0.0" font-size="13" fill="#1f1f1d" text-anchor="middle" font-weight="600" transform="translate(33,211.0) rotate(-90)">Switch</text>
+<text x="105.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="132.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="158.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="184.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="236.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="103.5,206.2 130.0,216.8 156.5,207.2 182.0,205.7"/>
+<line x1="103.5" y1="207.9" x2="103.5" y2="204.4" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="103.5" cy="206.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, Switch, readout 25: 0.213 [0.208, 0.218]</title></circle>
+<line x1="130.0" y1="219.4" x2="130.0" y2="214.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="130.0" cy="216.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, Switch, readout 50: 0.184 [0.177, 0.191]</title></circle>
+<line x1="156.5" y1="210.2" x2="156.5" y2="204.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="156.5" cy="207.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, Switch, readout 75: 0.210 [0.202, 0.218]</title></circle>
+<line x1="182.0" y1="208.9" x2="182.0" y2="202.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="182.0" cy="205.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, Switch, readout 99: 0.214 [0.206, 0.223]</title></circle>
+<line x1="234.0" y1="208.7" x2="234.0" y2="203.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="234.0" cy="206.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, Switch, readout mean25-74: 0.213 [0.206, 0.220]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="107.5,238.9 134.0,238.1 160.5,234.0 186.0,233.1"/>
+<line x1="107.5" y1="240.5" x2="107.5" y2="237.2" stroke="#eda100" stroke-width="1.5" />
+<polygon points="107.5,233.9 112.5,242.9 102.5,242.9" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, Switch, readout 25: 0.126 [0.121, 0.130]</title></polygon>
+<line x1="134.0" y1="240.2" x2="134.0" y2="235.9" stroke="#eda100" stroke-width="1.5" />
+<polygon points="134.0,233.1 139.0,242.1 129.0,242.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, Switch, readout 50: 0.128 [0.122, 0.134]</title></polygon>
+<line x1="160.5" y1="236.9" x2="160.5" y2="231.1" stroke="#eda100" stroke-width="1.5" />
+<polygon points="160.5,229.0 165.5,238.0 155.5,238.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, Switch, readout 75: 0.139 [0.131, 0.147]</title></polygon>
+<line x1="186.0" y1="236.1" x2="186.0" y2="230.1" stroke="#eda100" stroke-width="1.5" />
+<polygon points="186.0,228.1 191.0,237.1 181.0,237.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, Switch, readout 99: 0.141 [0.133, 0.149]</title></polygon>
+<line x1="238.0" y1="234.1" x2="238.0" y2="229.5" stroke="#eda100" stroke-width="1.5" />
+<polygon points="238.0,226.8 243.0,235.8 233.0,235.8" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, Switch, readout mean25-74: 0.145 [0.139, 0.151]</title></polygon>
+<text x="285.0" y="124.0" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="600" >Snapshot (25, 25)</text>
+<line x1="285.0" y1="286.0" x2="450.0" y2="286.0" stroke="#9a988f" stroke-width="1" />
+<line x1="285.0" y1="248.5" x2="450.0" y2="248.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="211.0" x2="450.0" y2="211.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="173.5" x2="450.0" y2="173.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="136.0" x2="450.0" y2="136.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="305.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="332.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="358.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="384.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="436.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="303.5,205.9 330.0,208.8 356.5,201.8 382.0,201.8"/>
+<line x1="303.5" y1="207.6" x2="303.5" y2="204.3" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="303.5" cy="205.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, Switch, readout 25: 0.214 [0.209, 0.218]</title></circle>
+<line x1="330.0" y1="211.6" x2="330.0" y2="206.0" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="330.0" cy="208.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, Switch, readout 50: 0.206 [0.198, 0.213]</title></circle>
+<line x1="356.5" y1="205.3" x2="356.5" y2="198.4" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="356.5" cy="201.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, Switch, readout 75: 0.225 [0.215, 0.234]</title></circle>
+<line x1="382.0" y1="205.3" x2="382.0" y2="198.4" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="382.0" cy="201.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, Switch, readout 99: 0.224 [0.215, 0.234]</title></circle>
+<line x1="434.0" y1="204.3" x2="434.0" y2="198.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="434.0" cy="201.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, Switch, readout mean25-74: 0.225 [0.218, 0.233]</title></circle>
+<text x="485.0" y="124.0" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="600" >XCal MTau 60</text>
+<line x1="485.0" y1="286.0" x2="650.0" y2="286.0" stroke="#9a988f" stroke-width="1" />
+<line x1="485.0" y1="248.5" x2="650.0" y2="248.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="211.0" x2="650.0" y2="211.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="173.5" x2="650.0" y2="173.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="136.0" x2="650.0" y2="136.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="505.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="532.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="558.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="584.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="636.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="503.5,204.4 530.0,179.0 556.5,165.3 582.0,164.3"/>
+<line x1="503.5" y1="206.8" x2="503.5" y2="202.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="503.5" cy="204.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, Switch, readout 25: 0.218 [0.211, 0.224]</title></circle>
+<line x1="530.0" y1="183.4" x2="530.0" y2="174.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="530.0" cy="179.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, Switch, readout 50: 0.285 [0.274, 0.297]</title></circle>
+<line x1="556.5" y1="170.7" x2="556.5" y2="159.8" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="556.5" cy="165.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, Switch, readout 75: 0.322 [0.307, 0.337]</title></circle>
+<line x1="582.0" y1="169.9" x2="582.0" y2="158.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="582.0" cy="164.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, Switch, readout 99: 0.325 [0.310, 0.339]</title></circle>
+<line x1="634.0" y1="170.9" x2="634.0" y2="162.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="634.0" cy="166.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, Switch, readout mean25-74: 0.319 [0.307, 0.331]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="507.5,194.6 534.0,162.5 560.5,155.5 586.0,155.9"/>
+<line x1="507.5" y1="197.2" x2="507.5" y2="191.9" stroke="#eda100" stroke-width="1.5" />
+<polygon points="507.5,189.6 512.5,198.6 502.5,198.6" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, Switch, readout 25: 0.244 [0.237, 0.251]</title></polygon>
+<line x1="534.0" y1="167.6" x2="534.0" y2="157.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="534.0,157.5 539.0,166.5 529.0,166.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, Switch, readout 50: 0.329 [0.316, 0.343]</title></polygon>
+<line x1="560.5" y1="161.2" x2="560.5" y2="149.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="560.5,150.5 565.5,159.5 555.5,159.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, Switch, readout 75: 0.348 [0.333, 0.363]</title></polygon>
+<line x1="586.0" y1="161.6" x2="586.0" y2="150.2" stroke="#eda100" stroke-width="1.5" />
+<polygon points="586.0,150.9 591.0,159.9 581.0,159.9" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, Switch, readout 99: 0.347 [0.332, 0.362]</title></polygon>
+<line x1="638.0" y1="161.4" x2="638.0" y2="151.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="638.0,151.5 643.0,160.5 633.0,160.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, Switch, readout mean25-74: 0.345 [0.332, 0.358]</title></polygon>
+<text x="685.0" y="124.0" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="600" >Snapshot (38, 38)</text>
+<line x1="685.0" y1="286.0" x2="850.0" y2="286.0" stroke="#9a988f" stroke-width="1" />
+<line x1="685.0" y1="248.5" x2="850.0" y2="248.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="211.0" x2="850.0" y2="211.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="173.5" x2="850.0" y2="173.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="136.0" x2="850.0" y2="136.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="705.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="732.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="758.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="784.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="836.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="703.5,228.5 730.0,247.5 756.5,241.5 782.0,240.4"/>
+<line x1="703.5" y1="229.9" x2="703.5" y2="227.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="703.5" cy="228.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, Switch, readout 25: 0.153 [0.149, 0.157]</title></circle>
+<line x1="730.0" y1="249.6" x2="730.0" y2="245.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="730.0" cy="247.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, Switch, readout 50: 0.103 [0.097, 0.108]</title></circle>
+<line x1="756.5" y1="244.2" x2="756.5" y2="238.9" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="756.5" cy="241.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, Switch, readout 75: 0.119 [0.112, 0.126]</title></circle>
+<line x1="782.0" y1="243.2" x2="782.0" y2="237.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="782.0" cy="240.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, Switch, readout 99: 0.122 [0.114, 0.129]</title></circle>
+<line x1="834.0" y1="241.6" x2="834.0" y2="237.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="834.0" cy="239.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, Switch, readout mean25-74: 0.124 [0.118, 0.130]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="707.5,241.1 734.0,244.0 760.5,240.9 786.0,240.6"/>
+<line x1="707.5" y1="242.6" x2="707.5" y2="239.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="707.5,236.1 712.5,245.1 702.5,245.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, Switch, readout 25: 0.120 [0.116, 0.124]</title></polygon>
+<line x1="734.0" y1="246.0" x2="734.0" y2="242.0" stroke="#eda100" stroke-width="1.5" />
+<polygon points="734.0,239.0 739.0,248.0 729.0,248.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, Switch, readout 50: 0.112 [0.107, 0.117]</title></polygon>
+<line x1="760.5" y1="243.3" x2="760.5" y2="238.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="760.5,235.9 765.5,244.9 755.5,244.9" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, Switch, readout 75: 0.120 [0.114, 0.127]</title></polygon>
+<line x1="786.0" y1="243.2" x2="786.0" y2="237.9" stroke="#eda100" stroke-width="1.5" />
+<polygon points="786.0,235.6 791.0,244.6 781.0,244.6" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, Switch, readout 99: 0.121 [0.114, 0.128]</title></polygon>
+<line x1="838.0" y1="240.0" x2="838.0" y2="235.9" stroke="#eda100" stroke-width="1.5" />
+<polygon points="838.0,233.0 843.0,242.0 833.0,242.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, Switch, readout mean25-74: 0.128 [0.123, 0.134]</title></polygon>
+<text x="885.0" y="124.0" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="600" >XCal MTau 40</text>
+<line x1="885.0" y1="286.0" x2="1050.0" y2="286.0" stroke="#9a988f" stroke-width="1" />
+<line x1="885.0" y1="248.5" x2="1050.0" y2="248.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="211.0" x2="1050.0" y2="211.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="173.5" x2="1050.0" y2="173.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="136.0" x2="1050.0" y2="136.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="905.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="932.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="958.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="984.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="1036.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="903.5,218.6 930.0,197.8 956.5,188.6 982.0,187.6"/>
+<line x1="903.5" y1="220.3" x2="903.5" y2="216.9" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="903.5" cy="218.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, Switch, readout 25: 0.180 [0.175, 0.184]</title></circle>
+<line x1="930.0" y1="201.6" x2="930.0" y2="194.0" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="930.0" cy="197.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, Switch, readout 50: 0.235 [0.225, 0.245]</title></circle>
+<line x1="956.5" y1="193.5" x2="956.5" y2="183.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="956.5" cy="188.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, Switch, readout 75: 0.260 [0.247, 0.273]</title></circle>
+<line x1="982.0" y1="192.5" x2="982.0" y2="182.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="982.0" cy="187.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, Switch, readout 99: 0.263 [0.249, 0.276]</title></circle>
+<line x1="1034.0" y1="191.0" x2="1034.0" y2="183.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1034.0" cy="187.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, Switch, readout mean25-74: 0.264 [0.253, 0.274]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="907.5,210.3 934.0,188.9 960.5,184.8 986.0,184.5"/>
+<line x1="907.5" y1="212.5" x2="907.5" y2="208.2" stroke="#eda100" stroke-width="1.5" />
+<polygon points="907.5,205.3 912.5,214.3 902.5,214.3" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, Switch, readout 25: 0.202 [0.196, 0.208]</title></polygon>
+<line x1="934.0" y1="192.6" x2="934.0" y2="185.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="934.0,183.9 939.0,192.9 929.0,192.9" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, Switch, readout 50: 0.259 [0.249, 0.269]</title></polygon>
+<line x1="960.5" y1="189.0" x2="960.5" y2="180.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="960.5,179.8 965.5,188.8 955.5,188.8" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, Switch, readout 75: 0.270 [0.259, 0.281]</title></polygon>
+<line x1="986.0" y1="188.7" x2="986.0" y2="180.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="986.0,179.5 991.0,188.5 981.0,188.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, Switch, readout 99: 0.271 [0.260, 0.282]</title></polygon>
+<line x1="1038.0" y1="185.6" x2="1038.0" y2="178.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1038.0,177.0 1043.0,186.0 1033.0,186.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, Switch, readout mean25-74: 0.277 [0.268, 0.287]</title></polygon>
+<text x="1085.0" y="124.0" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="600" >Snapshot (58, 58)</text>
+<line x1="1085.0" y1="286.0" x2="1250.0" y2="286.0" stroke="#9a988f" stroke-width="1" />
+<line x1="1085.0" y1="248.5" x2="1250.0" y2="248.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="211.0" x2="1250.0" y2="211.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="173.5" x2="1250.0" y2="173.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="136.0" x2="1250.0" y2="136.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="1105.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="1132.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="1158.5" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="1184.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="1236.0" y="301.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="1103.5,228.5 1130.0,247.7 1156.5,241.9 1182.0,241.3"/>
+<line x1="1103.5" y1="229.9" x2="1103.5" y2="227.0" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1103.5" cy="228.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, Switch, readout 25: 0.153 [0.149, 0.157]</title></circle>
+<line x1="1130.0" y1="249.8" x2="1130.0" y2="245.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1130.0" cy="247.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, Switch, readout 50: 0.102 [0.097, 0.108]</title></circle>
+<line x1="1156.5" y1="244.4" x2="1156.5" y2="239.4" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1156.5" cy="241.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, Switch, readout 75: 0.118 [0.111, 0.124]</title></circle>
+<line x1="1182.0" y1="244.0" x2="1182.0" y2="238.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1182.0" cy="241.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, Switch, readout 99: 0.119 [0.112, 0.127]</title></circle>
+<line x1="1234.0" y1="241.2" x2="1234.0" y2="237.0" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1234.0" cy="239.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, Switch, readout mean25-74: 0.125 [0.120, 0.131]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="1107.5,238.1 1134.0,244.4 1160.5,240.0 1186.0,239.3"/>
+<line x1="1107.5" y1="239.5" x2="1107.5" y2="236.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1107.5,233.1 1112.5,242.1 1102.5,242.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, Switch, readout 25: 0.128 [0.124, 0.132]</title></polygon>
+<line x1="1134.0" y1="246.4" x2="1134.0" y2="242.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1134.0,239.4 1139.0,248.4 1129.0,248.4" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, Switch, readout 50: 0.111 [0.106, 0.116]</title></polygon>
+<line x1="1160.5" y1="242.2" x2="1160.5" y2="237.8" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1160.5,235.0 1165.5,244.0 1155.5,244.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, Switch, readout 75: 0.123 [0.117, 0.129]</title></polygon>
+<line x1="1186.0" y1="241.6" x2="1186.0" y2="237.1" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1186.0,234.3 1191.0,243.3 1181.0,243.3" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, Switch, readout 99: 0.124 [0.118, 0.130]</title></polygon>
+<line x1="1238.0" y1="238.9" x2="1238.0" y2="235.1" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1238.0,232.0 1243.0,241.0 1233.0,241.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, Switch, readout mean25-74: 0.131 [0.126, 0.136]</title></polygon>
+<line x1="85.0" y1="482.0" x2="250.0" y2="482.0" stroke="#9a988f" stroke-width="1" />
+<text x="77.0" y="486.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0</text>
+<line x1="85.0" y1="444.5" x2="250.0" y2="444.5" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="448.5" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.10</text>
+<line x1="85.0" y1="407.0" x2="250.0" y2="407.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="411.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.20</text>
+<line x1="85.0" y1="369.5" x2="250.0" y2="369.5" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="373.5" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.30</text>
+<line x1="85.0" y1="332.0" x2="250.0" y2="332.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="336.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.40</text>
+<text x="0.0" y="0.0" font-size="13" fill="#1f1f1d" text-anchor="middle" font-weight="600" transform="translate(33,407.0) rotate(-90)">End</text>
+<text x="105.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="132.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="158.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="184.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="236.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="103.5,409.3 130.0,428.5 156.5,431.5 182.0,431.7"/>
+<line x1="103.5" y1="411.0" x2="103.5" y2="407.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="103.5" cy="409.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End, readout 25: 0.194 [0.189, 0.198]</title></circle>
+<line x1="130.0" y1="430.2" x2="130.0" y2="426.8" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="130.0" cy="428.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End, readout 50: 0.143 [0.138, 0.147]</title></circle>
+<line x1="156.5" y1="433.5" x2="156.5" y2="429.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="156.5" cy="431.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End, readout 75: 0.135 [0.129, 0.140]</title></circle>
+<line x1="182.0" y1="433.7" x2="182.0" y2="429.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="182.0" cy="431.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End, readout 99: 0.134 [0.129, 0.139]</title></circle>
+<line x1="234.0" y1="424.1" x2="234.0" y2="420.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="234.0" cy="422.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End, readout mean25-74: 0.159 [0.154, 0.164]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="107.5,432.1 134.0,439.6 160.5,442.1 186.0,442.7"/>
+<line x1="107.5" y1="433.7" x2="107.5" y2="430.5" stroke="#eda100" stroke-width="1.5" />
+<polygon points="107.5,427.1 112.5,436.1 102.5,436.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End, readout 25: 0.133 [0.129, 0.137]</title></polygon>
+<line x1="134.0" y1="441.5" x2="134.0" y2="437.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="134.0,434.6 139.0,443.6 129.0,443.6" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End, readout 50: 0.113 [0.108, 0.118]</title></polygon>
+<line x1="160.5" y1="444.0" x2="160.5" y2="440.1" stroke="#eda100" stroke-width="1.5" />
+<polygon points="160.5,437.1 165.5,446.1 155.5,446.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End, readout 75: 0.106 [0.101, 0.112]</title></polygon>
+<line x1="186.0" y1="444.7" x2="186.0" y2="440.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="186.0,437.7 191.0,446.7 181.0,446.7" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End, readout 99: 0.105 [0.100, 0.110]</title></polygon>
+<line x1="238.0" y1="435.6" x2="238.0" y2="431.9" stroke="#eda100" stroke-width="1.5" />
+<polygon points="238.0,428.8 243.0,437.8 233.0,437.8" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End, readout mean25-74: 0.129 [0.124, 0.134]</title></polygon>
+<line x1="285.0" y1="482.0" x2="450.0" y2="482.0" stroke="#9a988f" stroke-width="1" />
+<line x1="285.0" y1="444.5" x2="450.0" y2="444.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="407.0" x2="450.0" y2="407.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="369.5" x2="450.0" y2="369.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="332.0" x2="450.0" y2="332.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="305.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="332.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="358.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="384.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="436.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="303.5,409.5 330.0,430.4 356.5,434.4 382.0,434.1"/>
+<line x1="303.5" y1="411.3" x2="303.5" y2="407.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="303.5" cy="409.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End, readout 25: 0.193 [0.189, 0.198]</title></circle>
+<line x1="330.0" y1="432.2" x2="330.0" y2="428.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="330.0" cy="430.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End, readout 50: 0.138 [0.133, 0.142]</title></circle>
+<line x1="356.5" y1="436.3" x2="356.5" y2="432.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="356.5" cy="434.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End, readout 75: 0.127 [0.122, 0.132]</title></circle>
+<line x1="382.0" y1="436.1" x2="382.0" y2="432.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="382.0" cy="434.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End, readout 99: 0.128 [0.122, 0.133]</title></circle>
+<line x1="434.0" y1="426.1" x2="434.0" y2="422.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="434.0" cy="424.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End, readout mean25-74: 0.154 [0.149, 0.158]</title></circle>
+<line x1="485.0" y1="482.0" x2="650.0" y2="482.0" stroke="#9a988f" stroke-width="1" />
+<line x1="485.0" y1="444.5" x2="650.0" y2="444.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="407.0" x2="650.0" y2="407.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="369.5" x2="650.0" y2="369.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="332.0" x2="650.0" y2="332.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="505.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="532.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="558.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="584.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="636.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="503.5,377.9 530.0,383.0 556.5,393.0 582.0,393.8"/>
+<line x1="503.5" y1="380.1" x2="503.5" y2="375.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="503.5" cy="377.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End, readout 25: 0.278 [0.272, 0.283]</title></circle>
+<line x1="530.0" y1="386.1" x2="530.0" y2="380.0" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="530.0" cy="383.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End, readout 50: 0.264 [0.256, 0.272]</title></circle>
+<line x1="556.5" y1="396.3" x2="556.5" y2="389.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="556.5" cy="393.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End, readout 75: 0.237 [0.229, 0.246]</title></circle>
+<line x1="582.0" y1="397.2" x2="582.0" y2="390.4" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="582.0" cy="393.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End, readout 99: 0.235 [0.226, 0.244]</title></circle>
+<line x1="634.0" y1="375.4" x2="634.0" y2="369.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="634.0" cy="372.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End, readout mean25-74: 0.293 [0.284, 0.301]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="507.5,367.6 534.0,380.1 560.5,386.9 586.0,387.2"/>
+<line x1="507.5" y1="370.6" x2="507.5" y2="364.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="507.5,362.6 512.5,371.6 502.5,371.6" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End, readout 25: 0.305 [0.297, 0.313]</title></polygon>
+<line x1="534.0" y1="383.7" x2="534.0" y2="376.5" stroke="#eda100" stroke-width="1.5" />
+<polygon points="534.0,375.1 539.0,384.1 529.0,384.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End, readout 50: 0.272 [0.262, 0.281]</title></polygon>
+<line x1="560.5" y1="390.9" x2="560.5" y2="383.0" stroke="#eda100" stroke-width="1.5" />
+<polygon points="560.5,381.9 565.5,390.9 555.5,390.9" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End, readout 75: 0.254 [0.243, 0.264]</title></polygon>
+<line x1="586.0" y1="391.1" x2="586.0" y2="383.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="586.0,382.2 591.0,391.2 581.0,391.2" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End, readout 99: 0.253 [0.242, 0.263]</title></polygon>
+<line x1="638.0" y1="371.1" x2="638.0" y2="364.1" stroke="#eda100" stroke-width="1.5" />
+<polygon points="638.0,362.6 643.0,371.6 633.0,371.6" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End, readout mean25-74: 0.305 [0.296, 0.314]</title></polygon>
+<line x1="685.0" y1="482.0" x2="850.0" y2="482.0" stroke="#9a988f" stroke-width="1" />
+<line x1="685.0" y1="444.5" x2="850.0" y2="444.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="407.0" x2="850.0" y2="407.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="369.5" x2="850.0" y2="369.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="332.0" x2="850.0" y2="332.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="705.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="732.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="758.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="784.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="836.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="703.5,424.9 730.0,443.4 756.5,447.0 782.0,448.1"/>
+<line x1="703.5" y1="426.2" x2="703.5" y2="423.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="703.5" cy="424.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End, readout 25: 0.152 [0.149, 0.156]</title></circle>
+<line x1="730.0" y1="445.2" x2="730.0" y2="441.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="730.0" cy="443.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End, readout 50: 0.103 [0.098, 0.107]</title></circle>
+<line x1="756.5" y1="448.8" x2="756.5" y2="445.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="756.5" cy="447.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End, readout 75: 0.093 [0.089, 0.098]</title></circle>
+<line x1="782.0" y1="449.9" x2="782.0" y2="446.3" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="782.0" cy="448.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End, readout 99: 0.090 [0.086, 0.095]</title></circle>
+<line x1="834.0" y1="439.9" x2="834.0" y2="436.4" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="834.0" cy="438.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End, readout mean25-74: 0.117 [0.112, 0.121]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="707.5,436.3 734.0,443.2 760.5,446.0 786.0,446.7"/>
+<line x1="707.5" y1="437.8" x2="707.5" y2="434.8" stroke="#eda100" stroke-width="1.5" />
+<polygon points="707.5,431.3 712.5,440.3 702.5,440.3" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End, readout 25: 0.122 [0.118, 0.126]</title></polygon>
+<line x1="734.0" y1="445.0" x2="734.0" y2="441.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="734.0,438.2 739.0,447.2 729.0,447.2" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End, readout 50: 0.103 [0.099, 0.108]</title></polygon>
+<line x1="760.5" y1="448.0" x2="760.5" y2="444.0" stroke="#eda100" stroke-width="1.5" />
+<polygon points="760.5,441.0 765.5,450.0 755.5,450.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End, readout 75: 0.096 [0.091, 0.101]</title></polygon>
+<line x1="786.0" y1="448.7" x2="786.0" y2="444.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="786.0,441.7 791.0,450.7 781.0,450.7" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End, readout 99: 0.094 [0.089, 0.100]</title></polygon>
+<line x1="838.0" y1="440.0" x2="838.0" y2="436.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="838.0,433.2 843.0,442.2 833.0,442.2" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End, readout mean25-74: 0.117 [0.112, 0.121]</title></polygon>
+<line x1="885.0" y1="482.0" x2="1050.0" y2="482.0" stroke="#9a988f" stroke-width="1" />
+<line x1="885.0" y1="444.5" x2="1050.0" y2="444.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="407.0" x2="1050.0" y2="407.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="369.5" x2="1050.0" y2="369.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="332.0" x2="1050.0" y2="332.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="905.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="932.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="958.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="984.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="1036.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="903.5,398.3 930.0,403.7 956.5,412.5 982.0,413.2"/>
+<line x1="903.5" y1="400.4" x2="903.5" y2="396.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="903.5" cy="398.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End, readout 25: 0.223 [0.217, 0.229]</title></circle>
+<line x1="930.0" y1="406.3" x2="930.0" y2="401.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="930.0" cy="403.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End, readout 50: 0.209 [0.202, 0.216]</title></circle>
+<line x1="956.5" y1="415.2" x2="956.5" y2="409.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="956.5" cy="412.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End, readout 75: 0.185 [0.178, 0.193]</title></circle>
+<line x1="982.0" y1="416.0" x2="982.0" y2="410.4" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="982.0" cy="413.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End, readout 99: 0.183 [0.176, 0.191]</title></circle>
+<line x1="1034.0" y1="397.2" x2="1034.0" y2="392.0" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1034.0" cy="394.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End, readout mean25-74: 0.233 [0.226, 0.240]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="907.5,388.3 934.0,399.4 960.5,406.7 986.0,406.6"/>
+<line x1="907.5" y1="390.7" x2="907.5" y2="386.0" stroke="#eda100" stroke-width="1.5" />
+<polygon points="907.5,383.3 912.5,392.3 902.5,392.3" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End, readout 25: 0.250 [0.244, 0.256]</title></polygon>
+<line x1="934.0" y1="402.3" x2="934.0" y2="396.5" stroke="#eda100" stroke-width="1.5" />
+<polygon points="934.0,394.4 939.0,403.4 929.0,403.4" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End, readout 50: 0.220 [0.213, 0.228]</title></polygon>
+<line x1="960.5" y1="410.0" x2="960.5" y2="403.5" stroke="#eda100" stroke-width="1.5" />
+<polygon points="960.5,401.7 965.5,410.7 955.5,410.7" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End, readout 75: 0.201 [0.192, 0.209]</title></polygon>
+<line x1="986.0" y1="409.8" x2="986.0" y2="403.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="986.0,401.6 991.0,410.6 981.0,410.6" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End, readout 99: 0.201 [0.193, 0.210]</title></polygon>
+<line x1="1038.0" y1="392.4" x2="1038.0" y2="386.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1038.0,384.4 1043.0,393.4 1033.0,393.4" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End, readout mean25-74: 0.247 [0.239, 0.255]</title></polygon>
+<line x1="1085.0" y1="482.0" x2="1250.0" y2="482.0" stroke="#9a988f" stroke-width="1" />
+<line x1="1085.0" y1="444.5" x2="1250.0" y2="444.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="407.0" x2="1250.0" y2="407.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="369.5" x2="1250.0" y2="369.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="332.0" x2="1250.0" y2="332.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="1105.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="1132.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="1158.5" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="1184.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="1236.0" y="497.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="1103.5,424.6 1130.0,443.3 1156.5,446.6 1182.0,446.7"/>
+<line x1="1103.5" y1="426.1" x2="1103.5" y2="423.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1103.5" cy="424.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End, readout 25: 0.153 [0.149, 0.157]</title></circle>
+<line x1="1130.0" y1="444.9" x2="1130.0" y2="441.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1130.0" cy="443.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End, readout 50: 0.103 [0.099, 0.108]</title></circle>
+<line x1="1156.5" y1="448.4" x2="1156.5" y2="444.8" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1156.5" cy="446.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End, readout 75: 0.094 [0.090, 0.099]</title></circle>
+<line x1="1182.0" y1="448.6" x2="1182.0" y2="444.9" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1182.0" cy="446.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End, readout 99: 0.094 [0.089, 0.099]</title></circle>
+<line x1="1234.0" y1="439.0" x2="1234.0" y2="435.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1234.0" cy="437.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End, readout mean25-74: 0.119 [0.115, 0.123]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="1107.5,431.9 1134.0,441.8 1160.5,445.0 1186.0,445.7"/>
+<line x1="1107.5" y1="433.3" x2="1107.5" y2="430.5" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1107.5,426.9 1112.5,435.9 1102.5,435.9" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End, readout 25: 0.134 [0.130, 0.137]</title></polygon>
+<line x1="1134.0" y1="443.3" x2="1134.0" y2="440.2" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1134.0,436.8 1139.0,445.8 1129.0,445.8" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End, readout 50: 0.107 [0.103, 0.111]</title></polygon>
+<line x1="1160.5" y1="446.8" x2="1160.5" y2="443.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1160.5,440.0 1165.5,449.0 1155.5,449.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End, readout 75: 0.099 [0.094, 0.103]</title></polygon>
+<line x1="1186.0" y1="447.5" x2="1186.0" y2="444.0" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1186.0,440.7 1191.0,449.7 1181.0,449.7" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End, readout 99: 0.097 [0.092, 0.101]</title></polygon>
+<line x1="1238.0" y1="437.4" x2="1238.0" y2="434.2" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1238.0,430.8 1243.0,439.8 1233.0,439.8" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End, readout mean25-74: 0.123 [0.119, 0.127]</title></polygon>
+<line x1="85.0" y1="678.0" x2="250.0" y2="678.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="682.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >−0.12</text>
+<line x1="85.0" y1="640.5" x2="250.0" y2="640.5" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="644.5" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >−0.06</text>
+<line x1="85.0" y1="603.0" x2="250.0" y2="603.0" stroke="#9a988f" stroke-width="1" />
+<text x="77.0" y="607.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0</text>
+<line x1="85.0" y1="565.5" x2="250.0" y2="565.5" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="569.5" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.06</text>
+<line x1="85.0" y1="528.0" x2="250.0" y2="528.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="77.0" y="532.0" font-size="11" fill="#5f5e5a" text-anchor="end" font-weight="400" >0.12</text>
+<text x="0.0" y="0.0" font-size="13" fill="#1f1f1d" text-anchor="middle" font-weight="600" transform="translate(33,603.0) rotate(-90)">End − Switch</text>
+<text x="105.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="132.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="158.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="184.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="236.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="103.5,614.9 130.0,629.1 156.5,650.2 182.0,653.0"/>
+<line x1="103.5" y1="618.4" x2="103.5" y2="611.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="103.5" cy="614.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End − Switch, readout 25: -0.019 [-0.025, -0.014]</title></circle>
+<line x1="130.0" y1="633.3" x2="130.0" y2="625.0" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="130.0" cy="629.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End − Switch, readout 50: -0.042 [-0.048, -0.035]</title></circle>
+<line x1="156.5" y1="655.5" x2="156.5" y2="644.9" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="156.5" cy="650.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End − Switch, readout 75: -0.076 [-0.084, -0.067]</title></circle>
+<line x1="182.0" y1="658.5" x2="182.0" y2="647.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="182.0" cy="653.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End − Switch, readout 99: -0.080 [-0.089, -0.071]</title></circle>
+<line x1="234.0" y1="640.8" x2="234.0" y2="632.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="234.0" cy="636.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates discrete, End − Switch, readout mean25-74: -0.054 [-0.060, -0.047]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="107.5,598.4 134.0,612.3 160.5,623.2 186.0,625.7"/>
+<line x1="107.5" y1="601.8" x2="107.5" y2="595.0" stroke="#eda100" stroke-width="1.5" />
+<polygon points="107.5,593.4 112.5,602.4 102.5,602.4" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End − Switch, readout 25: 0.007 [0.002, 0.013]</title></polygon>
+<line x1="134.0" y1="617.0" x2="134.0" y2="607.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="134.0,607.3 139.0,616.3 129.0,616.3" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End − Switch, readout 50: -0.015 [-0.022, -0.007]</title></polygon>
+<line x1="160.5" y1="629.2" x2="160.5" y2="617.2" stroke="#eda100" stroke-width="1.5" />
+<polygon points="160.5,618.2 165.5,627.2 155.5,627.2" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End − Switch, readout 75: -0.032 [-0.042, -0.023]</title></polygon>
+<line x1="186.0" y1="631.8" x2="186.0" y2="619.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="186.0,620.7 191.0,629.7 181.0,629.7" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End − Switch, readout 99: -0.036 [-0.046, -0.027]</title></polygon>
+<line x1="238.0" y1="617.7" x2="238.0" y2="608.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="238.0,608.0 243.0,617.0 233.0,617.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 75), Both gates cosine, End − Switch, readout mean25-74: -0.016 [-0.024, -0.009]</title></polygon>
+<line x1="285.0" y1="678.0" x2="450.0" y2="678.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="640.5" x2="450.0" y2="640.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="603.0" x2="450.0" y2="603.0" stroke="#9a988f" stroke-width="1" />
+<line x1="285.0" y1="565.5" x2="450.0" y2="565.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="285.0" y1="528.0" x2="450.0" y2="528.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="305.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="332.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="358.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="384.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="436.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="303.5,615.6 330.0,645.7 356.5,664.0 382.0,663.5"/>
+<line x1="303.5" y1="619.2" x2="303.5" y2="612.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="303.5" cy="615.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End − Switch, readout 25: -0.020 [-0.026, -0.015]</title></circle>
+<line x1="330.0" y1="650.4" x2="330.0" y2="641.0" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="330.0" cy="645.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End − Switch, readout 50: -0.068 [-0.076, -0.061]</title></circle>
+<line x1="356.5" y1="669.8" x2="356.5" y2="658.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="356.5" cy="664.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End − Switch, readout 75: -0.098 [-0.107, -0.088]</title></circle>
+<line x1="382.0" y1="669.4" x2="382.0" y2="657.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="382.0" cy="663.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End − Switch, readout 99: -0.097 [-0.106, -0.087]</title></circle>
+<line x1="434.0" y1="652.2" x2="434.0" y2="643.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="434.0" cy="647.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (25, 25), Both gates discrete, End − Switch, readout mean25-74: -0.072 [-0.079, -0.064]</title></circle>
+<line x1="485.0" y1="678.0" x2="650.0" y2="678.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="640.5" x2="650.0" y2="640.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="603.0" x2="650.0" y2="603.0" stroke="#9a988f" stroke-width="1" />
+<line x1="485.0" y1="565.5" x2="650.0" y2="565.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="485.0" y1="528.0" x2="650.0" y2="528.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="505.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="532.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="558.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="584.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="636.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="503.5,565.5 530.0,616.4 556.5,655.9 582.0,658.8"/>
+<line x1="503.5" y1="569.2" x2="503.5" y2="561.8" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="503.5" cy="565.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End − Switch, readout 25: 0.060 [0.054, 0.066]</title></circle>
+<line x1="530.0" y1="623.4" x2="530.0" y2="609.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="530.0" cy="616.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End − Switch, readout 50: -0.021 [-0.033, -0.010]</title></circle>
+<line x1="556.5" y1="665.4" x2="556.5" y2="646.3" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="556.5" cy="655.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End − Switch, readout 75: -0.085 [-0.100, -0.069]</title></circle>
+<line x1="582.0" y1="668.5" x2="582.0" y2="649.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="582.0" cy="658.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End − Switch, readout 99: -0.089 [-0.105, -0.074]</title></circle>
+<line x1="634.0" y1="626.2" x2="634.0" y2="612.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="634.0" cy="619.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates discrete, End − Switch, readout mean25-74: -0.026 [-0.037, -0.015]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="507.5,564.8 534.0,639.0 560.5,662.1 586.0,661.8"/>
+<line x1="507.5" y1="569.3" x2="507.5" y2="560.2" stroke="#eda100" stroke-width="1.5" />
+<polygon points="507.5,559.8 512.5,568.8 502.5,568.8" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End − Switch, readout 25: 0.061 [0.054, 0.068]</title></polygon>
+<line x1="534.0" y1="648.3" x2="534.0" y2="629.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="534.0,634.0 539.0,643.0 529.0,643.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End − Switch, readout 50: -0.058 [-0.072, -0.043]</title></polygon>
+<line x1="560.5" y1="673.4" x2="560.5" y2="650.8" stroke="#eda100" stroke-width="1.5" />
+<polygon points="560.5,657.1 565.5,666.1 555.5,666.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End − Switch, readout 75: -0.095 [-0.113, -0.076]</title></polygon>
+<line x1="586.0" y1="673.0" x2="586.0" y2="650.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="586.0,656.8 591.0,665.8 581.0,665.8" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End − Switch, readout 99: -0.094 [-0.112, -0.076]</title></polygon>
+<line x1="638.0" y1="636.6" x2="638.0" y2="619.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="638.0,623.1 643.0,632.1 633.0,632.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 60, Both gates cosine, End − Switch, readout mean25-74: -0.040 [-0.054, -0.027]</title></polygon>
+<line x1="685.0" y1="678.0" x2="850.0" y2="678.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="640.5" x2="850.0" y2="640.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="603.0" x2="850.0" y2="603.0" stroke="#9a988f" stroke-width="1" />
+<line x1="685.0" y1="565.5" x2="850.0" y2="565.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="685.0" y1="528.0" x2="850.0" y2="528.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="705.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="732.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="758.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="784.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="836.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="703.5,603.5 730.0,602.9 756.5,618.7 782.0,622.4"/>
+<line x1="703.5" y1="605.0" x2="703.5" y2="602.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="703.5" cy="603.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End − Switch, readout 25: -0.001 [-0.003, 0.001]</title></circle>
+<line x1="730.0" y1="606.4" x2="730.0" y2="599.4" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="730.0" cy="602.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End − Switch, readout 50: 0.000 [-0.005, 0.006]</title></circle>
+<line x1="756.5" y1="623.8" x2="756.5" y2="613.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="756.5" cy="618.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End − Switch, readout 75: -0.025 [-0.033, -0.017]</title></circle>
+<line x1="782.0" y1="627.7" x2="782.0" y2="617.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="782.0" cy="622.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End − Switch, readout 99: -0.031 [-0.039, -0.023]</title></circle>
+<line x1="834.0" y1="611.6" x2="834.0" y2="603.9" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="834.0" cy="607.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates discrete, End − Switch, readout mean25-74: -0.008 [-0.014, -0.001]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="707.5,601.6 734.0,608.3 760.5,618.2 786.0,619.9"/>
+<line x1="707.5" y1="604.4" x2="707.5" y2="598.9" stroke="#eda100" stroke-width="1.5" />
+<polygon points="707.5,596.6 712.5,605.6 702.5,605.6" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End − Switch, readout 25: 0.002 [-0.002, 0.007]</title></polygon>
+<line x1="734.0" y1="612.2" x2="734.0" y2="604.5" stroke="#eda100" stroke-width="1.5" />
+<polygon points="734.0,603.3 739.0,612.3 729.0,612.3" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End − Switch, readout 50: -0.009 [-0.015, -0.002]</title></polygon>
+<line x1="760.5" y1="623.2" x2="760.5" y2="613.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="760.5,613.2 765.5,622.2 755.5,622.2" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End − Switch, readout 75: -0.024 [-0.032, -0.016]</title></polygon>
+<line x1="786.0" y1="625.0" x2="786.0" y2="614.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="786.0,614.9 791.0,623.9 781.0,623.9" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End − Switch, readout 99: -0.027 [-0.035, -0.019]</title></polygon>
+<line x1="838.0" y1="613.9" x2="838.0" y2="606.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="838.0,605.1 843.0,614.1 833.0,614.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (38, 38), Both gates cosine, End − Switch, readout mean25-74: -0.011 [-0.017, -0.005]</title></polygon>
+<line x1="885.0" y1="678.0" x2="1050.0" y2="678.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="640.5" x2="1050.0" y2="640.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="603.0" x2="1050.0" y2="603.0" stroke="#9a988f" stroke-width="1" />
+<line x1="885.0" y1="565.5" x2="1050.0" y2="565.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="885.0" y1="528.0" x2="1050.0" y2="528.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="905.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="932.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="958.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="984.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="1036.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="903.5,575.8 930.0,619.5 956.5,649.5 982.0,652.5"/>
+<line x1="903.5" y1="579.0" x2="903.5" y2="572.5" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="903.5" cy="575.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End − Switch, readout 25: 0.044 [0.038, 0.049]</title></circle>
+<line x1="930.0" y1="624.9" x2="930.0" y2="614.1" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="930.0" cy="619.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End − Switch, readout 50: -0.026 [-0.035, -0.018]</title></circle>
+<line x1="956.5" y1="657.2" x2="956.5" y2="641.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="956.5" cy="649.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End − Switch, readout 75: -0.074 [-0.087, -0.062]</title></circle>
+<line x1="982.0" y1="660.3" x2="982.0" y2="644.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="982.0" cy="652.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End − Switch, readout 99: -0.079 [-0.092, -0.067]</title></circle>
+<line x1="1034.0" y1="627.4" x2="1034.0" y2="616.9" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1034.0" cy="622.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates discrete, End − Switch, readout mean25-74: -0.031 [-0.039, -0.022]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="907.5,573.0 934.0,627.1 960.5,646.2 986.0,646.5"/>
+<line x1="907.5" y1="576.6" x2="907.5" y2="569.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="907.5,568.0 912.5,577.0 902.5,577.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End − Switch, readout 25: 0.048 [0.042, 0.054]</title></polygon>
+<line x1="934.0" y1="633.3" x2="934.0" y2="620.9" stroke="#eda100" stroke-width="1.5" />
+<polygon points="934.0,622.1 939.0,631.1 929.0,631.1" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End − Switch, readout 50: -0.039 [-0.048, -0.029]</title></polygon>
+<line x1="960.5" y1="654.1" x2="960.5" y2="638.3" stroke="#eda100" stroke-width="1.5" />
+<polygon points="960.5,641.2 965.5,650.2 955.5,650.2" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End − Switch, readout 75: -0.069 [-0.082, -0.057]</title></polygon>
+<line x1="986.0" y1="654.3" x2="986.0" y2="638.7" stroke="#eda100" stroke-width="1.5" />
+<polygon points="986.0,641.5 991.0,650.5 981.0,650.5" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End − Switch, readout 99: -0.070 [-0.082, -0.057]</title></polygon>
+<line x1="1038.0" y1="627.9" x2="1038.0" y2="616.1" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1038.0,617.0 1043.0,626.0 1033.0,626.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>XCal MTau 40, Both gates cosine, End − Switch, readout mean25-74: -0.030 [-0.040, -0.021]</title></polygon>
+<line x1="1085.0" y1="678.0" x2="1250.0" y2="678.0" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="640.5" x2="1250.0" y2="640.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="603.0" x2="1250.0" y2="603.0" stroke="#9a988f" stroke-width="1" />
+<line x1="1085.0" y1="565.5" x2="1250.0" y2="565.5" stroke="#e4e2dd" stroke-width="1" />
+<line x1="1085.0" y1="528.0" x2="1250.0" y2="528.0" stroke="#e4e2dd" stroke-width="1" />
+<text x="1105.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >25</text>
+<text x="1132.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >50</text>
+<text x="1158.5" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >75</text>
+<text x="1184.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >99</text>
+<text x="1236.0" y="693.0" font-size="10.5" fill="#5f5e5a" text-anchor="middle" font-weight="400" >mean</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="1103.5,603.2 1130.0,602.3 1156.5,617.6 1182.0,618.8"/>
+<line x1="1103.5" y1="604.6" x2="1103.5" y2="601.9" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1103.5" cy="603.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End − Switch, readout 25: -0.000 [-0.003, 0.002]</title></circle>
+<line x1="1130.0" y1="605.9" x2="1130.0" y2="598.7" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1130.0" cy="602.3" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End − Switch, readout 50: 0.001 [-0.005, 0.007]</title></circle>
+<line x1="1156.5" y1="622.3" x2="1156.5" y2="612.9" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1156.5" cy="617.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End − Switch, readout 75: -0.023 [-0.031, -0.016]</title></circle>
+<line x1="1182.0" y1="624.0" x2="1182.0" y2="613.6" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1182.0" cy="618.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End − Switch, readout 99: -0.025 [-0.034, -0.017]</title></circle>
+<line x1="1234.0" y1="610.3" x2="1234.0" y2="603.2" stroke="#2a78d6" stroke-width="1.5" />
+<circle cx="1234.0" cy="606.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates discrete, End − Switch, readout mean25-74: -0.006 [-0.012, -0.000]</title></circle>
+<polyline fill="none" stroke="#eda100" stroke-width="2" points="1107.5,599.4 1134.0,605.3 1160.5,618.0 1186.0,620.3"/>
+<line x1="1107.5" y1="601.9" x2="1107.5" y2="596.8" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1107.5,594.4 1112.5,603.4 1102.5,603.4" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End − Switch, readout 25: 0.006 [0.002, 0.010]</title></polygon>
+<line x1="1134.0" y1="609.0" x2="1134.0" y2="601.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1134.0,600.3 1139.0,609.3 1129.0,609.3" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End − Switch, readout 50: -0.004 [-0.010, 0.002]</title></polygon>
+<line x1="1160.5" y1="622.7" x2="1160.5" y2="613.4" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1160.5,613.0 1165.5,622.0 1155.5,622.0" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End − Switch, readout 75: -0.024 [-0.032, -0.017]</title></polygon>
+<line x1="1186.0" y1="625.0" x2="1186.0" y2="615.6" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1186.0,615.3 1191.0,624.3 1181.0,624.3" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End − Switch, readout 99: -0.028 [-0.035, -0.020]</title></polygon>
+<line x1="1238.0" y1="611.1" x2="1238.0" y2="604.2" stroke="#eda100" stroke-width="1.5" />
+<polygon points="1238.0,602.7 1243.0,611.7 1233.0,611.7" fill="#eda100" stroke="#fcfcfb" stroke-width="1" ><title>Snapshot (58, 58), Both gates cosine, End − Switch, readout mean25-74: -0.007 [-0.013, -0.002]</title></polygon>
+<text x="668.0" y="716.0" font-size="12" fill="#5f5e5a" text-anchor="middle" font-weight="400" >readout cycle</text>
+</svg>

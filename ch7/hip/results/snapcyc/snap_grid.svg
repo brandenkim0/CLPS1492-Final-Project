@@ -1,0 +1,1116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1794" height="1312" viewBox="0 0 1794 1312" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1794" height="1312" fill="#fcfcfb"/>
+<text x="20" y="32" font-size="20" font-weight="600" fill="#1f1f1d">Snapshot rule: minus-phase snapshot cycles, ActQ1 × ActM grid (n = 100 runs per cell)</text>
+<text x="20" y="54" font-size="12.5" fill="#5f5e5a">Rows = ActQ1 cycle (EC↔CA1, ECin→CA3, CA3→CA3, ECin→DG); columns = ActM cycle (CA3→CA1). Plus phase = cycle 99. Original model = (25, 75), not in grid: AB 0.63 discrete, 0.50 continuous.</text>
+<text x="20" y="72" font-size="12.5" fill="#5f5e5a">Same-scale colour for the two theta panels of each measure; diff panels: blue = continuous higher, orange = continuous lower. * = paired 95% CI excludes 0 (uncorrected). Epochs: 10 = never learned.</text>
+<g transform="translate(0,70)">
+<text x="100" y="52" font-size="15" font-weight="600" fill="#1f1f1d">AB retained — both discrete</text>
+<text x="92" y="108.0" font-size="12" text-anchor="end" fill="#5f5e5a">25</text>
+<rect x="101" y="79" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 25, ActM 25: 0.726 ± 0.018 SEM; never learned AB 2/100</title></rect>
+<text x="126.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.73</text>
+<rect x="153" y="79" width="50" height="50" rx="3" fill="#15488a"><title>ActQ1 25, ActM 38: 0.638 ± 0.016 SEM; never learned AB 0/100</title></rect>
+<text x="178.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.64</text>
+<rect x="205" y="79" width="50" height="50" rx="3" fill="#174e93"><title>ActQ1 25, ActM 48: 0.612 ± 0.017 SEM; never learned AB 0/100</title></rect>
+<text x="230.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.61</text>
+<rect x="257" y="79" width="50" height="50" rx="3" fill="#164a8c"><title>ActQ1 25, ActM 58: 0.631 ± 0.014 SEM; never learned AB 0/100</title></rect>
+<text x="282.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.63</text>
+<rect x="309" y="79" width="50" height="50" rx="3" fill="#184f94"><title>ActQ1 25, ActM 68: 0.607 ± 0.017 SEM; never learned AB 0/100</title></rect>
+<text x="334.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.61</text>
+<rect x="361" y="79" width="50" height="50" rx="3" fill="#185096"><title>ActQ1 25, ActM 73: 0.601 ± 0.017 SEM; never learned AB 0/100</title></rect>
+<text x="386.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.60</text>
+<rect x="413" y="79" width="50" height="50" rx="3" fill="#7db1ef"><title>ActQ1 25, ActM 78: 0.202 ± 0.017 SEM; never learned AB 38/100</title></rect>
+<text x="438.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.20</text>
+<rect x="465" y="79" width="50" height="50" rx="3" fill="#afd0f7"><title>ActQ1 25, ActM 83: 0.076 ± 0.010 SEM; never learned AB 98/100</title></rect>
+<text x="490.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.08</text>
+<rect x="517" y="79" width="50" height="50" rx="3" fill="#c8dffa"><title>ActQ1 25, ActM 88: 0.013 ± 0.003 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<text x="92" y="160.0" font-size="12" text-anchor="end" fill="#5f5e5a">38</text>
+<rect x="101" y="131" width="50" height="50" rx="3" fill="#bdd8f9"><title>ActQ1 38, ActM 25: 0.040 ± 0.008 SEM; never learned AB 78/100</title></rect>
+<text x="126.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.04</text>
+<rect x="153" y="131" width="50" height="50" rx="3" fill="#12427f"><title>ActQ1 38, ActM 38: 0.668 ± 0.018 SEM; never learned AB 12/100</title></rect>
+<text x="178.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.67</text>
+<rect x="205" y="131" width="50" height="50" rx="3" fill="#1a549d"><title>ActQ1 38, ActM 48: 0.582 ± 0.018 SEM; never learned AB 10/100</title></rect>
+<text x="230.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="257" y="131" width="50" height="50" rx="3" fill="#1b56a0"><title>ActQ1 38, ActM 58: 0.573 ± 0.018 SEM; never learned AB 9/100</title></rect>
+<text x="282.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.57</text>
+<rect x="309" y="131" width="50" height="50" rx="3" fill="#1b559e"><title>ActQ1 38, ActM 68: 0.579 ± 0.018 SEM; never learned AB 9/100</title></rect>
+<text x="334.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="361" y="131" width="50" height="50" rx="3" fill="#195097"><title>ActQ1 38, ActM 73: 0.600 ± 0.019 SEM; never learned AB 6/100</title></rect>
+<text x="386.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.60</text>
+<rect x="413" y="131" width="50" height="50" rx="3" fill="#7bb0ee"><title>ActQ1 38, ActM 78: 0.207 ± 0.015 SEM; never learned AB 31/100</title></rect>
+<text x="438.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.21</text>
+<rect x="465" y="131" width="50" height="50" rx="3" fill="#c6defa"><title>ActQ1 38, ActM 83: 0.017 ± 0.004 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.02</text>
+<rect x="517" y="131" width="50" height="50" rx="3" fill="#cae0fa"><title>ActQ1 38, ActM 88: 0.009 ± 0.003 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<text x="92" y="212.0" font-size="12" text-anchor="end" fill="#5f5e5a">48</text>
+<rect x="101" y="183" width="50" height="50" rx="3" fill="#c8dffa"><title>ActQ1 48, ActM 25: 0.014 ± 0.004 SEM; never learned AB 90/100</title></rect>
+<text x="126.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<rect x="153" y="183" width="50" height="50" rx="3" fill="#195299"><title>ActQ1 48, ActM 38: 0.593 ± 0.019 SEM; never learned AB 19/100</title></rect>
+<text x="178.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.59</text>
+<rect x="205" y="183" width="50" height="50" rx="3" fill="#1a529a"><title>ActQ1 48, ActM 48: 0.590 ± 0.018 SEM; never learned AB 16/100</title></rect>
+<text x="230.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.59</text>
+<rect x="257" y="183" width="50" height="50" rx="3" fill="#19529a"><title>ActQ1 48, ActM 58: 0.592 ± 0.017 SEM; never learned AB 15/100</title></rect>
+<text x="282.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.59</text>
+<rect x="309" y="183" width="50" height="50" rx="3" fill="#184f95"><title>ActQ1 48, ActM 68: 0.604 ± 0.016 SEM; never learned AB 13/100</title></rect>
+<text x="334.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.60</text>
+<rect x="361" y="183" width="50" height="50" rx="3" fill="#174e93"><title>ActQ1 48, ActM 73: 0.612 ± 0.019 SEM; never learned AB 15/100</title></rect>
+<text x="386.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.61</text>
+<rect x="413" y="183" width="50" height="50" rx="3" fill="#76aced"><title>ActQ1 48, ActM 78: 0.221 ± 0.014 SEM; never learned AB 46/100</title></rect>
+<text x="438.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.22</text>
+<rect x="465" y="183" width="50" height="50" rx="3" fill="#cae0fb"><title>ActQ1 48, ActM 83: 0.007 ± 0.003 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<rect x="517" y="183" width="50" height="50" rx="3" fill="#cbe1fb"><title>ActQ1 48, ActM 88: 0.006 ± 0.002 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<text x="92" y="264.0" font-size="12" text-anchor="end" fill="#5f5e5a">58</text>
+<rect x="101" y="235" width="50" height="50" rx="3" fill="#c6defa"><title>ActQ1 58, ActM 25: 0.018 ± 0.004 SEM; never learned AB 91/100</title></rect>
+<text x="126.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.02</text>
+<rect x="153" y="235" width="50" height="50" rx="3" fill="#195198"><title>ActQ1 58, ActM 38: 0.597 ± 0.018 SEM; never learned AB 15/100</title></rect>
+<text x="178.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.60</text>
+<rect x="205" y="235" width="50" height="50" rx="3" fill="#184f95"><title>ActQ1 58, ActM 48: 0.604 ± 0.019 SEM; never learned AB 21/100</title></rect>
+<text x="230.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.60</text>
+<rect x="257" y="235" width="50" height="50" rx="3" fill="#195097"><title>ActQ1 58, ActM 58: 0.599 ± 0.019 SEM; never learned AB 18/100</title></rect>
+<text x="282.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.60</text>
+<rect x="309" y="235" width="50" height="50" rx="3" fill="#1b569f"><title>ActQ1 58, ActM 68: 0.575 ± 0.017 SEM; never learned AB 12/100</title></rect>
+<text x="334.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.57</text>
+<rect x="361" y="235" width="50" height="50" rx="3" fill="#1b56a0"><title>ActQ1 58, ActM 73: 0.574 ± 0.018 SEM; never learned AB 15/100</title></rect>
+<text x="386.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.57</text>
+<rect x="413" y="235" width="50" height="50" rx="3" fill="#80b3ef"><title>ActQ1 58, ActM 78: 0.194 ± 0.014 SEM; never learned AB 45/100</title></rect>
+<text x="438.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.19</text>
+<rect x="465" y="235" width="50" height="50" rx="3" fill="#c5ddfa"><title>ActQ1 58, ActM 83: 0.021 ± 0.004 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.02</text>
+<rect x="517" y="235" width="50" height="50" rx="3" fill="#cae0fa"><title>ActQ1 58, ActM 88: 0.009 ± 0.003 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<text x="92" y="316.0" font-size="12" text-anchor="end" fill="#5f5e5a">68</text>
+<rect x="101" y="287" width="50" height="50" rx="3" fill="#c7defa"><title>ActQ1 68, ActM 25: 0.015 ± 0.006 SEM; never learned AB 92/100</title></rect>
+<text x="126.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<rect x="153" y="287" width="50" height="50" rx="3" fill="#1b559e"><title>ActQ1 68, ActM 38: 0.580 ± 0.017 SEM; never learned AB 16/100</title></rect>
+<text x="178.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="205" y="287" width="50" height="50" rx="3" fill="#15498a"><title>ActQ1 68, ActM 48: 0.636 ± 0.019 SEM; never learned AB 17/100</title></rect>
+<text x="230.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.64</text>
+<rect x="257" y="287" width="50" height="50" rx="3" fill="#1d59a5"><title>ActQ1 68, ActM 58: 0.560 ± 0.020 SEM; never learned AB 15/100</title></rect>
+<text x="282.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.56</text>
+<rect x="309" y="287" width="50" height="50" rx="3" fill="#185096"><title>ActQ1 68, ActM 68: 0.602 ± 0.016 SEM; never learned AB 16/100</title></rect>
+<text x="334.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.60</text>
+<rect x="361" y="287" width="50" height="50" rx="3" fill="#1e5ba7"><title>ActQ1 68, ActM 73: 0.553 ± 0.019 SEM; never learned AB 11/100</title></rect>
+<text x="386.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="413" y="287" width="50" height="50" rx="3" fill="#89b8f1"><title>ActQ1 68, ActM 78: 0.173 ± 0.015 SEM; never learned AB 45/100</title></rect>
+<text x="438.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.17</text>
+<rect x="465" y="287" width="50" height="50" rx="3" fill="#c7defa"><title>ActQ1 68, ActM 83: 0.016 ± 0.004 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.02</text>
+<rect x="517" y="287" width="50" height="50" rx="3" fill="#c7defa"><title>ActQ1 68, ActM 88: 0.016 ± 0.004 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.02</text>
+<text x="92" y="368.0" font-size="12" text-anchor="end" fill="#5f5e5a">73</text>
+<rect x="101" y="339" width="50" height="50" rx="3" fill="#c6defa"><title>ActQ1 73, ActM 25: 0.018 ± 0.006 SEM; never learned AB 96/100</title></rect>
+<text x="126.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.02</text>
+<rect x="153" y="339" width="50" height="50" rx="3" fill="#19529a"><title>ActQ1 73, ActM 38: 0.592 ± 0.018 SEM; never learned AB 13/100</title></rect>
+<text x="178.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.59</text>
+<rect x="205" y="339" width="50" height="50" rx="3" fill="#174c90"><title>ActQ1 73, ActM 48: 0.618 ± 0.019 SEM; never learned AB 11/100</title></rect>
+<text x="230.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.62</text>
+<rect x="257" y="339" width="50" height="50" rx="3" fill="#1b559f"><title>ActQ1 73, ActM 58: 0.576 ± 0.018 SEM; never learned AB 16/100</title></rect>
+<text x="282.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="309" y="339" width="50" height="50" rx="3" fill="#1a549d"><title>ActQ1 73, ActM 68: 0.583 ± 0.019 SEM; never learned AB 16/100</title></rect>
+<text x="334.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="361" y="339" width="50" height="50" rx="3" fill="#1b559e"><title>ActQ1 73, ActM 73: 0.579 ± 0.017 SEM; never learned AB 12/100</title></rect>
+<text x="386.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="413" y="339" width="50" height="50" rx="3" fill="#7eb2ef"><title>ActQ1 73, ActM 78: 0.199 ± 0.016 SEM; never learned AB 48/100</title></rect>
+<text x="438.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.20</text>
+<rect x="465" y="339" width="50" height="50" rx="3" fill="#c6ddfa"><title>ActQ1 73, ActM 83: 0.019 ± 0.004 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.02</text>
+<rect x="517" y="339" width="50" height="50" rx="3" fill="#c9e0fa"><title>ActQ1 73, ActM 88: 0.010 ± 0.003 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<text x="92" y="420.0" font-size="12" text-anchor="end" fill="#5f5e5a">78</text>
+<rect x="101" y="391" width="50" height="50" rx="3" fill="#c4ddfa"><title>ActQ1 78, ActM 25: 0.022 ± 0.005 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.02</text>
+<rect x="153" y="391" width="50" height="50" rx="3" fill="#2366b9"><title>ActQ1 78, ActM 38: 0.500 ± 0.015 SEM; never learned AB 94/100</title></rect>
+<text x="178.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.50</text>
+<rect x="205" y="391" width="50" height="50" rx="3" fill="#1c57a2"><title>ActQ1 78, ActM 48: 0.567 ± 0.014 SEM; never learned AB 93/100</title></rect>
+<text x="230.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.57</text>
+<rect x="257" y="391" width="50" height="50" rx="3" fill="#1e5ba8"><title>ActQ1 78, ActM 58: 0.551 ± 0.016 SEM; never learned AB 88/100</title></rect>
+<text x="282.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="309" y="391" width="50" height="50" rx="3" fill="#1d59a5"><title>ActQ1 78, ActM 68: 0.560 ± 0.016 SEM; never learned AB 89/100</title></rect>
+<text x="334.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.56</text>
+<rect x="361" y="391" width="50" height="50" rx="3" fill="#1f5eac"><title>ActQ1 78, ActM 73: 0.540 ± 0.014 SEM; never learned AB 92/100</title></rect>
+<text x="386.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="413" y="391" width="50" height="50" rx="3" fill="#89b8f0"><title>ActQ1 78, ActM 78: 0.174 ± 0.011 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.17</text>
+<rect x="465" y="391" width="50" height="50" rx="3" fill="#cae0fb"><title>ActQ1 78, ActM 83: 0.007 ± 0.003 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.01</text>
+<rect x="517" y="391" width="50" height="50" rx="3" fill="#cde2fb"><title>ActQ1 78, ActM 88: 0.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.00</text>
+<text x="92" y="472.0" font-size="12" text-anchor="end" fill="#5f5e5a">83</text>
+<rect x="101" y="443" width="50" height="50" rx="3" fill="#c1dbf9"><title>ActQ1 83, ActM 25: 0.030 ± 0.005 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.03</text>
+<rect x="153" y="443" width="50" height="50" rx="3" fill="#93bff2"><title>ActQ1 83, ActM 38: 0.147 ± 0.010 SEM; never learned AB 100/100</title></rect>
+<text x="178.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.15</text>
+<rect x="205" y="443" width="50" height="50" rx="3" fill="#8bb9f1"><title>ActQ1 83, ActM 48: 0.169 ± 0.012 SEM; never learned AB 100/100</title></rect>
+<text x="230.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.17</text>
+<rect x="257" y="443" width="50" height="50" rx="3" fill="#96c0f3"><title>ActQ1 83, ActM 58: 0.141 ± 0.012 SEM; never learned AB 100/100</title></rect>
+<text x="282.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.14</text>
+<rect x="309" y="443" width="50" height="50" rx="3" fill="#8dbbf1"><title>ActQ1 83, ActM 68: 0.163 ± 0.012 SEM; never learned AB 100/100</title></rect>
+<text x="334.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.16</text>
+<rect x="361" y="443" width="50" height="50" rx="3" fill="#95c0f3"><title>ActQ1 83, ActM 73: 0.142 ± 0.012 SEM; never learned AB 100/100</title></rect>
+<text x="386.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.14</text>
+<rect x="413" y="443" width="50" height="50" rx="3" fill="#b5d3f7"><title>ActQ1 83, ActM 78: 0.061 ± 0.008 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.06</text>
+<rect x="465" y="443" width="50" height="50" rx="3" fill="#c1dbf9"><title>ActQ1 83, ActM 83: 0.030 ± 0.006 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.03</text>
+<rect x="517" y="443" width="50" height="50" rx="3" fill="#cbe1fb"><title>ActQ1 83, ActM 88: 0.004 ± 0.002 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.00</text>
+<text x="92" y="524.0" font-size="12" text-anchor="end" fill="#5f5e5a">88</text>
+<rect x="101" y="495" width="50" height="50" rx="3" fill="#a4c9f5"><title>ActQ1 88, ActM 25: 0.105 ± 0.009 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.10</text>
+<rect x="153" y="495" width="50" height="50" rx="3" fill="#8dbaf1"><title>ActQ1 88, ActM 38: 0.164 ± 0.012 SEM; never learned AB 100/100</title></rect>
+<text x="178.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.16</text>
+<rect x="205" y="495" width="50" height="50" rx="3" fill="#a8cbf5"><title>ActQ1 88, ActM 48: 0.096 ± 0.010 SEM; never learned AB 100/100</title></rect>
+<text x="230.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.10</text>
+<rect x="257" y="495" width="50" height="50" rx="3" fill="#aacdf6"><title>ActQ1 88, ActM 58: 0.089 ± 0.008 SEM; never learned AB 100/100</title></rect>
+<text x="282.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.09</text>
+<rect x="309" y="495" width="50" height="50" rx="3" fill="#a5c9f5"><title>ActQ1 88, ActM 68: 0.104 ± 0.010 SEM; never learned AB 100/100</title></rect>
+<text x="334.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.10</text>
+<rect x="361" y="495" width="50" height="50" rx="3" fill="#a8cbf6"><title>ActQ1 88, ActM 73: 0.094 ± 0.009 SEM; never learned AB 100/100</title></rect>
+<text x="386.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.09</text>
+<rect x="413" y="495" width="50" height="50" rx="3" fill="#bbd7f8"><title>ActQ1 88, ActM 78: 0.047 ± 0.006 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.05</text>
+<rect x="465" y="495" width="50" height="50" rx="3" fill="#c3dcf9"><title>ActQ1 88, ActM 83: 0.027 ± 0.005 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.03</text>
+<rect x="517" y="495" width="50" height="50" rx="3" fill="#cce1fb"><title>ActQ1 88, ActM 88: 0.003 ± 0.002 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.00</text>
+<text x="126.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="178.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">38</text>
+<text x="230.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">48</text>
+<text x="282.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">58</text>
+<text x="334.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">68</text>
+<text x="386.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="438.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">78</text>
+<text x="490.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">83</text>
+<text x="542.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">88</text>
+<text x="334.0" y="584" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActM snapshot cycle (CA3→CA1)</text>
+<text transform="translate(56,312.0) rotate(-90)" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActQ1 snapshot cycle</text>
+</g>
+<g transform="translate(598,70)">
+<text x="100" y="52" font-size="15" font-weight="600" fill="#1f1f1d">AB retained — both continuous</text>
+<text x="92" y="108.0" font-size="12" text-anchor="end" fill="#5f5e5a">25</text>
+<rect x="101" y="79" width="50" height="50" rx="3" fill="#1c58a3"><title>ActQ1 25, ActM 25: 0.564 ± 0.020 SEM; never learned AB 31/100</title></rect>
+<text x="126.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.56</text>
+<rect x="153" y="79" width="50" height="50" rx="3" fill="#1e5ba8"><title>ActQ1 25, ActM 38: 0.550 ± 0.021 SEM; never learned AB 15/100</title></rect>
+<text x="178.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="205" y="79" width="50" height="50" rx="3" fill="#1f5daa"><title>ActQ1 25, ActM 48: 0.544 ± 0.018 SEM; never learned AB 10/100</title></rect>
+<text x="230.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="257" y="79" width="50" height="50" rx="3" fill="#1e5ba7"><title>ActQ1 25, ActM 58: 0.553 ± 0.018 SEM; never learned AB 10/100</title></rect>
+<text x="282.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="309" y="79" width="50" height="50" rx="3" fill="#1f5dab"><title>ActQ1 25, ActM 68: 0.542 ± 0.017 SEM; never learned AB 8/100</title></rect>
+<text x="334.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="361" y="79" width="50" height="50" rx="3" fill="#205fae"><title>ActQ1 25, ActM 73: 0.534 ± 0.019 SEM; never learned AB 13/100</title></rect>
+<text x="386.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.53</text>
+<rect x="413" y="79" width="50" height="50" rx="3" fill="#1e5ba8"><title>ActQ1 25, ActM 78: 0.549 ± 0.019 SEM; never learned AB 15/100</title></rect>
+<text x="438.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="465" y="79" width="50" height="50" rx="3" fill="#195097"><title>ActQ1 25, ActM 83: 0.600 ± 0.018 SEM; never learned AB 45/100</title></rect>
+<text x="490.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.60</text>
+<rect x="517" y="79" width="50" height="50" rx="3" fill="#2467bb"><title>ActQ1 25, ActM 88: 0.496 ± 0.014 SEM; never learned AB 72/100</title></rect>
+<text x="542.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.50</text>
+<text x="92" y="160.0" font-size="12" text-anchor="end" fill="#5f5e5a">38</text>
+<rect x="101" y="131" width="50" height="50" rx="3" fill="#5b9cea"><title>ActQ1 38, ActM 25: 0.284 ± 0.013 SEM; never learned AB 96/100</title></rect>
+<text x="126.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.28</text>
+<rect x="153" y="131" width="50" height="50" rx="3" fill="#2468bb"><title>ActQ1 38, ActM 38: 0.495 ± 0.017 SEM; never learned AB 38/100</title></rect>
+<text x="178.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.49</text>
+<rect x="205" y="131" width="50" height="50" rx="3" fill="#1d59a4"><title>ActQ1 38, ActM 48: 0.561 ± 0.016 SEM; never learned AB 34/100</title></rect>
+<text x="230.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.56</text>
+<rect x="257" y="131" width="50" height="50" rx="3" fill="#1e5ca9"><title>ActQ1 38, ActM 58: 0.547 ± 0.017 SEM; never learned AB 22/100</title></rect>
+<text x="282.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="309" y="131" width="50" height="50" rx="3" fill="#2569be"><title>ActQ1 38, ActM 68: 0.488 ± 0.017 SEM; never learned AB 24/100</title></rect>
+<text x="334.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.49</text>
+<rect x="361" y="131" width="50" height="50" rx="3" fill="#2365b7"><title>ActQ1 38, ActM 73: 0.507 ± 0.017 SEM; never learned AB 26/100</title></rect>
+<text x="386.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.51</text>
+<rect x="413" y="131" width="50" height="50" rx="3" fill="#2263b5"><title>ActQ1 38, ActM 78: 0.514 ± 0.018 SEM; never learned AB 35/100</title></rect>
+<text x="438.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.51</text>
+<rect x="465" y="131" width="50" height="50" rx="3" fill="#1e5ba8"><title>ActQ1 38, ActM 83: 0.550 ± 0.015 SEM; never learned AB 69/100</title></rect>
+<text x="490.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="517" y="131" width="50" height="50" rx="3" fill="#337fda"><title>ActQ1 38, ActM 88: 0.398 ± 0.015 SEM; never learned AB 85/100</title></rect>
+<text x="542.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.40</text>
+<text x="92" y="212.0" font-size="12" text-anchor="end" fill="#5f5e5a">48</text>
+<rect x="101" y="183" width="50" height="50" rx="3" fill="#89b8f1"><title>ActQ1 48, ActM 25: 0.172 ± 0.011 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.17</text>
+<rect x="153" y="183" width="50" height="50" rx="3" fill="#2061b0"><title>ActQ1 48, ActM 38: 0.526 ± 0.017 SEM; never learned AB 35/100</title></rect>
+<text x="178.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.53</text>
+<rect x="205" y="183" width="50" height="50" rx="3" fill="#1d59a4"><title>ActQ1 48, ActM 48: 0.561 ± 0.018 SEM; never learned AB 22/100</title></rect>
+<text x="230.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.56</text>
+<rect x="257" y="183" width="50" height="50" rx="3" fill="#1b56a0"><title>ActQ1 48, ActM 58: 0.573 ± 0.019 SEM; never learned AB 17/100</title></rect>
+<text x="282.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.57</text>
+<rect x="309" y="183" width="50" height="50" rx="3" fill="#1b549d"><title>ActQ1 48, ActM 68: 0.581 ± 0.017 SEM; never learned AB 24/100</title></rect>
+<text x="334.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="361" y="183" width="50" height="50" rx="3" fill="#2161b1"><title>ActQ1 48, ActM 73: 0.524 ± 0.018 SEM; never learned AB 24/100</title></rect>
+<text x="386.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.52</text>
+<rect x="413" y="183" width="50" height="50" rx="3" fill="#205fae"><title>ActQ1 48, ActM 78: 0.534 ± 0.018 SEM; never learned AB 31/100</title></rect>
+<text x="438.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.53</text>
+<rect x="465" y="183" width="50" height="50" rx="3" fill="#1f5daa"><title>ActQ1 48, ActM 83: 0.544 ± 0.016 SEM; never learned AB 53/100</title></rect>
+<text x="490.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="517" y="183" width="50" height="50" rx="3" fill="#3784e1"><title>ActQ1 48, ActM 88: 0.377 ± 0.017 SEM; never learned AB 91/100</title></rect>
+<text x="542.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.38</text>
+<text x="92" y="264.0" font-size="12" text-anchor="end" fill="#5f5e5a">58</text>
+<rect x="101" y="235" width="50" height="50" rx="3" fill="#a1c7f4"><title>ActQ1 58, ActM 25: 0.113 ± 0.011 SEM; never learned AB 99/100</title></rect>
+<text x="126.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.11</text>
+<rect x="153" y="235" width="50" height="50" rx="3" fill="#286ec5"><title>ActQ1 58, ActM 38: 0.466 ± 0.018 SEM; never learned AB 39/100</title></rect>
+<text x="178.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.47</text>
+<rect x="205" y="235" width="50" height="50" rx="3" fill="#1f5eac"><title>ActQ1 58, ActM 48: 0.540 ± 0.021 SEM; never learned AB 23/100</title></rect>
+<text x="230.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="257" y="235" width="50" height="50" rx="3" fill="#1b559f"><title>ActQ1 58, ActM 58: 0.577 ± 0.017 SEM; never learned AB 17/100</title></rect>
+<text x="282.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="309" y="235" width="50" height="50" rx="3" fill="#2060b0"><title>ActQ1 58, ActM 68: 0.527 ± 0.018 SEM; never learned AB 18/100</title></rect>
+<text x="334.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.53</text>
+<rect x="361" y="235" width="50" height="50" rx="3" fill="#256ac0"><title>ActQ1 58, ActM 73: 0.482 ± 0.020 SEM; never learned AB 23/100</title></rect>
+<text x="386.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.48</text>
+<rect x="413" y="235" width="50" height="50" rx="3" fill="#1f5dab"><title>ActQ1 58, ActM 78: 0.541 ± 0.018 SEM; never learned AB 27/100</title></rect>
+<text x="438.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="465" y="235" width="50" height="50" rx="3" fill="#1f5eac"><title>ActQ1 58, ActM 83: 0.539 ± 0.017 SEM; never learned AB 55/100</title></rect>
+<text x="490.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="517" y="235" width="50" height="50" rx="3" fill="#3987e5"><title>ActQ1 58, ActM 88: 0.364 ± 0.015 SEM; never learned AB 89/100</title></rect>
+<text x="542.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.36</text>
+<text x="92" y="316.0" font-size="12" text-anchor="end" fill="#5f5e5a">68</text>
+<rect x="101" y="287" width="50" height="50" rx="3" fill="#92bef2"><title>ActQ1 68, ActM 25: 0.151 ± 0.010 SEM; never learned AB 98/100</title></rect>
+<text x="126.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.15</text>
+<rect x="153" y="287" width="50" height="50" rx="3" fill="#286fc5"><title>ActQ1 68, ActM 38: 0.465 ± 0.016 SEM; never learned AB 32/100</title></rect>
+<text x="178.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.47</text>
+<rect x="205" y="287" width="50" height="50" rx="3" fill="#1d5aa7"><title>ActQ1 68, ActM 48: 0.554 ± 0.018 SEM; never learned AB 20/100</title></rect>
+<text x="230.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="257" y="287" width="50" height="50" rx="3" fill="#1e5caa"><title>ActQ1 68, ActM 58: 0.545 ± 0.016 SEM; never learned AB 23/100</title></rect>
+<text x="282.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="309" y="287" width="50" height="50" rx="3" fill="#1f5eac"><title>ActQ1 68, ActM 68: 0.539 ± 0.018 SEM; never learned AB 15/100</title></rect>
+<text x="334.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="361" y="287" width="50" height="50" rx="3" fill="#2060af"><title>ActQ1 68, ActM 73: 0.529 ± 0.018 SEM; never learned AB 17/100</title></rect>
+<text x="386.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.53</text>
+<rect x="413" y="287" width="50" height="50" rx="3" fill="#1f5dab"><title>ActQ1 68, ActM 78: 0.542 ± 0.016 SEM; never learned AB 33/100</title></rect>
+<text x="438.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="465" y="287" width="50" height="50" rx="3" fill="#205fad"><title>ActQ1 68, ActM 83: 0.535 ± 0.016 SEM; never learned AB 51/100</title></rect>
+<text x="490.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="517" y="287" width="50" height="50" rx="3" fill="#4890e7"><title>ActQ1 68, ActM 88: 0.328 ± 0.015 SEM; never learned AB 87/100</title></rect>
+<text x="542.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.33</text>
+<text x="92" y="368.0" font-size="12" text-anchor="end" fill="#5f5e5a">73</text>
+<rect x="101" y="339" width="50" height="50" rx="3" fill="#84b5f0"><title>ActQ1 73, ActM 25: 0.186 ± 0.012 SEM; never learned AB 98/100</title></rect>
+<text x="126.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.19</text>
+<rect x="153" y="339" width="50" height="50" rx="3" fill="#2365b7"><title>ActQ1 73, ActM 38: 0.506 ± 0.018 SEM; never learned AB 38/100</title></rect>
+<text x="178.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.51</text>
+<rect x="205" y="339" width="50" height="50" rx="3" fill="#1b559f"><title>ActQ1 73, ActM 48: 0.577 ± 0.018 SEM; never learned AB 16/100</title></rect>
+<text x="230.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="257" y="339" width="50" height="50" rx="3" fill="#1a529a"><title>ActQ1 73, ActM 58: 0.590 ± 0.018 SEM; never learned AB 25/100</title></rect>
+<text x="282.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.59</text>
+<rect x="309" y="339" width="50" height="50" rx="3" fill="#1b559f"><title>ActQ1 73, ActM 68: 0.576 ± 0.016 SEM; never learned AB 18/100</title></rect>
+<text x="334.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.58</text>
+<rect x="361" y="339" width="50" height="50" rx="3" fill="#1e5ba8"><title>ActQ1 73, ActM 73: 0.550 ± 0.019 SEM; never learned AB 28/100</title></rect>
+<text x="386.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="413" y="339" width="50" height="50" rx="3" fill="#1f5ead"><title>ActQ1 73, ActM 78: 0.537 ± 0.017 SEM; never learned AB 34/100</title></rect>
+<text x="438.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.54</text>
+<rect x="465" y="339" width="50" height="50" rx="3" fill="#2060b0"><title>ActQ1 73, ActM 83: 0.528 ± 0.016 SEM; never learned AB 59/100</title></rect>
+<text x="490.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.53</text>
+<rect x="517" y="339" width="50" height="50" rx="3" fill="#3e8ae6"><title>ActQ1 73, ActM 88: 0.352 ± 0.015 SEM; never learned AB 88/100</title></rect>
+<text x="542.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.35</text>
+<text x="92" y="420.0" font-size="12" text-anchor="end" fill="#5f5e5a">78</text>
+<rect x="101" y="391" width="50" height="50" rx="3" fill="#7eb1ef"><title>ActQ1 78, ActM 25: 0.201 ± 0.012 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.20</text>
+<rect x="153" y="391" width="50" height="50" rx="3" fill="#195199"><title>ActQ1 78, ActM 38: 0.594 ± 0.015 SEM; never learned AB 95/100</title></rect>
+<text x="178.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.59</text>
+<rect x="205" y="391" width="50" height="50" rx="3" fill="#103c75"><title>ActQ1 78, ActM 48: 0.698 ± 0.016 SEM; never learned AB 76/100</title></rect>
+<text x="230.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.70</text>
+<rect x="257" y="391" width="50" height="50" rx="3" fill="#103e78"><title>ActQ1 78, ActM 58: 0.688 ± 0.015 SEM; never learned AB 67/100</title></rect>
+<text x="282.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.69</text>
+<rect x="309" y="391" width="50" height="50" rx="3" fill="#113e79"><title>ActQ1 78, ActM 68: 0.687 ± 0.012 SEM; never learned AB 64/100</title></rect>
+<text x="334.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.69</text>
+<rect x="361" y="391" width="50" height="50" rx="3" fill="#113e79"><title>ActQ1 78, ActM 73: 0.685 ± 0.015 SEM; never learned AB 73/100</title></rect>
+<text x="386.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.69</text>
+<rect x="413" y="391" width="50" height="50" rx="3" fill="#0f3a72"><title>ActQ1 78, ActM 78: 0.706 ± 0.016 SEM; never learned AB 60/100</title></rect>
+<text x="438.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.71</text>
+<rect x="465" y="391" width="50" height="50" rx="3" fill="#113f7a"><title>ActQ1 78, ActM 83: 0.683 ± 0.015 SEM; never learned AB 85/100</title></rect>
+<text x="490.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.68</text>
+<rect x="517" y="391" width="50" height="50" rx="3" fill="#256bc0"><title>ActQ1 78, ActM 88: 0.481 ± 0.016 SEM; never learned AB 99/100</title></rect>
+<text x="542.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.48</text>
+<text x="92" y="472.0" font-size="12" text-anchor="end" fill="#5f5e5a">83</text>
+<rect x="101" y="443" width="50" height="50" rx="3" fill="#a0c6f4"><title>ActQ1 83, ActM 25: 0.115 ± 0.010 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.12</text>
+<rect x="153" y="443" width="50" height="50" rx="3" fill="#4d93e8"><title>ActQ1 83, ActM 38: 0.317 ± 0.015 SEM; never learned AB 100/100</title></rect>
+<text x="178.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.32</text>
+<rect x="205" y="443" width="50" height="50" rx="3" fill="#3987e5"><title>ActQ1 83, ActM 48: 0.363 ± 0.014 SEM; never learned AB 100/100</title></rect>
+<text x="230.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.36</text>
+<rect x="257" y="443" width="50" height="50" rx="3" fill="#3784e2"><title>ActQ1 83, ActM 58: 0.374 ± 0.015 SEM; never learned AB 100/100</title></rect>
+<text x="282.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.37</text>
+<rect x="309" y="443" width="50" height="50" rx="3" fill="#3581dd"><title>ActQ1 83, ActM 68: 0.388 ± 0.014 SEM; never learned AB 100/100</title></rect>
+<text x="334.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.39</text>
+<rect x="361" y="443" width="50" height="50" rx="3" fill="#3886e4"><title>ActQ1 83, ActM 73: 0.367 ± 0.016 SEM; never learned AB 100/100</title></rect>
+<text x="386.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.37</text>
+<rect x="413" y="443" width="50" height="50" rx="3" fill="#3079d3"><title>ActQ1 83, ActM 78: 0.420 ± 0.016 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.42</text>
+<rect x="465" y="443" width="50" height="50" rx="3" fill="#1e5ba7"><title>ActQ1 83, ActM 83: 0.553 ± 0.015 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.55</text>
+<rect x="517" y="443" width="50" height="50" rx="3" fill="#3784e1"><title>ActQ1 83, ActM 88: 0.377 ± 0.015 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">0.38</text>
+<text x="92" y="524.0" font-size="12" text-anchor="end" fill="#5f5e5a">88</text>
+<rect x="101" y="495" width="50" height="50" rx="3" fill="#a5c9f5"><title>ActQ1 88, ActM 25: 0.103 ± 0.010 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.10</text>
+<rect x="153" y="495" width="50" height="50" rx="3" fill="#9cc4f4"><title>ActQ1 88, ActM 38: 0.125 ± 0.012 SEM; never learned AB 100/100</title></rect>
+<text x="178.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.12</text>
+<rect x="205" y="495" width="50" height="50" rx="3" fill="#8fbcf2"><title>ActQ1 88, ActM 48: 0.157 ± 0.011 SEM; never learned AB 100/100</title></rect>
+<text x="230.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.16</text>
+<rect x="257" y="495" width="50" height="50" rx="3" fill="#95c0f3"><title>ActQ1 88, ActM 58: 0.142 ± 0.010 SEM; never learned AB 100/100</title></rect>
+<text x="282.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.14</text>
+<rect x="309" y="495" width="50" height="50" rx="3" fill="#9ac2f3"><title>ActQ1 88, ActM 68: 0.132 ± 0.010 SEM; never learned AB 100/100</title></rect>
+<text x="334.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.13</text>
+<rect x="361" y="495" width="50" height="50" rx="3" fill="#91bdf2"><title>ActQ1 88, ActM 73: 0.152 ± 0.009 SEM; never learned AB 100/100</title></rect>
+<text x="386.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.15</text>
+<rect x="413" y="495" width="50" height="50" rx="3" fill="#89b8f1"><title>ActQ1 88, ActM 78: 0.173 ± 0.011 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.17</text>
+<rect x="465" y="495" width="50" height="50" rx="3" fill="#81b3ef"><title>ActQ1 88, ActM 83: 0.192 ± 0.011 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.19</text>
+<rect x="517" y="495" width="50" height="50" rx="3" fill="#9cc4f4"><title>ActQ1 88, ActM 88: 0.126 ± 0.012 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">0.13</text>
+<text x="126.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="178.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">38</text>
+<text x="230.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">48</text>
+<text x="282.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">58</text>
+<text x="334.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">68</text>
+<text x="386.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="438.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">78</text>
+<text x="490.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">83</text>
+<text x="542.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">88</text>
+<text x="334.0" y="584" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActM snapshot cycle (CA3→CA1)</text>
+<text transform="translate(56,312.0) rotate(-90)" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActQ1 snapshot cycle</text>
+</g>
+<g transform="translate(1196,70)">
+<text x="100" y="52" font-size="15" font-weight="600" fill="#1f1f1d">AB retained: continuous − discrete</text>
+<text x="92" y="108.0" font-size="12" text-anchor="end" fill="#5f5e5a">25</text>
+<rect x="101" y="79" width="50" height="50" rx="3" fill="#eacbbc"><title>ActQ1 25, ActM 25: -0.162 [-0.215, -0.109]</title></rect>
+<text x="126.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.16*</text>
+<rect x="153" y="79" width="50" height="50" rx="3" fill="#f0ded5"><title>ActQ1 25, ActM 38: -0.088 [-0.137, -0.039]</title></rect>
+<text x="178.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.09*</text>
+<rect x="205" y="79" width="50" height="50" rx="3" fill="#f2e4dc"><title>ActQ1 25, ActM 48: -0.068 [-0.114, -0.022]</title></rect>
+<text x="230.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.07*</text>
+<rect x="257" y="79" width="50" height="50" rx="3" fill="#f1e1d8"><title>ActQ1 25, ActM 58: -0.078 [-0.120, -0.036]</title></rect>
+<text x="282.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.08*</text>
+<rect x="309" y="79" width="50" height="50" rx="3" fill="#f2e5dd"><title>ActQ1 25, ActM 68: -0.065 [-0.112, -0.018]</title></rect>
+<text x="334.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.06*</text>
+<rect x="361" y="79" width="50" height="50" rx="3" fill="#f2e4dc"><title>ActQ1 25, ActM 73: -0.067 [-0.110, -0.024]</title></rect>
+<text x="386.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.07*</text>
+<rect x="413" y="79" width="50" height="50" rx="3" fill="#87a0e5"><title>ActQ1 25, ActM 78: +0.347 [+0.295, +0.399]</title></rect>
+<text x="438.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.35*</text>
+<rect x="465" y="79" width="50" height="50" rx="3" fill="#4e74de"><title>ActQ1 25, ActM 83: +0.524 [+0.484, +0.564]</title></rect>
+<text x="490.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.52*</text>
+<rect x="517" y="79" width="50" height="50" rx="3" fill="#5b7ee0"><title>ActQ1 25, ActM 88: +0.483 [+0.455, +0.511]</title></rect>
+<text x="542.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.48*</text>
+<text x="92" y="160.0" font-size="12" text-anchor="end" fill="#5f5e5a">38</text>
+<rect x="101" y="131" width="50" height="50" rx="3" fill="#a8b9e9"><title>ActQ1 38, ActM 25: +0.244 [+0.211, +0.277]</title></rect>
+<text x="126.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.24*</text>
+<rect x="153" y="131" width="50" height="50" rx="3" fill="#e9c8b8"><title>ActQ1 38, ActM 38: -0.173 [-0.219, -0.127]</title></rect>
+<text x="178.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.17*</text>
+<rect x="205" y="131" width="50" height="50" rx="3" fill="#f5f0ec"><title>ActQ1 38, ActM 48: -0.021 [-0.066, +0.024]</title></rect>
+<text x="230.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.02</text>
+<rect x="257" y="131" width="50" height="50" rx="3" fill="#f5efea"><title>ActQ1 38, ActM 58: -0.026 [-0.070, +0.018]</title></rect>
+<text x="282.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.03</text>
+<rect x="309" y="131" width="50" height="50" rx="3" fill="#f0ded4"><title>ActQ1 38, ActM 68: -0.091 [-0.139, -0.043]</title></rect>
+<text x="334.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.09*</text>
+<rect x="361" y="131" width="50" height="50" rx="3" fill="#f0ddd3"><title>ActQ1 38, ActM 73: -0.093 [-0.134, -0.052]</title></rect>
+<text x="386.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.09*</text>
+<rect x="413" y="131" width="50" height="50" rx="3" fill="#94aae7"><title>ActQ1 38, ActM 78: +0.307 [+0.265, +0.349]</title></rect>
+<text x="438.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.31*</text>
+<rect x="465" y="131" width="50" height="50" rx="3" fill="#4b72de"><title>ActQ1 38, ActM 83: +0.533 [+0.501, +0.565]</title></rect>
+<text x="490.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.53*</text>
+<rect x="517" y="131" width="50" height="50" rx="3" fill="#7a95e3"><title>ActQ1 38, ActM 88: +0.389 [+0.359, +0.419]</title></rect>
+<text x="542.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.39*</text>
+<text x="92" y="212.0" font-size="12" text-anchor="end" fill="#5f5e5a">48</text>
+<rect x="101" y="183" width="50" height="50" rx="3" fill="#c4cfed"><title>ActQ1 48, ActM 25: +0.158 [+0.134, +0.182]</title></rect>
+<text x="126.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.16*</text>
+<rect x="153" y="183" width="50" height="50" rx="3" fill="#f2e4dc"><title>ActQ1 48, ActM 38: -0.067 [-0.118, -0.016]</title></rect>
+<text x="178.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.07*</text>
+<rect x="205" y="183" width="50" height="50" rx="3" fill="#f5eee9"><title>ActQ1 48, ActM 48: -0.029 [-0.072, +0.014]</title></rect>
+<text x="230.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.03</text>
+<rect x="257" y="183" width="50" height="50" rx="3" fill="#f6f1ed"><title>ActQ1 48, ActM 58: -0.019 [-0.070, +0.032]</title></rect>
+<text x="282.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.02</text>
+<rect x="309" y="183" width="50" height="50" rx="3" fill="#f5f0eb"><title>ActQ1 48, ActM 68: -0.023 [-0.062, +0.016]</title></rect>
+<text x="334.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.02</text>
+<rect x="361" y="183" width="50" height="50" rx="3" fill="#f0ded5"><title>ActQ1 48, ActM 73: -0.088 [-0.136, -0.040]</title></rect>
+<text x="386.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.09*</text>
+<rect x="413" y="183" width="50" height="50" rx="3" fill="#92a8e6"><title>ActQ1 48, ActM 78: +0.313 [+0.272, +0.354]</title></rect>
+<text x="438.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.31*</text>
+<rect x="465" y="183" width="50" height="50" rx="3" fill="#4a71de"><title>ActQ1 48, ActM 83: +0.537 [+0.503, +0.571]</title></rect>
+<text x="490.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.54*</text>
+<rect x="517" y="183" width="50" height="50" rx="3" fill="#7f9ae4"><title>ActQ1 48, ActM 88: +0.371 [+0.338, +0.404]</title></rect>
+<text x="542.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.37*</text>
+<text x="92" y="264.0" font-size="12" text-anchor="end" fill="#5f5e5a">58</text>
+<rect x="101" y="235" width="50" height="50" rx="3" fill="#d8deef"><title>ActQ1 58, ActM 25: +0.095 [+0.073, +0.117]</title></rect>
+<text x="126.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.10*</text>
+<rect x="153" y="235" width="50" height="50" rx="3" fill="#edd3c6"><title>ActQ1 58, ActM 38: -0.131 [-0.175, -0.087]</title></rect>
+<text x="178.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.13*</text>
+<rect x="205" y="235" width="50" height="50" rx="3" fill="#f2e5dd"><title>ActQ1 58, ActM 48: -0.064 [-0.109, -0.019]</title></rect>
+<text x="230.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.06*</text>
+<rect x="257" y="235" width="50" height="50" rx="3" fill="#f5f0eb"><title>ActQ1 58, ActM 58: -0.022 [-0.062, +0.018]</title></rect>
+<text x="282.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.02</text>
+<rect x="309" y="235" width="50" height="50" rx="3" fill="#f3e9e3"><title>ActQ1 58, ActM 68: -0.048 [-0.092, -0.004]</title></rect>
+<text x="334.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.05*</text>
+<rect x="361" y="235" width="50" height="50" rx="3" fill="#f0ddd4"><title>ActQ1 58, ActM 73: -0.092 [-0.137, -0.047]</title></rect>
+<text x="386.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.09*</text>
+<rect x="413" y="235" width="50" height="50" rx="3" fill="#87a0e5"><title>ActQ1 58, ActM 78: +0.347 [+0.302, +0.392]</title></rect>
+<text x="438.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.35*</text>
+<rect x="465" y="235" width="50" height="50" rx="3" fill="#5075de"><title>ActQ1 58, ActM 83: +0.518 [+0.484, +0.552]</title></rect>
+<text x="490.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.52*</text>
+<rect x="517" y="235" width="50" height="50" rx="3" fill="#859ee5"><title>ActQ1 58, ActM 88: +0.355 [+0.325, +0.385]</title></rect>
+<text x="542.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.35*</text>
+<text x="92" y="316.0" font-size="12" text-anchor="end" fill="#5f5e5a">68</text>
+<rect x="101" y="287" width="50" height="50" rx="3" fill="#cbd4ee"><title>ActQ1 68, ActM 25: +0.136 [+0.114, +0.158]</title></rect>
+<text x="126.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.14*</text>
+<rect x="153" y="287" width="50" height="50" rx="3" fill="#eed7cc"><title>ActQ1 68, ActM 38: -0.115 [-0.156, -0.074]</title></rect>
+<text x="178.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.12*</text>
+<rect x="205" y="287" width="50" height="50" rx="3" fill="#f1e0d7"><title>ActQ1 68, ActM 48: -0.082 [-0.129, -0.035]</title></rect>
+<text x="230.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.08*</text>
+<rect x="257" y="287" width="50" height="50" rx="3" fill="#f6f2ee"><title>ActQ1 68, ActM 58: -0.015 [-0.059, +0.029]</title></rect>
+<text x="282.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.02</text>
+<rect x="309" y="287" width="50" height="50" rx="3" fill="#f2e5dd"><title>ActQ1 68, ActM 68: -0.063 [-0.105, -0.021]</title></rect>
+<text x="334.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.06*</text>
+<rect x="361" y="287" width="50" height="50" rx="3" fill="#f5f0eb"><title>ActQ1 68, ActM 73: -0.024 [-0.074, +0.026]</title></rect>
+<text x="386.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.02</text>
+<rect x="413" y="287" width="50" height="50" rx="3" fill="#809ae4"><title>ActQ1 68, ActM 78: +0.369 [+0.325, +0.413]</title></rect>
+<text x="438.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.37*</text>
+<rect x="465" y="287" width="50" height="50" rx="3" fill="#5075de"><title>ActQ1 68, ActM 83: +0.519 [+0.486, +0.552]</title></rect>
+<text x="490.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.52*</text>
+<rect x="517" y="287" width="50" height="50" rx="3" fill="#92a8e7"><title>ActQ1 68, ActM 88: +0.312 [+0.281, +0.343]</title></rect>
+<text x="542.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.31*</text>
+<text x="92" y="368.0" font-size="12" text-anchor="end" fill="#5f5e5a">73</text>
+<rect x="101" y="339" width="50" height="50" rx="3" fill="#c1ccec"><title>ActQ1 73, ActM 25: +0.168 [+0.141, +0.195]</title></rect>
+<text x="126.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.17*</text>
+<rect x="153" y="339" width="50" height="50" rx="3" fill="#f0dfd6"><title>ActQ1 73, ActM 38: -0.086 [-0.133, -0.039]</title></rect>
+<text x="178.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.09*</text>
+<rect x="205" y="339" width="50" height="50" rx="3" fill="#f4ebe5"><title>ActQ1 73, ActM 48: -0.041 [-0.089, +0.007]</title></rect>
+<text x="230.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.04</text>
+<rect x="257" y="339" width="50" height="50" rx="3" fill="#f2f3f2"><title>ActQ1 73, ActM 58: +0.014 [-0.031, +0.059]</title></rect>
+<text x="282.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.01</text>
+<rect x="309" y="339" width="50" height="50" rx="3" fill="#f6f4f1"><title>ActQ1 73, ActM 68: -0.007 [-0.050, +0.036]</title></rect>
+<text x="334.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.01</text>
+<rect x="361" y="339" width="50" height="50" rx="3" fill="#f5eee9"><title>ActQ1 73, ActM 73: -0.029 [-0.080, +0.022]</title></rect>
+<text x="386.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.03</text>
+<rect x="413" y="339" width="50" height="50" rx="3" fill="#8aa2e6"><title>ActQ1 73, ActM 78: +0.338 [+0.294, +0.382]</title></rect>
+<text x="438.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.34*</text>
+<rect x="465" y="339" width="50" height="50" rx="3" fill="#5378df"><title>ActQ1 73, ActM 83: +0.509 [+0.476, +0.542]</title></rect>
+<text x="490.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.51*</text>
+<rect x="517" y="339" width="50" height="50" rx="3" fill="#89a1e5"><title>ActQ1 73, ActM 88: +0.342 [+0.313, +0.371]</title></rect>
+<text x="542.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.34*</text>
+<text x="92" y="420.0" font-size="12" text-anchor="end" fill="#5f5e5a">78</text>
+<rect x="101" y="391" width="50" height="50" rx="3" fill="#bdcaec"><title>ActQ1 78, ActM 25: +0.179 [+0.154, +0.204]</title></rect>
+<text x="126.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.18*</text>
+<rect x="153" y="391" width="50" height="50" rx="3" fill="#d9dfef"><title>ActQ1 78, ActM 38: +0.094 [+0.052, +0.136]</title></rect>
+<text x="178.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.09*</text>
+<rect x="205" y="391" width="50" height="50" rx="3" fill="#cdd5ee"><title>ActQ1 78, ActM 48: +0.131 [+0.093, +0.169]</title></rect>
+<text x="230.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.13*</text>
+<rect x="257" y="391" width="50" height="50" rx="3" fill="#cbd4ee"><title>ActQ1 78, ActM 58: +0.137 [+0.095, +0.179]</title></rect>
+<text x="282.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.14*</text>
+<rect x="309" y="391" width="50" height="50" rx="3" fill="#ced6ee"><title>ActQ1 78, ActM 68: +0.127 [+0.085, +0.169]</title></rect>
+<text x="334.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.13*</text>
+<rect x="361" y="391" width="50" height="50" rx="3" fill="#c8d2ed"><title>ActQ1 78, ActM 73: +0.145 [+0.105, +0.185]</title></rect>
+<text x="386.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.14*</text>
+<rect x="413" y="391" width="50" height="50" rx="3" fill="#4b72de"><title>ActQ1 78, ActM 78: +0.532 [+0.494, +0.570]</title></rect>
+<text x="438.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.53*</text>
+<rect x="465" y="391" width="50" height="50" rx="3" fill="#1d4ed8"><title>ActQ1 78, ActM 83: +0.676 [+0.645, +0.707]</title></rect>
+<text x="490.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.68*</text>
+<rect x="517" y="391" width="50" height="50" rx="3" fill="#5c7ee0"><title>ActQ1 78, ActM 88: +0.481 [+0.449, +0.513]</title></rect>
+<text x="542.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.48*</text>
+<text x="92" y="472.0" font-size="12" text-anchor="end" fill="#5f5e5a">83</text>
+<rect x="101" y="443" width="50" height="50" rx="3" fill="#dce1f0"><title>ActQ1 83, ActM 25: +0.085 [+0.064, +0.106]</title></rect>
+<text x="126.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.09*</text>
+<rect x="153" y="443" width="50" height="50" rx="3" fill="#c0ccec"><title>ActQ1 83, ActM 38: +0.170 [+0.138, +0.202]</title></rect>
+<text x="178.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.17*</text>
+<rect x="205" y="443" width="50" height="50" rx="3" fill="#b8c6eb"><title>ActQ1 83, ActM 48: +0.194 [+0.159, +0.229]</title></rect>
+<text x="230.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.19*</text>
+<rect x="257" y="443" width="50" height="50" rx="3" fill="#acbcea"><title>ActQ1 83, ActM 58: +0.233 [+0.196, +0.270]</title></rect>
+<text x="282.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.23*</text>
+<rect x="309" y="443" width="50" height="50" rx="3" fill="#aebeea"><title>ActQ1 83, ActM 68: +0.225 [+0.184, +0.266]</title></rect>
+<text x="334.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.23*</text>
+<rect x="361" y="443" width="50" height="50" rx="3" fill="#aebeea"><title>ActQ1 83, ActM 73: +0.225 [+0.185, +0.265]</title></rect>
+<text x="386.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.23*</text>
+<rect x="413" y="443" width="50" height="50" rx="3" fill="#839de5"><title>ActQ1 83, ActM 78: +0.359 [+0.325, +0.393]</title></rect>
+<text x="438.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.36*</text>
+<rect x="465" y="443" width="50" height="50" rx="3" fill="#4e74de"><title>ActQ1 83, ActM 83: +0.523 [+0.491, +0.555]</title></rect>
+<text x="490.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.52*</text>
+<rect x="517" y="443" width="50" height="50" rx="3" fill="#7f99e4"><title>ActQ1 83, ActM 88: +0.373 [+0.343, +0.403]</title></rect>
+<text x="542.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+0.37*</text>
+<text x="92" y="524.0" font-size="12" text-anchor="end" fill="#5f5e5a">88</text>
+<rect x="101" y="495" width="50" height="50" rx="3" fill="#f7f5f2"><title>ActQ1 88, ActM 25: -0.002 [-0.029, +0.025]</title></rect>
+<text x="126.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.00</text>
+<rect x="153" y="495" width="50" height="50" rx="3" fill="#f4ece6"><title>ActQ1 88, ActM 38: -0.039 [-0.071, -0.007]</title></rect>
+<text x="178.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.04*</text>
+<rect x="205" y="495" width="50" height="50" rx="3" fill="#e3e7f1"><title>ActQ1 88, ActM 48: +0.061 [+0.033, +0.089]</title></rect>
+<text x="230.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.06*</text>
+<rect x="257" y="495" width="50" height="50" rx="3" fill="#e6e9f1"><title>ActQ1 88, ActM 58: +0.053 [+0.027, +0.079]</title></rect>
+<text x="282.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.05*</text>
+<rect x="309" y="495" width="50" height="50" rx="3" fill="#eeeff2"><title>ActQ1 88, ActM 68: +0.028 [+0.000, +0.056]</title></rect>
+<text x="334.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.03*</text>
+<rect x="361" y="495" width="50" height="50" rx="3" fill="#e4e8f1"><title>ActQ1 88, ActM 73: +0.058 [+0.033, +0.083]</title></rect>
+<text x="386.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.06*</text>
+<rect x="413" y="495" width="50" height="50" rx="3" fill="#ced7ee"><title>ActQ1 88, ActM 78: +0.126 [+0.103, +0.149]</title></rect>
+<text x="438.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.13*</text>
+<rect x="465" y="495" width="50" height="50" rx="3" fill="#c2cdec"><title>ActQ1 88, ActM 83: +0.165 [+0.141, +0.189]</title></rect>
+<text x="490.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.17*</text>
+<rect x="517" y="495" width="50" height="50" rx="3" fill="#cfd7ee"><title>ActQ1 88, ActM 88: +0.123 [+0.100, +0.146]</title></rect>
+<text x="542.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.12*</text>
+<text x="126.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="178.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">38</text>
+<text x="230.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">48</text>
+<text x="282.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">58</text>
+<text x="334.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">68</text>
+<text x="386.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="438.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">78</text>
+<text x="490.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">83</text>
+<text x="542.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">88</text>
+<text x="334.0" y="584" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActM snapshot cycle (CA3→CA1)</text>
+<text transform="translate(56,312.0) rotate(-90)" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActQ1 snapshot cycle</text>
+</g>
+<g transform="translate(0,686)">
+<text x="100" y="52" font-size="15" font-weight="600" fill="#1f1f1d">Epochs to learn AB — both discrete</text>
+<text x="92" y="108.0" font-size="12" text-anchor="end" fill="#5f5e5a">25</text>
+<rect x="101" y="79" width="50" height="50" rx="3" fill="#bdd8f9"><title>ActQ1 25, ActM 25: 2.890 ± 0.176 SEM; never learned AB 2/100</title></rect>
+<text x="126.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">2.9</text>
+<rect x="153" y="79" width="50" height="50" rx="3" fill="#cde2fb"><title>ActQ1 25, ActM 38: 2.460 ± 0.074 SEM; never learned AB 0/100</title></rect>
+<text x="178.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">2.5</text>
+<rect x="205" y="79" width="50" height="50" rx="3" fill="#bfd9f9"><title>ActQ1 25, ActM 48: 2.840 ± 0.087 SEM; never learned AB 0/100</title></rect>
+<text x="230.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">2.8</text>
+<rect x="257" y="79" width="50" height="50" rx="3" fill="#bfd9f9"><title>ActQ1 25, ActM 58: 2.830 ± 0.094 SEM; never learned AB 0/100</title></rect>
+<text x="282.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">2.8</text>
+<rect x="309" y="79" width="50" height="50" rx="3" fill="#bfd9f9"><title>ActQ1 25, ActM 68: 2.830 ± 0.093 SEM; never learned AB 0/100</title></rect>
+<text x="334.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">2.8</text>
+<rect x="361" y="79" width="50" height="50" rx="3" fill="#bdd8f9"><title>ActQ1 25, ActM 73: 2.890 ± 0.080 SEM; never learned AB 0/100</title></rect>
+<text x="386.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">2.9</text>
+<rect x="413" y="79" width="50" height="50" rx="3" fill="#2b72c9"><title>ActQ1 25, ActM 78: 7.140 ± 0.275 SEM; never learned AB 38/100</title></rect>
+<text x="438.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">7.1</text>
+<rect x="465" y="79" width="50" height="50" rx="3" fill="#0d376d"><title>ActQ1 25, ActM 83: 9.950 ± 0.041 SEM; never learned AB 98/100</title></rect>
+<text x="490.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.9</text>
+<rect x="517" y="79" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 25, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="160.0" font-size="12" text-anchor="end" fill="#5f5e5a">38</text>
+<rect x="101" y="131" width="50" height="50" rx="3" fill="#1a539b"><title>ActQ1 38, ActM 25: 8.550 ± 0.281 SEM; never learned AB 78/100</title></rect>
+<text x="126.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.6</text>
+<rect x="153" y="131" width="50" height="50" rx="3" fill="#7eb1ef"><title>ActQ1 38, ActM 38: 4.550 ± 0.263 SEM; never learned AB 12/100</title></rect>
+<text x="178.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.5</text>
+<rect x="205" y="131" width="50" height="50" rx="3" fill="#81b3ef"><title>ActQ1 38, ActM 48: 4.470 ± 0.250 SEM; never learned AB 10/100</title></rect>
+<text x="230.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.5</text>
+<rect x="257" y="131" width="50" height="50" rx="3" fill="#94bff2"><title>ActQ1 38, ActM 58: 3.970 ± 0.222 SEM; never learned AB 9/100</title></rect>
+<text x="282.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.0</text>
+<rect x="309" y="131" width="50" height="50" rx="3" fill="#84b5f0"><title>ActQ1 38, ActM 68: 4.380 ± 0.260 SEM; never learned AB 9/100</title></rect>
+<text x="334.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.4</text>
+<rect x="361" y="131" width="50" height="50" rx="3" fill="#83b4f0"><title>ActQ1 38, ActM 73: 4.420 ± 0.237 SEM; never learned AB 6/100</title></rect>
+<text x="386.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.4</text>
+<rect x="413" y="131" width="50" height="50" rx="3" fill="#276dc3"><title>ActQ1 38, ActM 78: 7.350 ± 0.240 SEM; never learned AB 31/100</title></rect>
+<text x="438.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">7.3</text>
+<rect x="465" y="131" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 38, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="131" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 38, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="212.0" font-size="12" text-anchor="end" fill="#5f5e5a">48</text>
+<rect x="101" y="183" width="50" height="50" rx="3" fill="#134584"><title>ActQ1 48, ActM 25: 9.260 ± 0.226 SEM; never learned AB 90/100</title></rect>
+<text x="126.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.3</text>
+<rect x="153" y="183" width="50" height="50" rx="3" fill="#6ba6ec"><title>ActQ1 48, ActM 38: 5.030 ± 0.289 SEM; never learned AB 19/100</title></rect>
+<text x="178.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.0</text>
+<rect x="205" y="183" width="50" height="50" rx="3" fill="#6fa8ec"><title>ActQ1 48, ActM 48: 4.930 ± 0.278 SEM; never learned AB 16/100</title></rect>
+<text x="230.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.9</text>
+<rect x="257" y="183" width="50" height="50" rx="3" fill="#71a9ed"><title>ActQ1 48, ActM 58: 4.880 ± 0.267 SEM; never learned AB 15/100</title></rect>
+<text x="282.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.9</text>
+<rect x="309" y="183" width="50" height="50" rx="3" fill="#6ea8ec"><title>ActQ1 48, ActM 68: 4.940 ± 0.253 SEM; never learned AB 13/100</title></rect>
+<text x="334.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.9</text>
+<rect x="361" y="183" width="50" height="50" rx="3" fill="#73abed"><title>ActQ1 48, ActM 73: 4.820 ± 0.264 SEM; never learned AB 15/100</title></rect>
+<text x="386.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.8</text>
+<rect x="413" y="183" width="50" height="50" rx="3" fill="#1c58a3"><title>ActQ1 48, ActM 78: 8.330 ± 0.197 SEM; never learned AB 46/100</title></rect>
+<text x="438.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.3</text>
+<rect x="465" y="183" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 48, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="183" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 48, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="264.0" font-size="12" text-anchor="end" fill="#5f5e5a">58</text>
+<rect x="101" y="235" width="50" height="50" rx="3" fill="#12417e"><title>ActQ1 58, ActM 25: 9.440 ± 0.184 SEM; never learned AB 91/100</title></rect>
+<text x="126.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.4</text>
+<rect x="153" y="235" width="50" height="50" rx="3" fill="#73aaed"><title>ActQ1 58, ActM 38: 4.830 ± 0.278 SEM; never learned AB 15/100</title></rect>
+<text x="178.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.8</text>
+<rect x="205" y="235" width="50" height="50" rx="3" fill="#65a2eb"><title>ActQ1 58, ActM 48: 5.170 ± 0.287 SEM; never learned AB 21/100</title></rect>
+<text x="230.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.2</text>
+<rect x="257" y="235" width="50" height="50" rx="3" fill="#6aa5ec"><title>ActQ1 58, ActM 58: 5.040 ± 0.282 SEM; never learned AB 18/100</title></rect>
+<text x="282.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.0</text>
+<rect x="309" y="235" width="50" height="50" rx="3" fill="#73abed"><title>ActQ1 58, ActM 68: 4.820 ± 0.265 SEM; never learned AB 12/100</title></rect>
+<text x="334.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.8</text>
+<rect x="361" y="235" width="50" height="50" rx="3" fill="#66a3eb"><title>ActQ1 58, ActM 73: 5.140 ± 0.261 SEM; never learned AB 15/100</title></rect>
+<text x="386.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.1</text>
+<rect x="413" y="235" width="50" height="50" rx="3" fill="#1e5ba8"><title>ActQ1 58, ActM 78: 8.180 ± 0.206 SEM; never learned AB 45/100</title></rect>
+<text x="438.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.2</text>
+<rect x="465" y="235" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 58, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="235" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 58, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="316.0" font-size="12" text-anchor="end" fill="#5f5e5a">68</text>
+<rect x="101" y="287" width="50" height="50" rx="3" fill="#12417d"><title>ActQ1 68, ActM 25: 9.470 ± 0.183 SEM; never learned AB 92/100</title></rect>
+<text x="126.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.5</text>
+<rect x="153" y="287" width="50" height="50" rx="3" fill="#79aeee"><title>ActQ1 68, ActM 38: 4.660 ± 0.285 SEM; never learned AB 16/100</title></rect>
+<text x="178.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.7</text>
+<rect x="205" y="287" width="50" height="50" rx="3" fill="#68a4eb"><title>ActQ1 68, ActM 48: 5.090 ± 0.270 SEM; never learned AB 17/100</title></rect>
+<text x="230.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.1</text>
+<rect x="257" y="287" width="50" height="50" rx="3" fill="#6fa8ec"><title>ActQ1 68, ActM 58: 4.930 ± 0.276 SEM; never learned AB 15/100</title></rect>
+<text x="282.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.9</text>
+<rect x="309" y="287" width="50" height="50" rx="3" fill="#69a4eb"><title>ActQ1 68, ActM 68: 5.080 ± 0.268 SEM; never learned AB 16/100</title></rect>
+<text x="334.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.1</text>
+<rect x="361" y="287" width="50" height="50" rx="3" fill="#78aeee"><title>ActQ1 68, ActM 73: 4.690 ± 0.260 SEM; never learned AB 11/100</title></rect>
+<text x="386.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.7</text>
+<rect x="413" y="287" width="50" height="50" rx="3" fill="#1d5aa6"><title>ActQ1 68, ActM 78: 8.220 ± 0.208 SEM; never learned AB 45/100</title></rect>
+<text x="438.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.2</text>
+<rect x="465" y="287" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 68, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="287" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 68, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="368.0" font-size="12" text-anchor="end" fill="#5f5e5a">73</text>
+<rect x="101" y="339" width="50" height="50" rx="3" fill="#103c75"><title>ActQ1 73, ActM 25: 9.710 ± 0.146 SEM; never learned AB 96/100</title></rect>
+<text x="126.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.7</text>
+<rect x="153" y="339" width="50" height="50" rx="3" fill="#6ea8ec"><title>ActQ1 73, ActM 38: 4.940 ± 0.272 SEM; never learned AB 13/100</title></rect>
+<text x="178.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.9</text>
+<rect x="205" y="339" width="50" height="50" rx="3" fill="#7aafee"><title>ActQ1 73, ActM 48: 4.630 ± 0.239 SEM; never learned AB 11/100</title></rect>
+<text x="230.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.6</text>
+<rect x="257" y="339" width="50" height="50" rx="3" fill="#69a5eb"><title>ActQ1 73, ActM 58: 5.070 ± 0.276 SEM; never learned AB 16/100</title></rect>
+<text x="282.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.1</text>
+<rect x="309" y="339" width="50" height="50" rx="3" fill="#68a4eb"><title>ActQ1 73, ActM 68: 5.100 ± 0.274 SEM; never learned AB 16/100</title></rect>
+<text x="334.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.1</text>
+<rect x="361" y="339" width="50" height="50" rx="3" fill="#70a9ec"><title>ActQ1 73, ActM 73: 4.900 ± 0.253 SEM; never learned AB 12/100</title></rect>
+<text x="386.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.9</text>
+<rect x="413" y="339" width="50" height="50" rx="3" fill="#1e5ca9"><title>ActQ1 73, ActM 78: 8.150 ± 0.223 SEM; never learned AB 48/100</title></rect>
+<text x="438.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.2</text>
+<rect x="465" y="339" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 73, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="339" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 73, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="420.0" font-size="12" text-anchor="end" fill="#5f5e5a">78</text>
+<rect x="101" y="391" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 78, ActM 25: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="153" y="391" width="50" height="50" rx="3" fill="#0f3b73"><title>ActQ1 78, ActM 38: 9.750 ± 0.110 SEM; never learned AB 94/100</title></rect>
+<text x="178.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.8</text>
+<rect x="205" y="391" width="50" height="50" rx="3" fill="#0f3b74"><title>ActQ1 78, ActM 48: 9.740 ± 0.112 SEM; never learned AB 93/100</title></rect>
+<text x="230.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.7</text>
+<rect x="257" y="391" width="50" height="50" rx="3" fill="#113e78"><title>ActQ1 78, ActM 58: 9.600 ± 0.133 SEM; never learned AB 88/100</title></rect>
+<text x="282.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.6</text>
+<rect x="309" y="391" width="50" height="50" rx="3" fill="#103d76"><title>ActQ1 78, ActM 68: 9.660 ± 0.115 SEM; never learned AB 89/100</title></rect>
+<text x="334.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.7</text>
+<rect x="361" y="391" width="50" height="50" rx="3" fill="#0f3b74"><title>ActQ1 78, ActM 73: 9.740 ± 0.098 SEM; never learned AB 92/100</title></rect>
+<text x="386.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.7</text>
+<rect x="413" y="391" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 78, ActM 78: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="465" y="391" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 78, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="391" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 78, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="472.0" font-size="12" text-anchor="end" fill="#5f5e5a">83</text>
+<rect x="101" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 25: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="153" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 38: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="178.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="205" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 48: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="230.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="257" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 58: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="282.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="309" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 68: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="334.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="361" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 73: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="386.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="413" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 78: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="465" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="524.0" font-size="12" text-anchor="end" fill="#5f5e5a">88</text>
+<rect x="101" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 25: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="153" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 38: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="178.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="205" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 48: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="230.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="257" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 58: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="282.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="309" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 68: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="334.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="361" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 73: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="386.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="413" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 78: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="465" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="126.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="178.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">38</text>
+<text x="230.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">48</text>
+<text x="282.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">58</text>
+<text x="334.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">68</text>
+<text x="386.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="438.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">78</text>
+<text x="490.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">83</text>
+<text x="542.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">88</text>
+<text x="334.0" y="584" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActM snapshot cycle (CA3→CA1)</text>
+<text transform="translate(56,312.0) rotate(-90)" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActQ1 snapshot cycle</text>
+</g>
+<g transform="translate(598,686)">
+<text x="100" y="52" font-size="15" font-weight="600" fill="#1f1f1d">Epochs to learn AB — both continuous</text>
+<text x="92" y="108.0" font-size="12" text-anchor="end" fill="#5f5e5a">25</text>
+<rect x="101" y="79" width="50" height="50" rx="3" fill="#337ed9"><title>ActQ1 25, ActM 25: 6.620 ± 0.280 SEM; never learned AB 31/100</title></rect>
+<text x="126.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.6</text>
+<rect x="153" y="79" width="50" height="50" rx="3" fill="#5f9fea"><title>ActQ1 25, ActM 38: 5.300 ± 0.279 SEM; never learned AB 15/100</title></rect>
+<text x="178.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.3</text>
+<rect x="205" y="79" width="50" height="50" rx="3" fill="#81b3ef"><title>ActQ1 25, ActM 48: 4.460 ± 0.254 SEM; never learned AB 10/100</title></rect>
+<text x="230.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.5</text>
+<rect x="257" y="79" width="50" height="50" rx="3" fill="#7cb0ef"><title>ActQ1 25, ActM 58: 4.580 ± 0.243 SEM; never learned AB 10/100</title></rect>
+<text x="282.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">4.6</text>
+<rect x="309" y="79" width="50" height="50" rx="3" fill="#6da7ec"><title>ActQ1 25, ActM 68: 4.980 ± 0.232 SEM; never learned AB 8/100</title></rect>
+<text x="334.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.0</text>
+<rect x="361" y="79" width="50" height="50" rx="3" fill="#589ae9"><title>ActQ1 25, ActM 73: 5.480 ± 0.245 SEM; never learned AB 13/100</title></rect>
+<text x="386.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.5</text>
+<rect x="413" y="79" width="50" height="50" rx="3" fill="#438de6"><title>ActQ1 25, ActM 78: 5.990 ± 0.263 SEM; never learned AB 15/100</title></rect>
+<text x="438.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">6.0</text>
+<rect x="465" y="79" width="50" height="50" rx="3" fill="#1d59a5"><title>ActQ1 25, ActM 83: 8.260 ± 0.207 SEM; never learned AB 45/100</title></rect>
+<text x="490.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.3</text>
+<rect x="517" y="79" width="50" height="50" rx="3" fill="#134380"><title>ActQ1 25, ActM 88: 9.370 ± 0.113 SEM; never learned AB 72/100</title></rect>
+<text x="542.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.4</text>
+<text x="92" y="160.0" font-size="12" text-anchor="end" fill="#5f5e5a">38</text>
+<rect x="101" y="131" width="50" height="50" rx="3" fill="#0e386f"><title>ActQ1 38, ActM 25: 9.880 ± 0.066 SEM; never learned AB 96/100</title></rect>
+<text x="126.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.9</text>
+<rect x="153" y="131" width="50" height="50" rx="3" fill="#2b72ca"><title>ActQ1 38, ActM 38: 7.130 ± 0.285 SEM; never learned AB 38/100</title></rect>
+<text x="178.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">7.1</text>
+<rect x="205" y="131" width="50" height="50" rx="3" fill="#3581dd"><title>ActQ1 38, ActM 48: 6.480 ± 0.299 SEM; never learned AB 34/100</title></rect>
+<text x="230.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.5</text>
+<rect x="257" y="131" width="50" height="50" rx="3" fill="#468fe7"><title>ActQ1 38, ActM 58: 5.910 ± 0.288 SEM; never learned AB 22/100</title></rect>
+<text x="282.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.9</text>
+<rect x="309" y="131" width="50" height="50" rx="3" fill="#4a92e7"><title>ActQ1 38, ActM 68: 5.810 ± 0.293 SEM; never learned AB 24/100</title></rect>
+<text x="334.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.8</text>
+<rect x="361" y="131" width="50" height="50" rx="3" fill="#3987e5"><title>ActQ1 38, ActM 73: 6.230 ± 0.284 SEM; never learned AB 26/100</title></rect>
+<text x="386.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.2</text>
+<rect x="413" y="131" width="50" height="50" rx="3" fill="#2e77d0"><title>ActQ1 38, ActM 78: 6.940 ± 0.270 SEM; never learned AB 35/100</title></rect>
+<text x="438.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.9</text>
+<rect x="465" y="131" width="50" height="50" rx="3" fill="#144787"><title>ActQ1 38, ActM 83: 9.160 ± 0.144 SEM; never learned AB 69/100</title></rect>
+<text x="490.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.2</text>
+<rect x="517" y="131" width="50" height="50" rx="3" fill="#103c75"><title>ActQ1 38, ActM 88: 9.710 ± 0.082 SEM; never learned AB 85/100</title></rect>
+<text x="542.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.7</text>
+<text x="92" y="212.0" font-size="12" text-anchor="end" fill="#5f5e5a">48</text>
+<rect x="101" y="183" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 48, ActM 25: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="153" y="183" width="50" height="50" rx="3" fill="#317bd6"><title>ActQ1 48, ActM 38: 6.730 ± 0.292 SEM; never learned AB 35/100</title></rect>
+<text x="178.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.7</text>
+<rect x="205" y="183" width="50" height="50" rx="3" fill="#5699e9"><title>ActQ1 48, ActM 48: 5.530 ± 0.288 SEM; never learned AB 22/100</title></rect>
+<text x="230.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.5</text>
+<rect x="257" y="183" width="50" height="50" rx="3" fill="#609fea"><title>ActQ1 48, ActM 58: 5.290 ± 0.274 SEM; never learned AB 17/100</title></rect>
+<text x="282.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.3</text>
+<rect x="309" y="183" width="50" height="50" rx="3" fill="#3885e3"><title>ActQ1 48, ActM 68: 6.310 ± 0.273 SEM; never learned AB 24/100</title></rect>
+<text x="334.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.3</text>
+<rect x="361" y="183" width="50" height="50" rx="3" fill="#3a88e5"><title>ActQ1 48, ActM 73: 6.200 ± 0.267 SEM; never learned AB 24/100</title></rect>
+<text x="386.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">6.2</text>
+<rect x="413" y="183" width="50" height="50" rx="3" fill="#2e77d0"><title>ActQ1 48, ActM 78: 6.930 ± 0.256 SEM; never learned AB 31/100</title></rect>
+<text x="438.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.9</text>
+<rect x="465" y="183" width="50" height="50" rx="3" fill="#195299"><title>ActQ1 48, ActM 83: 8.610 ± 0.185 SEM; never learned AB 53/100</title></rect>
+<text x="490.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.6</text>
+<rect x="517" y="183" width="50" height="50" rx="3" fill="#0f3a71"><title>ActQ1 48, ActM 88: 9.810 ± 0.066 SEM; never learned AB 91/100</title></rect>
+<text x="542.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.8</text>
+<text x="92" y="264.0" font-size="12" text-anchor="end" fill="#5f5e5a">58</text>
+<rect x="101" y="235" width="50" height="50" rx="3" fill="#0d376c"><title>ActQ1 58, ActM 25: 9.970 ± 0.030 SEM; never learned AB 99/100</title></rect>
+<text x="126.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="153" y="235" width="50" height="50" rx="3" fill="#2b72ca"><title>ActQ1 58, ActM 38: 7.130 ± 0.286 SEM; never learned AB 39/100</title></rect>
+<text x="178.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">7.1</text>
+<rect x="205" y="235" width="50" height="50" rx="3" fill="#589ae9"><title>ActQ1 58, ActM 48: 5.480 ± 0.300 SEM; never learned AB 23/100</title></rect>
+<text x="230.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.5</text>
+<rect x="257" y="235" width="50" height="50" rx="3" fill="#4f94e8"><title>ActQ1 58, ActM 58: 5.700 ± 0.266 SEM; never learned AB 17/100</title></rect>
+<text x="282.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.7</text>
+<rect x="309" y="235" width="50" height="50" rx="3" fill="#4b92e7"><title>ActQ1 58, ActM 68: 5.790 ± 0.271 SEM; never learned AB 18/100</title></rect>
+<text x="334.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.8</text>
+<rect x="361" y="235" width="50" height="50" rx="3" fill="#418ce6"><title>ActQ1 58, ActM 73: 6.040 ± 0.273 SEM; never learned AB 23/100</title></rect>
+<text x="386.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">6.0</text>
+<rect x="413" y="235" width="50" height="50" rx="3" fill="#2b72ca"><title>ActQ1 58, ActM 78: 7.120 ± 0.243 SEM; never learned AB 27/100</title></rect>
+<text x="438.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">7.1</text>
+<rect x="465" y="235" width="50" height="50" rx="3" fill="#184f95"><title>ActQ1 58, ActM 83: 8.750 ± 0.173 SEM; never learned AB 55/100</title></rect>
+<text x="490.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.8</text>
+<rect x="517" y="235" width="50" height="50" rx="3" fill="#103c75"><title>ActQ1 58, ActM 88: 9.710 ± 0.101 SEM; never learned AB 89/100</title></rect>
+<text x="542.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.7</text>
+<text x="92" y="316.0" font-size="12" text-anchor="end" fill="#5f5e5a">68</text>
+<rect x="101" y="287" width="50" height="50" rx="3" fill="#0e376d"><title>ActQ1 68, ActM 25: 9.930 ± 0.054 SEM; never learned AB 98/100</title></rect>
+<text x="126.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.9</text>
+<rect x="153" y="287" width="50" height="50" rx="3" fill="#307bd5"><title>ActQ1 68, ActM 38: 6.770 ± 0.286 SEM; never learned AB 32/100</title></rect>
+<text x="178.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.8</text>
+<rect x="205" y="287" width="50" height="50" rx="3" fill="#5498e9"><title>ActQ1 68, ActM 48: 5.580 ± 0.269 SEM; never learned AB 20/100</title></rect>
+<text x="230.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.6</text>
+<rect x="257" y="287" width="50" height="50" rx="3" fill="#4e94e8"><title>ActQ1 68, ActM 58: 5.720 ± 0.284 SEM; never learned AB 23/100</title></rect>
+<text x="282.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.7</text>
+<rect x="309" y="287" width="50" height="50" rx="3" fill="#5196e8"><title>ActQ1 68, ActM 68: 5.650 ± 0.262 SEM; never learned AB 15/100</title></rect>
+<text x="334.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.7</text>
+<rect x="361" y="287" width="50" height="50" rx="3" fill="#3c89e5"><title>ActQ1 68, ActM 73: 6.160 ± 0.249 SEM; never learned AB 17/100</title></rect>
+<text x="386.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">6.2</text>
+<rect x="413" y="287" width="50" height="50" rx="3" fill="#296fc6"><title>ActQ1 68, ActM 78: 7.250 ± 0.247 SEM; never learned AB 33/100</title></rect>
+<text x="438.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">7.2</text>
+<rect x="465" y="287" width="50" height="50" rx="3" fill="#195198"><title>ActQ1 68, ActM 83: 8.650 ± 0.168 SEM; never learned AB 51/100</title></rect>
+<text x="490.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.7</text>
+<rect x="517" y="287" width="50" height="50" rx="3" fill="#0f3c74"><title>ActQ1 68, ActM 88: 9.720 ± 0.084 SEM; never learned AB 87/100</title></rect>
+<text x="542.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.7</text>
+<text x="92" y="368.0" font-size="12" text-anchor="end" fill="#5f5e5a">73</text>
+<rect x="101" y="339" width="50" height="50" rx="3" fill="#0d376d"><title>ActQ1 73, ActM 25: 9.950 ± 0.041 SEM; never learned AB 98/100</title></rect>
+<text x="126.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.9</text>
+<rect x="153" y="339" width="50" height="50" rx="3" fill="#2e78d1"><title>ActQ1 73, ActM 38: 6.890 ± 0.293 SEM; never learned AB 38/100</title></rect>
+<text x="178.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.9</text>
+<rect x="205" y="339" width="50" height="50" rx="3" fill="#5196e8"><title>ActQ1 73, ActM 48: 5.650 ± 0.262 SEM; never learned AB 16/100</title></rect>
+<text x="230.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.7</text>
+<rect x="257" y="339" width="50" height="50" rx="3" fill="#4790e7"><title>ActQ1 73, ActM 58: 5.880 ± 0.308 SEM; never learned AB 25/100</title></rect>
+<text x="282.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">5.9</text>
+<rect x="309" y="339" width="50" height="50" rx="3" fill="#3e8ae6"><title>ActQ1 73, ActM 68: 6.120 ± 0.253 SEM; never learned AB 18/100</title></rect>
+<text x="334.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">6.1</text>
+<rect x="361" y="339" width="50" height="50" rx="3" fill="#3785e2"><title>ActQ1 73, ActM 73: 6.330 ± 0.269 SEM; never learned AB 28/100</title></rect>
+<text x="386.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.3</text>
+<rect x="413" y="339" width="50" height="50" rx="3" fill="#2f79d3"><title>ActQ1 73, ActM 78: 6.830 ± 0.275 SEM; never learned AB 34/100</title></rect>
+<text x="438.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">6.8</text>
+<rect x="465" y="339" width="50" height="50" rx="3" fill="#164b8f"><title>ActQ1 73, ActM 83: 8.920 ± 0.162 SEM; never learned AB 59/100</title></rect>
+<text x="490.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.9</text>
+<rect x="517" y="339" width="50" height="50" rx="3" fill="#0f3a71"><title>ActQ1 73, ActM 88: 9.820 ± 0.052 SEM; never learned AB 88/100</title></rect>
+<text x="542.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.8</text>
+<text x="92" y="420.0" font-size="12" text-anchor="end" fill="#5f5e5a">78</text>
+<rect x="101" y="391" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 78, ActM 25: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="153" y="391" width="50" height="50" rx="3" fill="#0f3a71"><title>ActQ1 78, ActM 38: 9.820 ± 0.088 SEM; never learned AB 95/100</title></rect>
+<text x="178.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.8</text>
+<rect x="205" y="391" width="50" height="50" rx="3" fill="#134584"><title>ActQ1 78, ActM 48: 9.260 ± 0.153 SEM; never learned AB 76/100</title></rect>
+<text x="230.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.3</text>
+<rect x="257" y="391" width="50" height="50" rx="3" fill="#164b8f"><title>ActQ1 78, ActM 58: 8.920 ± 0.194 SEM; never learned AB 67/100</title></rect>
+<text x="282.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.9</text>
+<rect x="309" y="391" width="50" height="50" rx="3" fill="#1a539b"><title>ActQ1 78, ActM 68: 8.550 ± 0.226 SEM; never learned AB 64/100</title></rect>
+<text x="334.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.6</text>
+<rect x="361" y="391" width="50" height="50" rx="3" fill="#15498b"><title>ActQ1 78, ActM 73: 9.040 ± 0.183 SEM; never learned AB 73/100</title></rect>
+<text x="386.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.0</text>
+<rect x="413" y="391" width="50" height="50" rx="3" fill="#184e94"><title>ActQ1 78, ActM 78: 8.780 ± 0.183 SEM; never learned AB 60/100</title></rect>
+<text x="438.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">8.8</text>
+<rect x="465" y="391" width="50" height="50" rx="3" fill="#0f3b73"><title>ActQ1 78, ActM 83: 9.770 ± 0.066 SEM; never learned AB 85/100</title></rect>
+<text x="490.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">9.8</text>
+<rect x="517" y="391" width="50" height="50" rx="3" fill="#0d366c"><title>ActQ1 78, ActM 88: 9.980 ± 0.020 SEM; never learned AB 99/100</title></rect>
+<text x="542.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="472.0" font-size="12" text-anchor="end" fill="#5f5e5a">83</text>
+<rect x="101" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 25: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="153" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 38: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="178.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="205" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 48: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="230.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="257" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 58: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="282.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="309" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 68: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="334.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="361" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 73: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="386.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="413" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 78: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="465" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="443" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 83, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="92" y="524.0" font-size="12" text-anchor="end" fill="#5f5e5a">88</text>
+<rect x="101" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 25: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="126.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="153" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 38: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="178.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="205" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 48: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="230.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="257" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 58: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="282.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="309" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 68: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="334.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="361" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 73: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="386.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="413" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 78: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="438.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="465" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 83: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="490.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<rect x="517" y="495" width="50" height="50" rx="3" fill="#0d366b"><title>ActQ1 88, ActM 88: 10.000 ± 0.000 SEM; never learned AB 100/100</title></rect>
+<text x="542.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">10.0</text>
+<text x="126.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="178.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">38</text>
+<text x="230.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">48</text>
+<text x="282.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">58</text>
+<text x="334.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">68</text>
+<text x="386.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="438.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">78</text>
+<text x="490.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">83</text>
+<text x="542.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">88</text>
+<text x="334.0" y="584" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActM snapshot cycle (CA3→CA1)</text>
+<text transform="translate(56,312.0) rotate(-90)" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActQ1 snapshot cycle</text>
+</g>
+<g transform="translate(1196,686)">
+<text x="100" y="52" font-size="15" font-weight="600" fill="#1f1f1d">Epochs to learn AB: continuous − discrete</text>
+<text x="92" y="108.0" font-size="12" text-anchor="end" fill="#5f5e5a">25</text>
+<rect x="101" y="79" width="50" height="50" rx="3" fill="#1d4ed8"><title>ActQ1 25, ActM 25: +3.730 [+3.112, +4.348]</title></rect>
+<text x="126.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+3.7*</text>
+<rect x="153" y="79" width="50" height="50" rx="3" fill="#5176de"><title>ActQ1 25, ActM 38: +2.840 [+2.263, +3.417]</title></rect>
+<text x="178.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+2.8*</text>
+<rect x="205" y="79" width="50" height="50" rx="3" fill="#98ade7"><title>ActQ1 25, ActM 48: +1.620 [+1.095, +2.145]</title></rect>
+<text x="230.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.6*</text>
+<rect x="257" y="79" width="50" height="50" rx="3" fill="#91a7e6"><title>ActQ1 25, ActM 58: +1.750 [+1.236, +2.264]</title></rect>
+<text x="282.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.8*</text>
+<rect x="309" y="79" width="50" height="50" rx="3" fill="#7995e3"><title>ActQ1 25, ActM 68: +2.150 [+1.684, +2.616]</title></rect>
+<text x="334.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+2.1*</text>
+<rect x="361" y="79" width="50" height="50" rx="3" fill="#6081e0"><title>ActQ1 25, ActM 73: +2.590 [+2.090, +3.090]</title></rect>
+<text x="386.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+2.6*</text>
+<rect x="413" y="79" width="50" height="50" rx="3" fill="#e7beac"><title>ActQ1 25, ActM 78: -1.150 [-1.887, -0.413]</title></rect>
+<text x="438.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.1*</text>
+<rect x="465" y="79" width="50" height="50" rx="3" fill="#dfa48a"><title>ActQ1 25, ActM 83: -1.690 [-2.116, -1.264]</title></rect>
+<text x="490.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.7*</text>
+<rect x="517" y="79" width="50" height="50" rx="3" fill="#eed7cc"><title>ActQ1 25, ActM 88: -0.630 [-0.853, -0.407]</title></rect>
+<text x="542.0" y="108.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.6*</text>
+<text x="92" y="160.0" font-size="12" text-anchor="end" fill="#5f5e5a">38</text>
+<rect x="101" y="131" width="50" height="50" rx="3" fill="#a9bae9"><title>ActQ1 38, ActM 25: +1.330 [+0.789, +1.871]</title></rect>
+<text x="126.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.3*</text>
+<rect x="153" y="131" width="50" height="50" rx="3" fill="#6082e0"><title>ActQ1 38, ActM 38: +2.580 [+1.972, +3.188]</title></rect>
+<text x="178.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+2.6*</text>
+<rect x="205" y="131" width="50" height="50" rx="3" fill="#829be4"><title>ActQ1 38, ActM 48: +2.010 [+1.393, +2.627]</title></rect>
+<text x="230.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+2.0*</text>
+<rect x="257" y="131" width="50" height="50" rx="3" fill="#869fe5"><title>ActQ1 38, ActM 58: +1.940 [+1.362, +2.518]</title></rect>
+<text x="282.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+1.9*</text>
+<rect x="309" y="131" width="50" height="50" rx="3" fill="#a3b6e9"><title>ActQ1 38, ActM 68: +1.430 [+0.819, +2.041]</title></rect>
+<text x="334.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.4*</text>
+<rect x="361" y="131" width="50" height="50" rx="3" fill="#8da4e6"><title>ActQ1 38, ActM 73: +1.810 [+1.246, +2.374]</title></rect>
+<text x="386.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.8*</text>
+<rect x="413" y="131" width="50" height="50" rx="3" fill="#f1e2da"><title>ActQ1 38, ActM 78: -0.410 [-1.049, +0.229]</title></rect>
+<text x="438.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.4</text>
+<rect x="465" y="131" width="50" height="50" rx="3" fill="#ebcdbf"><title>ActQ1 38, ActM 83: -0.840 [-1.126, -0.554]</title></rect>
+<text x="490.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.8*</text>
+<rect x="517" y="131" width="50" height="50" rx="3" fill="#f3e8e1"><title>ActQ1 38, ActM 88: -0.290 [-0.453, -0.127]</title></rect>
+<text x="542.0" y="160.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.3*</text>
+<text x="92" y="212.0" font-size="12" text-anchor="end" fill="#5f5e5a">48</text>
+<rect x="101" y="183" width="50" height="50" rx="3" fill="#ccd5ee"><title>ActQ1 48, ActM 25: +0.740 [+0.291, +1.189]</title></rect>
+<text x="126.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.7*</text>
+<rect x="153" y="183" width="50" height="50" rx="3" fill="#94a9e7"><title>ActQ1 48, ActM 38: +1.700 [+1.041, +2.359]</title></rect>
+<text x="178.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.7*</text>
+<rect x="205" y="183" width="50" height="50" rx="3" fill="#d4dbef"><title>ActQ1 48, ActM 48: +0.600 [+0.058, +1.142]</title></rect>
+<text x="230.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.6*</text>
+<rect x="257" y="183" width="50" height="50" rx="3" fill="#dfe4f0"><title>ActQ1 48, ActM 58: +0.410 [-0.221, +1.041]</title></rect>
+<text x="282.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.4</text>
+<rect x="309" y="183" width="50" height="50" rx="3" fill="#a7b8e9"><title>ActQ1 48, ActM 68: +1.370 [+0.788, +1.952]</title></rect>
+<text x="334.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.4*</text>
+<rect x="361" y="183" width="50" height="50" rx="3" fill="#a6b8e9"><title>ActQ1 48, ActM 73: +1.380 [+0.733, +2.027]</title></rect>
+<text x="386.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.4*</text>
+<rect x="413" y="183" width="50" height="50" rx="3" fill="#e3b29c"><title>ActQ1 48, ActM 78: -1.400 [-1.931, -0.869]</title></rect>
+<text x="438.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.4*</text>
+<rect x="465" y="183" width="50" height="50" rx="3" fill="#e3b39d"><title>ActQ1 48, ActM 83: -1.390 [-1.756, -1.024]</title></rect>
+<text x="490.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.4*</text>
+<rect x="517" y="183" width="50" height="50" rx="3" fill="#f4ede7"><title>ActQ1 48, ActM 88: -0.190 [-0.321, -0.059]</title></rect>
+<text x="542.0" y="212.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.2*</text>
+<text x="92" y="264.0" font-size="12" text-anchor="end" fill="#5f5e5a">58</text>
+<rect x="101" y="235" width="50" height="50" rx="3" fill="#d8deef"><title>ActQ1 58, ActM 25: +0.530 [+0.158, +0.902]</title></rect>
+<text x="126.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.5*</text>
+<rect x="153" y="235" width="50" height="50" rx="3" fill="#718ee2"><title>ActQ1 58, ActM 38: +2.300 [+1.669, +2.931]</title></rect>
+<text x="178.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+2.3*</text>
+<rect x="205" y="235" width="50" height="50" rx="3" fill="#e5e8f1"><title>ActQ1 58, ActM 48: +0.310 [-0.295, +0.915]</title></rect>
+<text x="230.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.3</text>
+<rect x="257" y="235" width="50" height="50" rx="3" fill="#d0d8ee"><title>ActQ1 58, ActM 58: +0.660 [+0.135, +1.185]</title></rect>
+<text x="282.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.7*</text>
+<rect x="309" y="235" width="50" height="50" rx="3" fill="#becaec"><title>ActQ1 58, ActM 68: +0.970 [+0.384, +1.556]</title></rect>
+<text x="334.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.0*</text>
+<rect x="361" y="235" width="50" height="50" rx="3" fill="#c2cdec"><title>ActQ1 58, ActM 73: +0.900 [+0.414, +1.386]</title></rect>
+<text x="386.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.9*</text>
+<rect x="413" y="235" width="50" height="50" rx="3" fill="#e8c3b1"><title>ActQ1 58, ActM 78: -1.060 [-1.610, -0.510]</title></rect>
+<text x="438.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.1*</text>
+<rect x="465" y="235" width="50" height="50" rx="3" fill="#e5b9a6"><title>ActQ1 58, ActM 83: -1.250 [-1.592, -0.908]</title></rect>
+<text x="490.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.2*</text>
+<rect x="517" y="235" width="50" height="50" rx="3" fill="#f3e8e1"><title>ActQ1 58, ActM 88: -0.290 [-0.490, -0.090]</title></rect>
+<text x="542.0" y="264.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.3*</text>
+<text x="92" y="316.0" font-size="12" text-anchor="end" fill="#5f5e5a">68</text>
+<rect x="101" y="287" width="50" height="50" rx="3" fill="#dce1f0"><title>ActQ1 68, ActM 25: +0.460 [+0.077, +0.843]</title></rect>
+<text x="126.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.5*</text>
+<rect x="153" y="287" width="50" height="50" rx="3" fill="#7c97e4"><title>ActQ1 68, ActM 38: +2.110 [+1.466, +2.754]</title></rect>
+<text x="178.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+2.1*</text>
+<rect x="205" y="287" width="50" height="50" rx="3" fill="#dae0ef"><title>ActQ1 68, ActM 48: +0.490 [-0.051, +1.031]</title></rect>
+<text x="230.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.5</text>
+<rect x="257" y="287" width="50" height="50" rx="3" fill="#c9d2ed"><title>ActQ1 68, ActM 58: +0.790 [+0.206, +1.374]</title></rect>
+<text x="282.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.8*</text>
+<rect x="309" y="287" width="50" height="50" rx="3" fill="#d6dcef"><title>ActQ1 68, ActM 68: +0.570 [-0.024, +1.164]</title></rect>
+<text x="334.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.6</text>
+<rect x="361" y="287" width="50" height="50" rx="3" fill="#a1b4e8"><title>ActQ1 68, ActM 73: +1.470 [+0.919, +2.021]</title></rect>
+<text x="386.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.5*</text>
+<rect x="413" y="287" width="50" height="50" rx="3" fill="#e9c7b7"><title>ActQ1 68, ActM 78: -0.970 [-1.563, -0.377]</title></rect>
+<text x="438.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.0*</text>
+<rect x="465" y="287" width="50" height="50" rx="3" fill="#e4b49f"><title>ActQ1 68, ActM 83: -1.350 [-1.684, -1.016]</title></rect>
+<text x="490.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.4*</text>
+<rect x="517" y="287" width="50" height="50" rx="3" fill="#f3e8e2"><title>ActQ1 68, ActM 88: -0.280 [-0.447, -0.113]</title></rect>
+<text x="542.0" y="316.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.3*</text>
+<text x="92" y="368.0" font-size="12" text-anchor="end" fill="#5f5e5a">73</text>
+<rect x="101" y="339" width="50" height="50" rx="3" fill="#e9ebf1"><title>ActQ1 73, ActM 25: +0.240 [-0.063, +0.543]</title></rect>
+<text x="126.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.2</text>
+<rect x="153" y="339" width="50" height="50" rx="3" fill="#859ee5"><title>ActQ1 73, ActM 38: +1.950 [+1.287, +2.613]</title></rect>
+<text x="178.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#ffffff" pointer-events="none">+1.9*</text>
+<rect x="205" y="339" width="50" height="50" rx="3" fill="#bbc8ec"><title>ActQ1 73, ActM 48: +1.020 [+0.484, +1.556]</title></rect>
+<text x="230.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.0*</text>
+<rect x="257" y="339" width="50" height="50" rx="3" fill="#c8d2ed"><title>ActQ1 73, ActM 58: +0.810 [+0.154, +1.466]</title></rect>
+<text x="282.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.8*</text>
+<rect x="309" y="339" width="50" height="50" rx="3" fill="#bbc8ec"><title>ActQ1 73, ActM 68: +1.020 [+0.463, +1.577]</title></rect>
+<text x="334.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.0*</text>
+<rect x="361" y="339" width="50" height="50" rx="3" fill="#a3b6e9"><title>ActQ1 73, ActM 73: +1.430 [+0.834, +2.026]</title></rect>
+<text x="386.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+1.4*</text>
+<rect x="413" y="339" width="50" height="50" rx="3" fill="#e4b6a1"><title>ActQ1 73, ActM 78: -1.320 [-1.945, -0.695]</title></rect>
+<text x="438.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.3*</text>
+<rect x="465" y="339" width="50" height="50" rx="3" fill="#e8c2b0"><title>ActQ1 73, ActM 83: -1.080 [-1.401, -0.759]</title></rect>
+<text x="490.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.1*</text>
+<rect x="517" y="339" width="50" height="50" rx="3" fill="#f4ede8"><title>ActQ1 73, ActM 88: -0.180 [-0.283, -0.077]</title></rect>
+<text x="542.0" y="368.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.2*</text>
+<text x="92" y="420.0" font-size="12" text-anchor="end" fill="#5f5e5a">78</text>
+<rect x="101" y="391" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 78, ActM 25: +0.000 [+0.000, +0.000]</title></rect>
+<text x="126.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="153" y="391" width="50" height="50" rx="3" fill="#f3f3f2"><title>ActQ1 78, ActM 38: +0.070 [-0.215, +0.355]</title></rect>
+<text x="178.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.1</text>
+<rect x="205" y="391" width="50" height="50" rx="3" fill="#f0dfd5"><title>ActQ1 78, ActM 48: -0.480 [-0.859, -0.101]</title></rect>
+<text x="230.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.5*</text>
+<rect x="257" y="391" width="50" height="50" rx="3" fill="#edd5c9"><title>ActQ1 78, ActM 58: -0.680 [-1.105, -0.255]</title></rect>
+<text x="282.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.7*</text>
+<rect x="309" y="391" width="50" height="50" rx="3" fill="#e7c0ae"><title>ActQ1 78, ActM 68: -1.110 [-1.577, -0.643]</title></rect>
+<text x="334.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.1*</text>
+<rect x="361" y="391" width="50" height="50" rx="3" fill="#edd4c8"><title>ActQ1 78, ActM 73: -0.700 [-1.101, -0.299]</title></rect>
+<text x="386.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.7*</text>
+<rect x="413" y="391" width="50" height="50" rx="3" fill="#e6bba7"><title>ActQ1 78, ActM 78: -1.220 [-1.584, -0.856]</title></rect>
+<text x="438.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-1.2*</text>
+<rect x="465" y="391" width="50" height="50" rx="3" fill="#f4ebe5"><title>ActQ1 78, ActM 83: -0.230 [-0.362, -0.098]</title></rect>
+<text x="490.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.2*</text>
+<rect x="517" y="391" width="50" height="50" rx="3" fill="#f7f5f2"><title>ActQ1 78, ActM 88: -0.020 [-0.060, +0.020]</title></rect>
+<text x="542.0" y="420.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">-0.0</text>
+<text x="92" y="472.0" font-size="12" text-anchor="end" fill="#5f5e5a">83</text>
+<rect x="101" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 25: +0.000 [+0.000, +0.000]</title></rect>
+<text x="126.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="153" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 38: +0.000 [+0.000, +0.000]</title></rect>
+<text x="178.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="205" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 48: +0.000 [+0.000, +0.000]</title></rect>
+<text x="230.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="257" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 58: +0.000 [+0.000, +0.000]</title></rect>
+<text x="282.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="309" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 68: +0.000 [+0.000, +0.000]</title></rect>
+<text x="334.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="361" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 73: +0.000 [+0.000, +0.000]</title></rect>
+<text x="386.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="413" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 78: +0.000 [+0.000, +0.000]</title></rect>
+<text x="438.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="465" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 83: +0.000 [+0.000, +0.000]</title></rect>
+<text x="490.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="517" y="443" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 83, ActM 88: +0.000 [+0.000, +0.000]</title></rect>
+<text x="542.0" y="472.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<text x="92" y="524.0" font-size="12" text-anchor="end" fill="#5f5e5a">88</text>
+<rect x="101" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 25: +0.000 [+0.000, +0.000]</title></rect>
+<text x="126.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="153" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 38: +0.000 [+0.000, +0.000]</title></rect>
+<text x="178.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="205" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 48: +0.000 [+0.000, +0.000]</title></rect>
+<text x="230.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="257" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 58: +0.000 [+0.000, +0.000]</title></rect>
+<text x="282.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="309" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 68: +0.000 [+0.000, +0.000]</title></rect>
+<text x="334.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="361" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 73: +0.000 [+0.000, +0.000]</title></rect>
+<text x="386.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="413" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 78: +0.000 [+0.000, +0.000]</title></rect>
+<text x="438.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="465" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 83: +0.000 [+0.000, +0.000]</title></rect>
+<text x="490.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<rect x="517" y="495" width="50" height="50" rx="3" fill="#f7f6f3"><title>ActQ1 88, ActM 88: +0.000 [+0.000, +0.000]</title></rect>
+<text x="542.0" y="524.0" font-size="11.5" text-anchor="middle" fill="#1f1f1d" pointer-events="none">+0.0</text>
+<text x="126.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="178.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">38</text>
+<text x="230.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">48</text>
+<text x="282.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">58</text>
+<text x="334.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">68</text>
+<text x="386.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="438.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">78</text>
+<text x="490.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">83</text>
+<text x="542.0" y="562" font-size="12" text-anchor="middle" fill="#5f5e5a">88</text>
+<text x="334.0" y="584" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActM snapshot cycle (CA3→CA1)</text>
+<text transform="translate(56,312.0) rotate(-90)" font-size="12.5" text-anchor="middle" fill="#1f1f1d">ActQ1 snapshot cycle</text>
+</g>
+</svg>

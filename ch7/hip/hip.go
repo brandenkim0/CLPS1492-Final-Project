@@ -8,11 +8,20 @@ package main
 //go:generate core generate -add-types
 
 import (
+	"archive/zip"
+	"bytes"
 	"embed"
+	"encoding/binary"
+	"encoding/json"
 	"fmt"
+	"maps"
 	"math"
 	"math/rand"
+	"os"
+	"path/filepath"
 	"reflect"
+	"slices"
+	"strconv"
 	"strings"
 
 	"cogentcore.org/core/base/errors"
@@ -200,6 +209,24 @@ type Config struct {
 	// XCalMTau is the medium time constant (cycles) of the AvgM running
 	// average, applied to all layers when XCal is on. Leabra default is 10.
 	XCalMTau float32 `default:"10"`
+
+	// MinusCycleQ1 is the cycle at which the ActQ1 minus-phase snapshot used
+	// for learning is taken (EcCa1Path and CHL MinusQ1 paths: EC<->CA1,
+	// ECin->CA3, CA3->CA3, ECin->DG). Default 25 = original end of Q1.
+	MinusCycleQ1 int `default:"25" min:"1" max:"98"`
+
+	// MinusCycleM is the cycle at which the ActM minus-phase snapshot used
+	// for learning is taken (CHL paths without MinusQ1: CA3->CA1). Default
+	// 75 = original. The ActM used for the recall readout is not changed.
+	MinusCycleM int `default:"75" min:"1" max:"98"`
+
+	// LogPatterns saves test-mode activity patterns at three points in each
+	// run (init, AB -> AC switch, end). It does not affect learning.
+	LogPatterns bool `default:"false"`
+
+	// PatternsDir is the directory that LogPatterns writes to
+	// (one seedNNN_checkpoint.npz file per run and checkpoint).
+	PatternsDir string `default:"patterns"`
 }
 
 // Sim encapsulates the entire simulation model, and we define all the
@@ -271,6 +298,9 @@ type Sim struct {
 
 	// a list of random seeds to use for each run
 	RandSeeds randx.Seeds `display:"-"`
+
+	// logPatterns saves patterns for the given checkpoint (see ConfigPatternLog)
+	logPatterns func(checkpoint string)
 }
 
 // New creates new blank elements and initializes defaults
@@ -545,6 +575,244 @@ func (ss *Sim) ConfigLoopsHipContinuous(ls *looper.Stacks) {
 	}
 }
 
+// ConfigMinusSnapshots moves the minus-phase snapshots used for learning to
+// Config.MinusCycleQ1 and Config.MinusCycleM (Train only). Activity is
+// recorded at the start of that cycle counter, as leabra records ActQ1 (25)
+// and ActM (75). Just before DWt the recorded values are swapped into ActQ1
+// and ActM, then restored after DWt, so readout and logging are unchanged.
+// Does nothing at the defaults (25, 75).
+func (ss *Sim) ConfigMinusSnapshots(ls *looper.Stacks) {
+	cq1, cm := ss.Config.MinusCycleQ1, ss.Config.MinusCycleM
+	if cq1 == 25 && cm == 75 {
+		return
+	}
+	net := ss.Net
+	nly := len(net.Layers)
+	snapQ1 := make([][]float32, nly)
+	snapM := make([][]float32, nly)
+	saveQ1 := make([][]float32, nly)
+	saveM := make([][]float32, nly)
+	for li, ly := range net.Layers {
+		n := len(ly.Neurons)
+		snapQ1[li], snapM[li] = make([]float32, n), make([]float32, n)
+		saveQ1[li], saveM[li] = make([]float32, n), make([]float32, n)
+	}
+	record := func(dst [][]float32) func() {
+		return func() {
+			for li, ly := range net.Layers {
+				for ni := range ly.Neurons {
+					dst[li][ni] = ly.Neurons[ni].Act
+				}
+			}
+		}
+	}
+	cyc := ls.Loop(etime.Train, etime.Cycle)
+	cyc.AddEvent("MinusSnapQ1", cq1, record(snapQ1))
+	cyc.AddEvent("MinusSnapM", cm, record(snapM))
+
+	trl := ls.Loop(etime.Train, etime.Trial)
+	trl.OnEnd.InsertBefore("UpdateWeights", "MinusSnapIn", func() bool {
+		for li, ly := range net.Layers {
+			for ni := range ly.Neurons {
+				nrn := &ly.Neurons[ni]
+				saveQ1[li][ni], saveM[li][ni] = nrn.ActQ1, nrn.ActM
+				if !nrn.IsOff() {
+					nrn.ActQ1, nrn.ActM = snapQ1[li][ni], snapM[li][ni]
+				}
+			}
+		}
+		return true
+	})
+	trl.OnEnd.InsertAfter("UpdateWeights", "MinusSnapOut", func() bool {
+		for li, ly := range net.Layers {
+			for ni := range ly.Neurons {
+				nrn := &ly.Neurons[ni]
+				nrn.ActQ1, nrn.ActM = saveQ1[li][ni], saveM[li][ni]
+			}
+		}
+		return true
+	})
+}
+
+// patternLayers and patternReadouts define what LogPatterns records. Readout
+// n is Act after n cycles (so 75 = the ActM recall readout); the last readout
+// is the mean Act over cycles 25-74, the CA3-driven window.
+var (
+	patternLayers   = []string{"DG", "CA3", "CA1", "ECout"}
+	patternReadouts = []string{"25", "50", "75", "99", "mean25-74"}
+)
+
+// ConfigPatternLog adds pattern logging (if Config.LogPatterns) at three
+// checkpoints in each run: init (before training), switch (AB -> AC, see
+// ConfigLoops) and end. Call after the NewRun function has been added.
+func (ss *Sim) ConfigPatternLog(ls *looper.Stacks) {
+	ss.logPatterns = func(checkpoint string) {}
+	if !ss.Config.LogPatterns {
+		return
+	}
+	ctx, net := &ss.Context, ss.Net
+
+	// probe items: standard test cues, then study patterns (full pair as input)
+	type item struct {
+		set string
+		dt  *table.Table
+		row int
+	}
+	var items []item
+	for _, st := range []struct {
+		set string
+		dts []*table.Table
+	}{{"test", []*table.Table{ss.TestAB, ss.TestAC}}, {"study", []*table.Table{ss.TrainAB, ss.TrainAC}}} {
+		for _, dt := range st.dts {
+			for row := range dt.Rows {
+				items = append(items, item{st.set, dt, row})
+			}
+		}
+	}
+
+	// separate test-only loops, using the same phase, cycle and theta code
+	pls := looper.NewStacks()
+	pls.AddStack(etime.Test).AddTime(etime.Trial, len(items)).AddTime(etime.Cycle, 100)
+	leabra.LooperStdPhases(pls, ctx, net, 75, 99)
+	leabra.LooperSimCycleAndLearn(pls, net, ctx, &ss.ViewUpdate)
+	ss.ConfigLoopsHipContinuous(pls)
+	trl, cyc := pls.Loop(etime.Test, etime.Trial), pls.Loop(etime.Test, etime.Cycle)
+
+	nr := len(patternReadouts)
+	data := map[string][]float32{} // set_layer -> [item][readout][unit]
+	trl.OnStart.Add("ApplyInputs", func() {
+		it := items[trl.Counter.Cur]
+		ecout := net.LayerByName("ECout")
+		ecout.Type = leabra.CompareLayer
+		ecout.UpdateExtFlags()
+		net.InitExt()
+		net.LayerByName("Input").ApplyExt(it.dt.Tensor("Input", it.row))
+		for _, lnm := range patternLayers {
+			key := it.set + "_" + lnm
+			data[key] = append(data[key], make([]float32, nr*len(net.LayerByName(lnm).Neurons))...)
+		}
+	})
+	cyc.OnEnd.Add("RecordPatterns", func() {
+		c := cyc.Counter.Cur
+		rd := slices.Index(patternReadouts, strconv.Itoa(c+1))
+		inMean := c >= 25 && c < 75
+		if rd < 0 && !inMean {
+			return
+		}
+		for _, lnm := range patternLayers {
+			nrns := net.LayerByName(lnm).Neurons
+			all := data[items[trl.Counter.Cur].set+"_"+lnm]
+			cur := all[len(all)-nr*len(nrns):] // this item
+			for ni := range nrns {
+				act := nrns[ni].Act
+				if rd >= 0 {
+					cur[rd*len(nrns)+ni] = act
+				}
+				if inMean {
+					cur[(nr-1)*len(nrns)+ni] += act / 50
+				}
+			}
+		}
+	})
+
+	ss.logPatterns = func(checkpoint string) {
+		restore := ss.saveNetState()
+		clear(data)
+		pls.ResetAndRun(etime.Test)
+		restore()
+
+		names := map[string][]string{}
+		for _, it := range items {
+			names[it.set] = append(names[it.set], it.dt.StringValue("Name", it.row))
+		}
+		seed := ss.RandSeeds[ls.Loop(etime.Train, etime.Run).Counter.Cur]
+		meta := map[string]any{"seed": seed, "checkpoint": checkpoint,
+			"items": names, "readouts": patternReadouts, "config": ss.Config}
+		fn := filepath.Join(ss.Config.PatternsDir, fmt.Sprintf("seed%03d_%s.npz", seed, checkpoint))
+		errors.Log(writeNPZ(fn, data, meta, nr, names))
+	}
+
+	run := ls.Loop(etime.Train, etime.Run)
+	run.OnStart.Add("LogPatternsInit", func() { ss.logPatterns("init") })
+	run.OnEnd.Add("LogPatternsEnd", func() { ss.logPatterns("end") })
+}
+
+// saveNetState saves all the state that a test trial can change (everything
+// except weights), and returns a function that restores it exactly.
+// Pattern logging uses no random numbers, so those need no restoring.
+func (ss *Sim) saveNetState() func() {
+	ctx := ss.Context
+	var restore []func()
+	for _, ly := range ss.Net.Layers {
+		typ, nrns, pools := ly.Type, slices.Clone(ly.Neurons), slices.Clone(ly.Pools)
+		cosDiff, neuroMod := ly.CosDiff, ly.NeuroMod
+		restore = append(restore, func() {
+			ly.Type = typ
+			copy(ly.Neurons, nrns)
+			copy(ly.Pools, pools)
+			ly.CosDiff, ly.NeuroMod = cosDiff, neuroMod
+		})
+		for _, pt := range ly.RecvPaths {
+			wtScale, gScale := pt.WtScale, pt.GScale
+			gInc, geRaw := slices.Clone(pt.GInc), slices.Clone(pt.GeRaw)
+			restore = append(restore, func() {
+				pt.WtScale, pt.GScale = wtScale, gScale
+				copy(pt.GInc, gInc)
+				copy(pt.GeRaw, geRaw)
+			})
+		}
+	}
+	return func() {
+		for _, f := range restore {
+			f()
+		}
+		ss.Context = ctx
+	}
+}
+
+// writeNPZ writes the patterns as a compressed numpy .npz file: one float32
+// array per item set and layer, shaped (item, readout, unit), plus meta.json.
+func writeNPZ(fn string, data map[string][]float32, meta any, nReadouts int, names map[string][]string) error {
+	if err := os.MkdirAll(filepath.Dir(fn), 0755); err != nil {
+		return err
+	}
+	var buf bytes.Buffer
+	zw := zip.NewWriter(&buf)
+	mb, err := json.Marshal(meta)
+	if err != nil {
+		return err
+	}
+	w, err := zw.Create("meta.json")
+	if err != nil {
+		return err
+	}
+	if _, err := w.Write(mb); err != nil {
+		return err
+	}
+	for _, key := range slices.Sorted(maps.Keys(data)) {
+		vals := data[key]
+		set, _, _ := strings.Cut(key, "_")
+		n := len(names[set])
+		hdr := fmt.Sprintf("{'descr': '<f4', 'fortran_order': False, 'shape': (%d, %d, %d), }", n, nReadouts, len(vals)/(n*nReadouts))
+		hdr += strings.Repeat(" ", 63-(10+len(hdr))%64) + "\n" // pad header to a multiple of 64 bytes
+		w, err := zw.Create(key + ".npy")
+		if err != nil {
+			return err
+		}
+		pre := append([]byte("\x93NUMPY\x01\x00"), byte(len(hdr)), byte(len(hdr)>>8))
+		if _, err := w.Write(append(pre, hdr...)); err != nil {
+			return err
+		}
+		if err := binary.Write(w, binary.LittleEndian, vals); err != nil {
+			return err
+		}
+	}
+	if err := zw.Close(); err != nil {
+		return err
+	}
+	return os.WriteFile(fn, buf.Bytes(), 0644)
+}
+
 // ConfigLoops configures the control loops: Training, Testing
 func (ss *Sim) ConfigLoops() {
 	ls := looper.NewStacks()
@@ -559,6 +827,7 @@ func (ss *Sim) ConfigLoops() {
 	leabra.LooperStdPhases(ls, &ss.Context, ss.Net, 75, 99)                // plus phase timing
 	leabra.LooperSimCycleAndLearn(ls, ss.Net, &ss.Context, &ss.ViewUpdate) // std algo code
 	ss.ConfigLoopsHipContinuous(ls)                                        // continuous theta (ThetaK* < 0 = discrete)
+	ss.ConfigMinusSnapshots(ls)                                            // optional shifted minus-phase snapshots
 	// ss.Net.ConfigLoopsHip(&ss.Context, ls)                              // original leabra discrete version
 
 	ls.Stacks[etime.Train].OnInit.Add("Init", func() { ss.Init() })
@@ -572,6 +841,7 @@ func (ss *Sim) ConfigLoops() {
 	}
 
 	ls.Loop(etime.Train, etime.Run).OnStart.Add("NewRun", ss.NewRun)
+	ss.ConfigPatternLog(ls) // optional pattern logging
 
 	ls.Loop(etime.Train, etime.Run).OnEnd.Add("RunDone", func() {
 		if ss.Stats.Int("Run") >= ss.Config.NRuns-1 {
@@ -595,6 +865,7 @@ func (ss *Sim) ConfigLoops() {
 			abMem := float32(tstEpcLog.Table.Float("ABMem", epc))
 			if (trn.Table.Table.MetaData["name"] == "TrainAB") && (abMem >= ss.Config.StopMem || epc >= ss.Config.NEpochs/2) {
 				ss.Stats.SetInt("FirstPerfect", epc)
+				ss.logPatterns("switch")
 				trn.Config(table.NewIndexView(ss.TrainAC))
 				trn.Validate()
 			}

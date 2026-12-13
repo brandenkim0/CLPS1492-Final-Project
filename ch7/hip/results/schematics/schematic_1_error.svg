@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="270" viewBox="0 0 820 270" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="820" height="270" fill="#fcfcfb"/>
+<text x="20" y="30" font-size="18" font-weight="600" fill="#1f1f1d">1. Error-driven learning</text>
+<path d="M160,220V152.0Q160,148.0 164,148.0H246Q250,148.0 250,152.0V220Z" fill="#b9c7d3" stroke="#1f1f1d" stroke-width="1.2"/>
+<text x="205.0" y="240" font-size="13" font-weight="600" text-anchor="middle" fill="#1f1f1d">Guess</text>
+<text x="205.0" y="257" font-size="11.5" text-anchor="middle" fill="#5f5e5a">minus phase</text>
+<path d="M360,220V95.0Q360,91.0 364,91.0H446Q450,91.0 450,95.0V220Z" fill="#e9c9a8" stroke="#1f1f1d" stroke-width="1.2"/>
+<text x="405.0" y="240" font-size="13" font-weight="600" text-anchor="middle" fill="#1f1f1d">Answer</text>
+<text x="405.0" y="257" font-size="11.5" text-anchor="middle" fill="#5f5e5a">plus phase</text>
+<line x1="160" y1="220" x2="450" y2="220" stroke="#5f5e5a"/>
+<line x1="250" y1="148.0" x2="490" y2="148.0" stroke="#5f5e5a" stroke-dasharray="4 3"/>
+<line x1="450" y1="91.0" x2="490" y2="91.0" stroke="#5f5e5a" stroke-dasharray="4 3"/>
+<line x1="480.0" y1="148.0" x2="480.0" y2="92.0" stroke="#1f1f1d" stroke-width="1.8"/><path d="M480.0,92.0L483.5,99.2L476.5,99.2Z" fill="#1f1f1d"/>
+<text x="498" y="124.5" font-size="14" font-weight="600" fill="#1f1f1d">error = answer − guess</text>
+<text x="498" y="143.5" font-size="12" fill="#5f5e5a">Δw ∝ error × sending activity</text>
+</svg>
