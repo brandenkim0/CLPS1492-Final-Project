@@ -1,0 +1,16 @@
+Theta jitter runs, 100 runs per log (seeds 1-100). k = ThetaKCA1 = ThetaKDG (-1 discrete, 0 cosine, 1000 near-discrete), j = ThetaJitterCA1.
+Harness: jit_test.go.txt (rename to jit_test.go next to ch7/hip/hip.go; run with HIP_K, HIP_JIT, HIP_RUNS and -test.run TestJitRuns). Summarize with: python jsum.py <this dir>
+
+k-1_j0.log   n=100 AB  0.634±0.033 AC  1.000±0.000 epochs  6.560±0.307 firstPerfect  2.830±0.172 noAB   0 ACfail   0
+k0_j0.log    n=100 AB  0.502±0.038 AC  0.996±0.004 epochs 12.250±0.803 firstPerfect  5.330±0.535 noAB  18 ACfail   4
+k0_j10.log   n=100 AB  0.498±0.039 AC  0.991±0.006 epochs 12.580±0.776 firstPerfect  5.330±0.535 noAB  18 ACfail   8
+k0_j15.log   n=100 AB  0.486±0.039 AC  0.991±0.007 epochs 12.740±0.787 firstPerfect  5.330±0.535 noAB  18 ACfail   7
+k0_j25.log   n=100 AB  0.470±0.041 AC  0.977±0.010 epochs 14.260±0.709 firstPerfect  5.330±0.535 noAB  18 ACfail  18
+k0_j50.log   n=100 AB  0.289±0.038 AC  0.632±0.032 epochs 18.940±0.068 firstPerfect  5.330±0.535 noAB  18 ACfail  95
+k1000_j0.log n=100 AB  0.625±0.036 AC  1.000±0.000 epochs  6.390±0.267 firstPerfect  2.810±0.175 noAB   0 ACfail   0
+k1000_j10.log n=100 AB  0.634±0.034 AC  1.000±0.000 epochs  7.120±0.395 firstPerfect  2.810±0.175 noAB   0 ACfail   0
+k1000_j15.log n=100 AB  0.624±0.034 AC  1.000±0.000 epochs  7.230±0.291 firstPerfect  2.810±0.175 noAB   0 ACfail   0
+k1000_j25.log n=100 AB  0.578±0.031 AC  0.999±0.002 epochs  7.710±0.401 firstPerfect  2.810±0.175 noAB   0 ACfail   1
+k1000_j50.log n=100 AB  0.235±0.029 AC  0.841±0.030 epochs 17.010±0.678 firstPerfect  2.810±0.175 noAB   0 ACfail  63
+k100_j0.log  n=100 AB  0.604±0.037 AC  1.000±0.000 epochs  6.280±0.308 firstPerfect  2.810±0.216 noAB   1 ACfail   0
+k20_j0.log   n=100 AB  0.611±0.031 AC  0.999±0.002 epochs  6.560±0.396 firstPerfect  2.760±0.204 noAB   0 ACfail   1

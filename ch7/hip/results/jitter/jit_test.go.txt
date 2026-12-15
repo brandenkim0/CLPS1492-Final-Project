@@ -1,0 +1,124 @@
+package main
+
+// Jitter merge checks; compiled into both the merged hip.go and Lorine's
+// hip.noise.go builds, so both run exactly the same procedure.
+
+import (
+	"encoding/binary"
+	"fmt"
+	"hash/fnv"
+	"math"
+	"os"
+	"strconv"
+	"strings"
+	"testing"
+
+	"cogentcore.org/core/base/errors"
+	"github.com/emer/emergent/v2/env"
+	"github.com/emer/emergent/v2/etime"
+	"github.com/emer/etensor/tensor/table"
+	"github.com/emer/leabra/v2/leabra"
+)
+
+func jitEnv(name string, def float64) float64 {
+	if v, err := strconv.ParseFloat(os.Getenv(name), 64); err == nil {
+		return v
+	}
+	return def
+}
+
+func jitSim(k, jit float32) *Sim {
+	ss := &Sim{}
+	ss.New()
+	ss.Config.ThetaKCA1 = k
+	ss.Config.ThetaKDG = k
+	ss.Config.ThetaJitterCA1 = jit
+	ss.OpenPatterns()
+	ss.ConfigEnv()
+	ss.ConfigNet(ss.Net)
+	ss.ConfigLogs()
+	ss.ConfigLoops()
+	ss.Init()
+	return ss
+}
+
+func jitHash(ss *Sim) uint64 {
+	f := fnv.New64a()
+	var b [8]byte
+	for _, ly := range ss.Net.Layers {
+		for _, pt := range ly.RecvPaths {
+			for i := range pt.Syns {
+				binary.LittleEndian.PutUint32(b[:4], math.Float32bits(pt.Syns[i].Wt))
+				binary.LittleEndian.PutUint32(b[4:], math.Float32bits(pt.Syns[i].LWt))
+				f.Write(b[:])
+			}
+		}
+	}
+	return f.Sum64()
+}
+
+// TestJitRuns: HIP_K theta sharpness (both gates), HIP_JIT max shift, HIP_RUNS runs.
+// Prints one line per run, including a hash of all final weights.
+func TestJitRuns(t *testing.T) {
+	if os.Getenv("HIP_JIT") == "" {
+		t.Skip("set HIP_JIT")
+	}
+	k, jit := float32(jitEnv("HIP_K", 0)), float32(jitEnv("HIP_JIT", 0))
+	nruns := int(jitEnv("HIP_RUNS", 2))
+	ss := jitSim(k, jit)
+	ss.Config.NRuns = 1000
+	ss.Loops.Stacks[etime.Train].Loops[etime.Run].Counter.Max = nruns
+	var hashes []uint64
+	ss.Loops.Loop(etime.Train, etime.Run).OnEnd.Add("WtHash", func() { hashes = append(hashes, jitHash(ss)) })
+	ss.Loops.Run(etime.Train)
+	dt := ss.Logs.Table(etime.Train, etime.Run)
+	for r := 0; r < dt.Rows; r++ {
+		fmt.Printf("JIT k=%g jit=%g run=%d lastEpoch=%g firstPerfect=%g AB=%g AC=%g Lure=%g wthash=%x\n", k, jit, r,
+			dt.Float("Epoch", r), dt.Float("FirstPerfect", r), dt.Float("TstABMem", r), dt.Float("TstACMem", r), dt.Float("TstLureMem", r), hashes[r])
+	}
+}
+
+// TestJitTrace: one epoch of AB then one of AC training (k = HIP_K, jitter =
+// HIP_JIT); for the first trials of each, prints the drawn shift and compares
+// the ECin->CA1 scale each cycle with 0.5(1 + cos(2 pi (c - shift)/100)).
+func TestJitTrace(t *testing.T) {
+	if os.Getenv("HIP_TRACE") == "" {
+		t.Skip("set HIP_TRACE")
+	}
+	k, jit := float32(jitEnv("HIP_K", 0)), float32(jitEnv("HIP_JIT", 25))
+	ss := jitSim(k, jit)
+	ec := errors.Log1(ss.Net.LayerByName("CA1").RecvPathBySendName("ECin")).(*leabra.Path)
+	maxErr := map[string]float64{}
+	shifts := map[string][]float32{}
+	cyc := ss.Loops.Loop(etime.Train, etime.Cycle)
+	cyc.OnStart.Add("JitCheck", func() {
+		name := ss.Stats.String("TrialName")
+		list := name[:2]
+		c := float64(cyc.Counter.Cur)
+		s := float64(ss.thetaCA1Shift)
+		want := 1.0
+		if k < 0 {
+			if c >= 25 && c < 75 {
+				want = 0
+			}
+		} else {
+			want = 0.5 * (1 + math.Cos(2*math.Pi*(c-s)/100))
+		}
+		maxErr[list] = max(maxErr[list], math.Abs(float64(ec.WtScale.Abs)-want))
+		if c == 0 {
+			shifts[list] = append(shifts[list], ss.thetaCA1Shift)
+		}
+	})
+	ss.Loops.Step(etime.Train, 1, etime.Epoch)
+	trn := ss.Envs.ByMode(etime.Train).(*env.FixedTable)
+	trn.Config(table.NewIndexView(ss.TrainAC))
+	trn.Validate()
+	ss.Loops.Step(etime.Train, 1, etime.Epoch)
+	for _, l := range []string{"ab", "ac"} {
+		var parts []string
+		for _, s := range shifts[l] {
+			parts = append(parts, fmt.Sprintf("%.1f", s))
+		}
+		fmt.Printf("TRACE k=%g jit=%g %s trials=%d max|gate-expected|=%.2g shifts=[%s]\n", k, jit, l, len(shifts[l]), maxErr[l], strings.Join(parts, " "))
+	}
+}

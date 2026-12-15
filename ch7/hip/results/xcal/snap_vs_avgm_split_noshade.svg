@@ -1,0 +1,369 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="843" viewBox="0 0 1100 843" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1100" height="843" fill="#fcfcfb"/>
+<text x="20" y="30" font-size="19" font-weight="600" fill="#1f1f1d">Snapshot vs XCal: minus-phase timing (n = 100 runs per point, mean ± 95% CI)</text>
+<text x="20" y="51" font-size="12.5" fill="#5f5e5a">Snapshot sweep: ActQ1 and ActM are both taken at cycle x.</text>
+<text x="20" y="69" font-size="12.5" fill="#5f5e5a">XCal points sit at AvgM's mean lag (cycle 99 − MTau). MTau 120, 160 are centred before the trial starts, so they are not shown.</text>
+<line x1="20" y1="100" x2="48" y2="100" stroke="#1b8fb0" stroke-width="2"/><circle cx="34.0" cy="100.0" r="4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title></title></circle>
+<text x="56" y="104" font-size="12.5" fill="#1f1f1d">XCal (AvgM)</text>
+<line x1="180" y1="100" x2="208" y2="100" stroke="#e46f6f" stroke-width="2"/><circle cx="194.0" cy="100.0" r="4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title></title></circle>
+<text x="216" y="104" font-size="12.5" fill="#1f1f1d">Snapshot</text>
+<rect x="340" y="95" width="28" height="10" fill="#77766f" fill-opacity="0.18"/>
+<line x1="340" y1="100" x2="368" y2="100" stroke="#77766f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="376" y="104" font-size="12.5" fill="#1f1f1d">Original rule (ActQ1 at 25, ActM at 75) ± 95% CI, same theta as the column</text>
+<text x="300.0" y="140" font-size="15" font-weight="700" text-anchor="middle" fill="#1f1f1d">Both gates continuous</text>
+<text x="75" y="168" font-size="14" font-weight="600" fill="#1f1f1d">AB retained after AC</text>
+<line x1="75" y1="428.0" x2="525" y2="428.0" stroke="#e4e2dd"/>
+<text x="67" y="432.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.0</text>
+<line x1="75" y1="378.0" x2="525" y2="378.0" stroke="#e4e2dd"/>
+<text x="67" y="382.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.2</text>
+<line x1="75" y1="328.0" x2="525" y2="328.0" stroke="#e4e2dd"/>
+<text x="67" y="332.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.4</text>
+<line x1="75" y1="278.0" x2="525" y2="278.0" stroke="#e4e2dd"/>
+<text x="67" y="282.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.6</text>
+<line x1="75" y1="228.0" x2="525" y2="228.0" stroke="#e4e2dd"/>
+<text x="67" y="232.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.8</text>
+<line x1="75" y1="178.0" x2="525" y2="178.0" stroke="#e4e2dd"/>
+<text x="67" y="182.0" font-size="11" text-anchor="end" fill="#5f5e5a">1.0</text>
+<line x1="75.0" y1="178" x2="75.0" y2="428" stroke="#e4e2dd"/>
+<text x="75.0" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">0</text>
+<line x1="188.6" y1="178" x2="188.6" y2="428" stroke="#e4e2dd"/>
+<text x="188.6" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">25</text>
+<line x1="302.3" y1="178" x2="302.3" y2="428" stroke="#e4e2dd"/>
+<text x="302.3" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">50</text>
+<line x1="415.9" y1="178" x2="415.9" y2="428" stroke="#e4e2dd"/>
+<text x="415.9" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">75</text>
+<line x1="525.0" y1="178" x2="525.0" y2="428" stroke="#e4e2dd"/>
+<text x="525.0" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">99</text>
+<text x="479.5" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">10</text>
+<text x="456.8" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">15</text>
+<text x="434.1" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">20</text>
+<text x="411.4" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="388.6" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">30</text>
+<text x="343.2" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">40</text>
+<text x="297.7" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">50</text>
+<text x="252.3" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">60</text>
+<text x="193.2" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="115.9" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">90</text>
+<text x="75.0" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">99</text>
+<text x="67" y="444" font-size="10" text-anchor="end" fill="#5f5e5a">cycle</text>
+<text x="67" y="461" font-size="10" text-anchor="end" fill="#5f5e5a">MTau</text>
+<text transform="translate(33,303.0) rotate(-90)" font-size="12" text-anchor="middle" fill="#5f5e5a">proportion recalled</text>
+<rect x="75" y="293.1" width="450" height="18.9" fill="#77766f" fill-opacity="0.18"><title>Both gates continuous, original rule 25/75: 0.502 ± 0.038 (95% CI)</title></rect>
+<line x1="75" y1="302.5" x2="525" y2="302.5" stroke="#77766f" stroke-width="1.5" stroke-dasharray="5 4"><title>Both gates continuous, original rule 25/75: 0.502 ± 0.038 (95% CI)</title></line>
+<polyline fill="none" stroke="#e46f6f" stroke-width="2" points="75.0,350.5 97.7,341.0 143.2,252.0 188.6,287.0 247.7,304.2 293.2,287.8 338.6,283.8 384.1,293.2 406.8,290.5 429.5,251.5 452.3,289.8 475.0,396.5"/>
+<circle cx="75.0" cy="350.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 0: 0.310 ± 0.030</title></circle>
+<path d="M75.0,357.9V343.1M71.0,357.9H79.0M71.0,343.1H79.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 0: 0.310 ± 0.030</title></path>
+<circle cx="97.7" cy="341.0" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 5: 0.348 ± 0.031</title></circle>
+<path d="M97.7,348.8V333.2M93.7,348.8H101.7M93.7,333.2H101.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 5: 0.348 ± 0.031</title></path>
+<circle cx="143.2" cy="252.0" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 15: 0.704 ± 0.037</title></circle>
+<path d="M143.2,261.4V242.6M139.2,261.4H147.2M139.2,242.6H147.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 15: 0.704 ± 0.037</title></path>
+<circle cx="188.6" cy="287.0" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 25: 0.564 ± 0.039</title></circle>
+<path d="M188.6,296.7V277.3M184.6,296.7H192.6M184.6,277.3H192.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 25: 0.564 ± 0.039</title></path>
+<circle cx="247.7" cy="304.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 38: 0.495 ± 0.034</title></circle>
+<path d="M247.7,312.8V295.7M243.7,312.8H251.7M243.7,295.7H251.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 38: 0.495 ± 0.034</title></path>
+<circle cx="293.2" cy="287.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 48: 0.561 ± 0.036</title></circle>
+<path d="M293.2,296.9V278.6M289.2,296.9H297.2M289.2,278.6H297.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 48: 0.561 ± 0.036</title></path>
+<circle cx="338.6" cy="283.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 58: 0.577 ± 0.035</title></circle>
+<path d="M338.6,292.4V275.1M334.6,292.4H342.6M334.6,275.1H342.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 58: 0.577 ± 0.035</title></path>
+<circle cx="384.1" cy="293.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 68: 0.539 ± 0.035</title></circle>
+<path d="M384.1,302.0V284.5M380.1,302.0H388.1M380.1,284.5H388.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 68: 0.539 ± 0.035</title></path>
+<circle cx="406.8" cy="290.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 73: 0.550 ± 0.038</title></circle>
+<path d="M406.8,300.1V280.9M402.8,300.1H410.8M402.8,280.9H410.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 73: 0.550 ± 0.038</title></path>
+<circle cx="429.5" cy="251.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 78: 0.706 ± 0.031</title></circle>
+<path d="M429.5,259.3V243.7M425.5,259.3H433.5M425.5,243.7H433.5" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 78: 0.706 ± 0.031</title></path>
+<circle cx="452.3" cy="289.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 83: 0.553 ± 0.031</title></circle>
+<path d="M452.3,297.4V282.1M448.3,297.4H456.3M448.3,282.1H456.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 83: 0.553 ± 0.031</title></path>
+<circle cx="475.0" cy="396.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 88: 0.126 ± 0.023</title></circle>
+<path d="M475.0,402.3V390.7M471.0,402.3H479.0M471.0,390.7H479.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 88: 0.126 ± 0.023</title></path>
+<polyline fill="none" stroke="#1b8fb0" stroke-width="2" points="75.0,264.2 115.9,264.8 193.2,256.5 252.3,254.0 297.7,269.8 343.2,263.8 388.6,271.5 411.4,278.2 434.1,301.5 456.8,353.8 479.5,393.5"/>
+<circle cx="75.0" cy="264.2" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 99 (cycle 0): 0.655 ± 0.044</title></circle>
+<path d="M75.0,275.3V253.2M71.0,275.3H79.0M71.0,253.2H79.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 99 (cycle 0): 0.655 ± 0.044</title></path>
+<circle cx="115.9" cy="264.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 90 (cycle 9): 0.653 ± 0.041</title></circle>
+<path d="M115.9,275.0V254.5M111.9,275.0H119.9M111.9,254.5H119.9" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 90 (cycle 9): 0.653 ± 0.041</title></path>
+<circle cx="193.2" cy="256.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 73 (cycle 26): 0.686 ± 0.043</title></circle>
+<path d="M193.2,267.3V245.7M189.2,267.3H197.2M189.2,245.7H197.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 73 (cycle 26): 0.686 ± 0.043</title></path>
+<circle cx="252.3" cy="254.0" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 60 (cycle 39): 0.696 ± 0.042</title></circle>
+<path d="M252.3,264.6V243.4M248.3,264.6H256.3M248.3,243.4H256.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 60 (cycle 39): 0.696 ± 0.042</title></path>
+<circle cx="297.7" cy="269.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 50 (cycle 49): 0.633 ± 0.044</title></circle>
+<path d="M297.7,280.6V258.9M293.7,280.6H301.7M293.7,258.9H301.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 50 (cycle 49): 0.633 ± 0.044</title></path>
+<circle cx="343.2" cy="263.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 40 (cycle 59): 0.657 ± 0.039</title></circle>
+<path d="M343.2,273.4V254.1M339.2,273.4H347.2M339.2,254.1H347.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 40 (cycle 59): 0.657 ± 0.039</title></path>
+<circle cx="388.6" cy="271.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 30 (cycle 69): 0.626 ± 0.040</title></circle>
+<path d="M388.6,281.5V261.5M384.6,281.5H392.6M384.6,261.5H392.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 30 (cycle 69): 0.626 ± 0.040</title></path>
+<circle cx="411.4" cy="278.2" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 25 (cycle 74): 0.599 ± 0.035</title></circle>
+<path d="M411.4,287.1V269.4M407.4,287.1H415.4M407.4,269.4H415.4" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 25 (cycle 74): 0.599 ± 0.035</title></path>
+<circle cx="434.1" cy="301.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 20 (cycle 79): 0.506 ± 0.030</title></circle>
+<path d="M434.1,309.1V293.9M430.1,309.1H438.1M430.1,293.9H438.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 20 (cycle 79): 0.506 ± 0.030</title></path>
+<circle cx="456.8" cy="353.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 15 (cycle 84): 0.297 ± 0.027</title></circle>
+<path d="M456.8,360.6V346.9M452.8,360.6H460.8M452.8,346.9H460.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 15 (cycle 84): 0.297 ± 0.027</title></path>
+<circle cx="479.5" cy="393.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 10 (cycle 89): 0.138 ± 0.021</title></circle>
+<path d="M479.5,398.9V388.1M475.5,398.9H483.5M475.5,388.1H483.5" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 10 (cycle 89): 0.138 ± 0.021</title></path>
+<text x="75" y="513" font-size="14" font-weight="600" fill="#1f1f1d">Epochs to learn AB</text>
+<line x1="75" y1="773.0" x2="525" y2="773.0" stroke="#e4e2dd"/>
+<text x="67" y="777.0" font-size="11" text-anchor="end" fill="#5f5e5a">0</text>
+<line x1="75" y1="731.3" x2="525" y2="731.3" stroke="#e4e2dd"/>
+<text x="67" y="735.3" font-size="11" text-anchor="end" fill="#5f5e5a">2</text>
+<line x1="75" y1="689.7" x2="525" y2="689.7" stroke="#e4e2dd"/>
+<text x="67" y="693.7" font-size="11" text-anchor="end" fill="#5f5e5a">4</text>
+<line x1="75" y1="648.0" x2="525" y2="648.0" stroke="#e4e2dd"/>
+<text x="67" y="652.0" font-size="11" text-anchor="end" fill="#5f5e5a">6</text>
+<line x1="75" y1="606.3" x2="525" y2="606.3" stroke="#e4e2dd"/>
+<text x="67" y="610.3" font-size="11" text-anchor="end" fill="#5f5e5a">8</text>
+<line x1="75" y1="564.7" x2="525" y2="564.7" stroke="#e4e2dd"/>
+<text x="67" y="568.7" font-size="11" text-anchor="end" fill="#5f5e5a">10</text>
+<line x1="75" y1="523.0" x2="525" y2="523.0" stroke="#e4e2dd"/>
+<text x="67" y="527.0" font-size="11" text-anchor="end" fill="#5f5e5a">12</text>
+<line x1="75.0" y1="523" x2="75.0" y2="773" stroke="#e4e2dd"/>
+<text x="75.0" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">0</text>
+<line x1="188.6" y1="523" x2="188.6" y2="773" stroke="#e4e2dd"/>
+<text x="188.6" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">25</text>
+<line x1="302.3" y1="523" x2="302.3" y2="773" stroke="#e4e2dd"/>
+<text x="302.3" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">50</text>
+<line x1="415.9" y1="523" x2="415.9" y2="773" stroke="#e4e2dd"/>
+<text x="415.9" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">75</text>
+<line x1="525.0" y1="523" x2="525.0" y2="773" stroke="#e4e2dd"/>
+<text x="525.0" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">99</text>
+<text x="479.5" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">10</text>
+<text x="456.8" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">15</text>
+<text x="434.1" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">20</text>
+<text x="411.4" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="388.6" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">30</text>
+<text x="343.2" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">40</text>
+<text x="297.7" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">50</text>
+<text x="252.3" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">60</text>
+<text x="193.2" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="115.9" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">90</text>
+<text x="75.0" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">99</text>
+<text x="67" y="789" font-size="10" text-anchor="end" fill="#5f5e5a">cycle</text>
+<text x="67" y="806" font-size="10" text-anchor="end" fill="#5f5e5a">MTau</text>
+<text x="300.0" y="828" font-size="12" text-anchor="middle" fill="#5f5e5a">minus-phase time in trial (earlier ← → later)</text>
+<text transform="translate(33,648.0) rotate(-90)" font-size="12" text-anchor="middle" fill="#5f5e5a">epoch (10 = never learned)</text>
+<rect x="75" y="650.8" width="450" height="22.3" fill="#77766f" fill-opacity="0.18"><title>Both gates continuous, original rule 25/75: 5.330 ± 0.535 (95% CI)</title></rect>
+<line x1="75" y1="662.0" x2="525" y2="662.0" stroke="#77766f" stroke-width="1.5" stroke-dasharray="5 4"><title>Both gates continuous, original rule 25/75: 5.330 ± 0.535 (95% CI)</title></line>
+<polyline fill="none" stroke="#e46f6f" stroke-width="2" points="75.0,569.7 97.7,573.6 143.2,672.0 188.6,635.1 247.7,624.5 293.2,657.8 338.6,654.2 384.1,655.3 406.8,641.1 429.5,590.1 452.3,564.7 475.0,564.7"/>
+<circle cx="75.0" cy="569.7" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 0: 9.760 ± 0.187</title></circle>
+<path d="M75.0,573.6V565.8M71.0,573.6H79.0M71.0,565.8H79.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 0: 9.760 ± 0.187</title></path>
+<circle cx="97.7" cy="573.6" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 5: 9.570 ± 0.231</title></circle>
+<path d="M97.7,578.4V568.8M93.7,578.4H101.7M93.7,568.8H101.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 5: 9.570 ± 0.231</title></path>
+<circle cx="143.2" cy="672.0" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 15: 4.850 ± 0.410</title></circle>
+<path d="M143.2,680.5V663.4M139.2,680.5H147.2M139.2,663.4H147.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 15: 4.850 ± 0.410</title></path>
+<circle cx="188.6" cy="635.1" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 25: 6.620 ± 0.555</title></circle>
+<path d="M188.6,646.7V623.5M184.6,646.7H192.6M184.6,623.5H192.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 25: 6.620 ± 0.555</title></path>
+<circle cx="247.7" cy="624.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 38: 7.130 ± 0.566</title></circle>
+<path d="M247.7,636.2V612.7M243.7,636.2H251.7M243.7,612.7H251.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 38: 7.130 ± 0.566</title></path>
+<circle cx="293.2" cy="657.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 48: 5.530 ± 0.571</title></circle>
+<path d="M293.2,669.7V645.9M289.2,669.7H297.2M289.2,645.9H297.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 48: 5.530 ± 0.571</title></path>
+<circle cx="338.6" cy="654.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 58: 5.700 ± 0.527</title></circle>
+<path d="M338.6,665.2V643.3M334.6,665.2H342.6M334.6,643.3H342.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 58: 5.700 ± 0.527</title></path>
+<circle cx="384.1" cy="655.3" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 68: 5.650 ± 0.519</title></circle>
+<path d="M384.1,666.1V644.5M380.1,666.1H388.1M380.1,644.5H388.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 68: 5.650 ± 0.519</title></path>
+<circle cx="406.8" cy="641.1" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 73: 6.330 ± 0.533</title></circle>
+<path d="M406.8,652.2V630.0M402.8,652.2H410.8M402.8,630.0H410.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 73: 6.330 ± 0.533</title></path>
+<circle cx="429.5" cy="590.1" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 78: 8.780 ± 0.364</title></circle>
+<path d="M429.5,597.7V582.5M425.5,597.7H433.5M425.5,582.5H433.5" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 78: 8.780 ± 0.364</title></path>
+<circle cx="452.3" cy="564.7" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 83: 10.000 ± 0.000</title></circle>
+<path d="M452.3,564.7V564.7M448.3,564.7H456.3M448.3,564.7H456.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 83: 10.000 ± 0.000</title></path>
+<circle cx="475.0" cy="564.7" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates continuous, snapshot at cycle 88: 10.000 ± 0.000</title></circle>
+<path d="M475.0,564.7V564.7M471.0,564.7H479.0M471.0,564.7H479.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, snapshot at cycle 88: 10.000 ± 0.000</title></path>
+<polyline fill="none" stroke="#1b8fb0" stroke-width="2" points="75.0,714.7 115.9,717.4 193.2,718.0 252.3,717.8 297.7,724.0 343.2,715.1 388.6,684.5 411.4,634.9 434.1,569.2 456.8,564.7 479.5,564.7"/>
+<circle cx="75.0" cy="714.7" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 99 (cycle 0): 2.800 ± 0.178</title></circle>
+<path d="M75.0,718.4V711.0M71.0,718.4H79.0M71.0,711.0H79.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 99 (cycle 0): 2.800 ± 0.178</title></path>
+<circle cx="115.9" cy="717.4" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 90 (cycle 9): 2.670 ± 0.165</title></circle>
+<path d="M115.9,720.8V713.9M111.9,720.8H119.9M111.9,713.9H119.9" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 90 (cycle 9): 2.670 ± 0.165</title></path>
+<circle cx="193.2" cy="718.0" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 73 (cycle 26): 2.640 ± 0.180</title></circle>
+<path d="M193.2,721.7V714.3M189.2,721.7H197.2M189.2,714.3H197.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 73 (cycle 26): 2.640 ± 0.180</title></path>
+<circle cx="252.3" cy="717.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 60 (cycle 39): 2.650 ± 0.212</title></circle>
+<path d="M252.3,722.2V713.4M248.3,722.2H256.3M248.3,713.4H256.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 60 (cycle 39): 2.650 ± 0.212</title></path>
+<circle cx="297.7" cy="724.0" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 50 (cycle 49): 2.350 ± 0.150</title></circle>
+<path d="M297.7,727.2V720.9M293.7,727.2H301.7M293.7,720.9H301.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 50 (cycle 49): 2.350 ± 0.150</title></path>
+<circle cx="343.2" cy="715.1" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 40 (cycle 59): 2.780 ± 0.163</title></circle>
+<path d="M343.2,718.5V711.7M339.2,718.5H347.2M339.2,711.7H347.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 40 (cycle 59): 2.780 ± 0.163</title></path>
+<circle cx="388.6" cy="684.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 30 (cycle 69): 4.250 ± 0.313</title></circle>
+<path d="M388.6,691.0V677.9M384.6,691.0H392.6M384.6,677.9H392.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 30 (cycle 69): 4.250 ± 0.313</title></path>
+<circle cx="411.4" cy="634.9" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 25 (cycle 74): 6.630 ± 0.382</title></circle>
+<path d="M411.4,642.8V626.9M407.4,642.8H415.4M407.4,626.9H415.4" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 25 (cycle 74): 6.630 ± 0.382</title></path>
+<circle cx="434.1" cy="569.2" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 20 (cycle 79): 9.780 ± 0.148</title></circle>
+<path d="M434.1,572.3V566.2M430.1,572.3H438.1M430.1,566.2H438.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 20 (cycle 79): 9.780 ± 0.148</title></path>
+<circle cx="456.8" cy="564.7" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 15 (cycle 84): 10.000 ± 0.000</title></circle>
+<path d="M456.8,564.7V564.7M452.8,564.7H460.8M452.8,564.7H460.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 15 (cycle 84): 10.000 ± 0.000</title></path>
+<circle cx="479.5" cy="564.7" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates continuous, XCal MTau 10 (cycle 89): 10.000 ± 0.000</title></circle>
+<path d="M479.5,564.7V564.7M475.5,564.7H483.5M475.5,564.7H483.5" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates continuous, XCal MTau 10 (cycle 89): 10.000 ± 0.000</title></path>
+<text x="835.0" y="140" font-size="15" font-weight="700" text-anchor="middle" fill="#1f1f1d">Both gates discrete</text>
+<text x="610" y="168" font-size="14" font-weight="600" fill="#1f1f1d">AB retained after AC</text>
+<line x1="610" y1="428.0" x2="1060" y2="428.0" stroke="#e4e2dd"/>
+<text x="602" y="432.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.0</text>
+<line x1="610" y1="378.0" x2="1060" y2="378.0" stroke="#e4e2dd"/>
+<text x="602" y="382.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.2</text>
+<line x1="610" y1="328.0" x2="1060" y2="328.0" stroke="#e4e2dd"/>
+<text x="602" y="332.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.4</text>
+<line x1="610" y1="278.0" x2="1060" y2="278.0" stroke="#e4e2dd"/>
+<text x="602" y="282.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.6</text>
+<line x1="610" y1="228.0" x2="1060" y2="228.0" stroke="#e4e2dd"/>
+<text x="602" y="232.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.8</text>
+<line x1="610" y1="178.0" x2="1060" y2="178.0" stroke="#e4e2dd"/>
+<text x="602" y="182.0" font-size="11" text-anchor="end" fill="#5f5e5a">1.0</text>
+<line x1="610.0" y1="178" x2="610.0" y2="428" stroke="#e4e2dd"/>
+<text x="610.0" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">0</text>
+<line x1="723.6" y1="178" x2="723.6" y2="428" stroke="#e4e2dd"/>
+<text x="723.6" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">25</text>
+<line x1="837.3" y1="178" x2="837.3" y2="428" stroke="#e4e2dd"/>
+<text x="837.3" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">50</text>
+<line x1="950.9" y1="178" x2="950.9" y2="428" stroke="#e4e2dd"/>
+<text x="950.9" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">75</text>
+<line x1="1060.0" y1="178" x2="1060.0" y2="428" stroke="#e4e2dd"/>
+<text x="1060.0" y="444" font-size="11" text-anchor="middle" fill="#1f1f1d">99</text>
+<text x="1014.5" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">10</text>
+<text x="991.8" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">15</text>
+<text x="969.1" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">20</text>
+<text x="946.4" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="923.6" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">30</text>
+<text x="878.2" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">40</text>
+<text x="832.7" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">50</text>
+<text x="787.3" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">60</text>
+<text x="728.2" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="650.9" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">90</text>
+<text x="610.0" y="461" font-size="10" text-anchor="middle" fill="#5f5e5a">99</text>
+<text x="602" y="444" font-size="10" text-anchor="end" fill="#5f5e5a">cycle</text>
+<text x="602" y="461" font-size="10" text-anchor="end" fill="#5f5e5a">MTau</text>
+<text transform="translate(568,303.0) rotate(-90)" font-size="12" text-anchor="middle" fill="#5f5e5a">proportion recalled</text>
+<rect x="610" y="261.3" width="450" height="16.5" fill="#77766f" fill-opacity="0.18"><title>Both gates discrete, original rule 25/75: 0.634 ± 0.033 (95% CI)</title></rect>
+<line x1="610" y1="269.5" x2="1060" y2="269.5" stroke="#77766f" stroke-width="1.5" stroke-dasharray="5 4"><title>Both gates discrete, original rule 25/75: 0.634 ± 0.033 (95% CI)</title></line>
+<polyline fill="none" stroke="#e46f6f" stroke-width="2" points="610.0,324.5 632.7,323.5 678.2,237.8 723.6,246.5 782.7,261.0 828.2,280.5 873.6,278.2 919.1,277.5 941.8,283.2 964.5,384.5 987.3,420.5 1010.0,427.2"/>
+<circle cx="610.0" cy="324.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 0: 0.414 ± 0.033</title></circle>
+<path d="M610.0,332.8V316.2M606.0,332.8H614.0M606.0,316.2H614.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 0: 0.414 ± 0.033</title></path>
+<circle cx="632.7" cy="323.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 5: 0.418 ± 0.038</title></circle>
+<path d="M632.7,333.0V314.0M628.7,333.0H636.7M628.7,314.0H636.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 5: 0.418 ± 0.038</title></path>
+<circle cx="678.2" cy="237.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 15: 0.761 ± 0.040</title></circle>
+<path d="M678.2,247.8V227.7M674.2,247.8H682.2M674.2,227.7H682.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 15: 0.761 ± 0.040</title></path>
+<circle cx="723.6" cy="246.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 25: 0.726 ± 0.036</title></circle>
+<path d="M723.6,255.5V237.5M719.6,255.5H727.6M719.6,237.5H727.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 25: 0.726 ± 0.036</title></path>
+<circle cx="782.7" cy="261.0" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 38: 0.668 ± 0.036</title></circle>
+<path d="M782.7,270.1V251.9M778.7,270.1H786.7M778.7,251.9H786.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 38: 0.668 ± 0.036</title></path>
+<circle cx="828.2" cy="280.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 48: 0.590 ± 0.036</title></circle>
+<path d="M828.2,289.4V271.6M824.2,289.4H832.2M824.2,271.6H832.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 48: 0.590 ± 0.036</title></path>
+<circle cx="873.6" cy="278.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 58: 0.599 ± 0.037</title></circle>
+<path d="M873.6,287.5V269.0M869.6,287.5H877.6M869.6,269.0H877.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 58: 0.599 ± 0.037</title></path>
+<circle cx="919.1" cy="277.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 68: 0.602 ± 0.032</title></circle>
+<path d="M919.1,285.5V269.5M915.1,285.5H923.1M915.1,269.5H923.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 68: 0.602 ± 0.032</title></path>
+<circle cx="941.8" cy="283.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 73: 0.579 ± 0.034</title></circle>
+<path d="M941.8,291.8V274.7M937.8,291.8H945.8M937.8,274.7H945.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 73: 0.579 ± 0.034</title></path>
+<circle cx="964.5" cy="384.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 78: 0.174 ± 0.022</title></circle>
+<path d="M964.5,390.1V378.9M960.5,390.1H968.5M960.5,378.9H968.5" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 78: 0.174 ± 0.022</title></path>
+<circle cx="987.3" cy="420.5" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 83: 0.030 ± 0.011</title></circle>
+<path d="M987.3,423.3V417.7M983.3,423.3H991.3M983.3,417.7H991.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 83: 0.030 ± 0.011</title></path>
+<circle cx="1010.0" cy="427.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 88: 0.003 ± 0.003</title></circle>
+<path d="M1010.0,428.1V426.4M1006.0,428.1H1014.0M1006.0,426.4H1014.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 88: 0.003 ± 0.003</title></path>
+<polyline fill="none" stroke="#1b8fb0" stroke-width="2" points="610.0,264.0 650.9,260.5 728.2,251.2 787.3,248.0 832.7,242.5 878.2,246.5 923.6,254.8 946.4,262.5 969.1,284.8 991.8,342.0 1014.5,407.2"/>
+<circle cx="610.0" cy="264.0" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 99 (cycle 0): 0.656 ± 0.045</title></circle>
+<path d="M610.0,275.2V252.8M606.0,275.2H614.0M606.0,252.8H614.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 99 (cycle 0): 0.656 ± 0.045</title></path>
+<circle cx="650.9" cy="260.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 90 (cycle 9): 0.670 ± 0.041</title></circle>
+<path d="M650.9,270.8V250.2M646.9,270.8H654.9M646.9,250.2H654.9" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 90 (cycle 9): 0.670 ± 0.041</title></path>
+<circle cx="728.2" cy="251.2" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 73 (cycle 26): 0.707 ± 0.041</title></circle>
+<path d="M728.2,261.5V241.0M724.2,261.5H732.2M724.2,241.0H732.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 73 (cycle 26): 0.707 ± 0.041</title></path>
+<circle cx="787.3" cy="248.0" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 60 (cycle 39): 0.720 ± 0.037</title></circle>
+<path d="M787.3,257.4V238.6M783.3,257.4H791.3M783.3,238.6H791.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 60 (cycle 39): 0.720 ± 0.037</title></path>
+<circle cx="832.7" cy="242.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 50 (cycle 49): 0.742 ± 0.031</title></circle>
+<path d="M832.7,250.3V234.7M828.7,250.3H836.7M828.7,234.7H836.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 50 (cycle 49): 0.742 ± 0.031</title></path>
+<circle cx="878.2" cy="246.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 40 (cycle 59): 0.726 ± 0.037</title></circle>
+<path d="M878.2,255.7V237.3M874.2,255.7H882.2M874.2,237.3H882.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 40 (cycle 59): 0.726 ± 0.037</title></path>
+<circle cx="923.6" cy="254.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 30 (cycle 69): 0.693 ± 0.039</title></circle>
+<path d="M923.6,264.4V245.1M919.6,264.4H927.6M919.6,245.1H927.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 30 (cycle 69): 0.693 ± 0.039</title></path>
+<circle cx="946.4" cy="262.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 25 (cycle 74): 0.662 ± 0.037</title></circle>
+<path d="M946.4,271.8V253.2M942.4,271.8H950.4M942.4,253.2H950.4" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 25 (cycle 74): 0.662 ± 0.037</title></path>
+<circle cx="969.1" cy="284.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 20 (cycle 79): 0.573 ± 0.031</title></circle>
+<path d="M969.1,292.6V276.9M965.1,292.6H973.1M965.1,276.9H973.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 20 (cycle 79): 0.573 ± 0.031</title></path>
+<circle cx="991.8" cy="342.0" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 15 (cycle 84): 0.344 ± 0.031</title></circle>
+<path d="M991.8,349.9V334.1M987.8,349.9H995.8M987.8,334.1H995.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 15 (cycle 84): 0.344 ± 0.031</title></path>
+<circle cx="1014.5" cy="407.2" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 10 (cycle 89): 0.083 ± 0.016</title></circle>
+<path d="M1014.5,411.2V403.3M1010.5,411.2H1018.5M1010.5,403.3H1018.5" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 10 (cycle 89): 0.083 ± 0.016</title></path>
+<text x="610" y="513" font-size="14" font-weight="600" fill="#1f1f1d">Epochs to learn AB</text>
+<line x1="610" y1="773.0" x2="1060" y2="773.0" stroke="#e4e2dd"/>
+<text x="602" y="777.0" font-size="11" text-anchor="end" fill="#5f5e5a">0</text>
+<line x1="610" y1="731.3" x2="1060" y2="731.3" stroke="#e4e2dd"/>
+<text x="602" y="735.3" font-size="11" text-anchor="end" fill="#5f5e5a">2</text>
+<line x1="610" y1="689.7" x2="1060" y2="689.7" stroke="#e4e2dd"/>
+<text x="602" y="693.7" font-size="11" text-anchor="end" fill="#5f5e5a">4</text>
+<line x1="610" y1="648.0" x2="1060" y2="648.0" stroke="#e4e2dd"/>
+<text x="602" y="652.0" font-size="11" text-anchor="end" fill="#5f5e5a">6</text>
+<line x1="610" y1="606.3" x2="1060" y2="606.3" stroke="#e4e2dd"/>
+<text x="602" y="610.3" font-size="11" text-anchor="end" fill="#5f5e5a">8</text>
+<line x1="610" y1="564.7" x2="1060" y2="564.7" stroke="#e4e2dd"/>
+<text x="602" y="568.7" font-size="11" text-anchor="end" fill="#5f5e5a">10</text>
+<line x1="610" y1="523.0" x2="1060" y2="523.0" stroke="#e4e2dd"/>
+<text x="602" y="527.0" font-size="11" text-anchor="end" fill="#5f5e5a">12</text>
+<line x1="610.0" y1="523" x2="610.0" y2="773" stroke="#e4e2dd"/>
+<text x="610.0" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">0</text>
+<line x1="723.6" y1="523" x2="723.6" y2="773" stroke="#e4e2dd"/>
+<text x="723.6" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">25</text>
+<line x1="837.3" y1="523" x2="837.3" y2="773" stroke="#e4e2dd"/>
+<text x="837.3" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">50</text>
+<line x1="950.9" y1="523" x2="950.9" y2="773" stroke="#e4e2dd"/>
+<text x="950.9" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">75</text>
+<line x1="1060.0" y1="523" x2="1060.0" y2="773" stroke="#e4e2dd"/>
+<text x="1060.0" y="789" font-size="11" text-anchor="middle" fill="#1f1f1d">99</text>
+<text x="1014.5" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">10</text>
+<text x="991.8" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">15</text>
+<text x="969.1" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">20</text>
+<text x="946.4" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="923.6" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">30</text>
+<text x="878.2" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">40</text>
+<text x="832.7" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">50</text>
+<text x="787.3" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">60</text>
+<text x="728.2" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="650.9" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">90</text>
+<text x="610.0" y="806" font-size="10" text-anchor="middle" fill="#5f5e5a">99</text>
+<text x="602" y="789" font-size="10" text-anchor="end" fill="#5f5e5a">cycle</text>
+<text x="602" y="806" font-size="10" text-anchor="end" fill="#5f5e5a">MTau</text>
+<text x="835.0" y="828" font-size="12" text-anchor="middle" fill="#5f5e5a">minus-phase time in trial (earlier ← → later)</text>
+<text transform="translate(568,648.0) rotate(-90)" font-size="12" text-anchor="middle" fill="#5f5e5a">epoch (10 = never learned)</text>
+<rect x="610" y="710.5" width="450" height="7.2" fill="#77766f" fill-opacity="0.18"><title>Both gates discrete, original rule 25/75: 2.830 ± 0.172 (95% CI)</title></rect>
+<line x1="610" y1="714.0" x2="1060" y2="714.0" stroke="#77766f" stroke-width="1.5" stroke-dasharray="5 4"><title>Both gates discrete, original rule 25/75: 2.830 ± 0.172 (95% CI)</title></line>
+<polyline fill="none" stroke="#e46f6f" stroke-width="2" points="610.0,571.8 632.7,581.1 678.2,699.2 723.6,712.8 782.7,678.2 828.2,670.3 873.6,668.0 919.1,667.2 941.8,670.9 964.5,564.7 987.3,564.7 1010.0,564.7"/>
+<circle cx="610.0" cy="571.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 0: 9.660 ± 0.170</title></circle>
+<path d="M610.0,575.3V568.2M606.0,575.3H614.0M606.0,568.2H614.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 0: 9.660 ± 0.170</title></path>
+<circle cx="632.7" cy="581.1" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 5: 9.210 ± 0.268</title></circle>
+<path d="M632.7,586.7V575.5M628.7,586.7H636.7M628.7,575.5H636.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 5: 9.210 ± 0.268</title></path>
+<circle cx="678.2" cy="699.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 15: 3.540 ± 0.335</title></circle>
+<path d="M678.2,706.2V692.3M674.2,706.2H682.2M674.2,692.3H682.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 15: 3.540 ± 0.335</title></path>
+<circle cx="723.6" cy="712.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 25: 2.890 ± 0.349</title></circle>
+<path d="M723.6,720.1V705.5M719.6,720.1H727.6M719.6,705.5H727.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 25: 2.890 ± 0.349</title></path>
+<circle cx="782.7" cy="678.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 38: 4.550 ± 0.522</title></circle>
+<path d="M782.7,689.1V667.3M778.7,689.1H786.7M778.7,667.3H786.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 38: 4.550 ± 0.522</title></path>
+<circle cx="828.2" cy="670.3" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 48: 4.930 ± 0.552</title></circle>
+<path d="M828.2,681.8V658.8M824.2,681.8H832.2M824.2,658.8H832.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 48: 4.930 ± 0.552</title></path>
+<circle cx="873.6" cy="668.0" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 58: 5.040 ± 0.560</title></circle>
+<path d="M873.6,679.7V656.3M869.6,679.7H877.6M869.6,656.3H877.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 58: 5.040 ± 0.560</title></path>
+<circle cx="919.1" cy="667.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 68: 5.080 ± 0.531</title></circle>
+<path d="M919.1,678.2V656.1M915.1,678.2H923.1M915.1,656.1H923.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 68: 5.080 ± 0.531</title></path>
+<circle cx="941.8" cy="670.9" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 73: 4.900 ± 0.502</title></circle>
+<path d="M941.8,681.4V660.5M937.8,681.4H945.8M937.8,660.5H945.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 73: 4.900 ± 0.502</title></path>
+<circle cx="964.5" cy="564.7" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 78: 10.000 ± 0.000</title></circle>
+<path d="M964.5,564.7V564.7M960.5,564.7H968.5M960.5,564.7H968.5" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 78: 10.000 ± 0.000</title></path>
+<circle cx="987.3" cy="564.7" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 83: 10.000 ± 0.000</title></circle>
+<path d="M987.3,564.7V564.7M983.3,564.7H991.3M983.3,564.7H991.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 83: 10.000 ± 0.000</title></path>
+<circle cx="1010.0" cy="564.7" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>Both gates discrete, snapshot at cycle 88: 10.000 ± 0.000</title></circle>
+<path d="M1010.0,564.7V564.7M1006.0,564.7H1014.0M1006.0,564.7H1014.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, snapshot at cycle 88: 10.000 ± 0.000</title></path>
+<polyline fill="none" stroke="#1b8fb0" stroke-width="2" points="610.0,717.0 650.9,720.5 728.2,720.9 787.3,727.2 832.7,725.1 878.2,723.2 923.6,700.9 946.4,660.5 969.1,574.9 991.8,564.7 1014.5,564.7"/>
+<circle cx="610.0" cy="717.0" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 99 (cycle 0): 2.690 ± 0.168</title></circle>
+<path d="M610.0,720.5V713.4M606.0,720.5H614.0M606.0,713.4H614.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 99 (cycle 0): 2.690 ± 0.168</title></path>
+<circle cx="650.9" cy="720.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 90 (cycle 9): 2.520 ± 0.142</title></circle>
+<path d="M650.9,723.5V717.5M646.9,723.5H654.9M646.9,717.5H654.9" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 90 (cycle 9): 2.520 ± 0.142</title></path>
+<circle cx="728.2" cy="720.9" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 73 (cycle 26): 2.500 ± 0.163</title></circle>
+<path d="M728.2,724.3V717.5M724.2,724.3H732.2M724.2,717.5H732.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 73 (cycle 26): 2.500 ± 0.163</title></path>
+<circle cx="787.3" cy="727.2" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 60 (cycle 39): 2.200 ± 0.176</title></circle>
+<path d="M787.3,730.8V723.5M783.3,730.8H791.3M783.3,723.5H791.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 60 (cycle 39): 2.200 ± 0.176</title></path>
+<circle cx="832.7" cy="725.1" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 50 (cycle 49): 2.300 ± 0.168</title></circle>
+<path d="M832.7,728.6V721.6M828.7,728.6H836.7M828.7,721.6H836.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 50 (cycle 49): 2.300 ± 0.168</title></path>
+<circle cx="878.2" cy="723.2" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 40 (cycle 59): 2.390 ± 0.157</title></circle>
+<path d="M878.2,726.5V719.9M874.2,726.5H882.2M874.2,719.9H882.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 40 (cycle 59): 2.390 ± 0.157</title></path>
+<circle cx="923.6" cy="700.9" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 30 (cycle 69): 3.460 ± 0.238</title></circle>
+<path d="M923.6,705.9V696.0M919.6,705.9H927.6M919.6,696.0H927.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 30 (cycle 69): 3.460 ± 0.238</title></path>
+<circle cx="946.4" cy="660.5" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 25 (cycle 74): 5.400 ± 0.313</title></circle>
+<path d="M946.4,667.0V654.0M942.4,667.0H950.4M942.4,654.0H950.4" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 25 (cycle 74): 5.400 ± 0.313</title></path>
+<circle cx="969.1" cy="574.9" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 20 (cycle 79): 9.510 ± 0.218</title></circle>
+<path d="M969.1,579.4V570.3M965.1,579.4H973.1M965.1,570.3H973.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 20 (cycle 79): 9.510 ± 0.218</title></path>
+<circle cx="991.8" cy="564.7" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 15 (cycle 84): 10.000 ± 0.000</title></circle>
+<path d="M991.8,564.7V564.7M987.8,564.7H995.8M987.8,564.7H995.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 15 (cycle 84): 10.000 ± 0.000</title></path>
+<circle cx="1014.5" cy="564.7" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>Both gates discrete, XCal MTau 10 (cycle 89): 10.000 ± 0.000</title></circle>
+<path d="M1014.5,564.7V564.7M1010.5,564.7H1018.5M1010.5,564.7H1018.5" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>Both gates discrete, XCal MTau 10 (cycle 89): 10.000 ± 0.000</title></path>
+</svg>

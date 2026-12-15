@@ -1,7 +1,7 @@
 # AI-use log: continuous theta in `ch7/hip`
 
 This log records how an AI coding assistant, Claude Code (Opus 5.5), helped with the project between
-2026-11-19 and 2026-11-21. The design decisions were made by the student. The AI fixed the code, ran the
+2026-11-19 and 2026-12-15. The design decisions were made by the student. The AI fixed the code, ran the
 experiments, and took a few implementation decisions, which are flagged below.
 The project overview is in [README.md](README.md).
 
@@ -12,6 +12,7 @@ The project overview is in [README.md](README.md).
 | Who decided what | [3. Design decisions](#3-design-decisions) |
 | What was run and what came out | [4. Experiments](#4-experiments) |
 | The switch to XCal and its results | [5. XCal](#5-xcal) |
+| Snapshot timing, the jitter merge, robustness analyses | [6. December](#6-december-snapshot-timing-jitter-merge-robustness) |
 
 ---
 
@@ -231,3 +232,52 @@ discrete excludes 0):
 
 **Earlier suggestion, not pursued yet:** stats aimed at H1 and H2, namely intrusions of the competing
 associate and CA3 pattern similarity for same-cue AB/AC pairs.
+
+---
+
+## 6. December: snapshot timing, jitter merge, robustness
+
+**Code added to `ch7/hip/hip.go`** (all inactive at defaults):
+
+- `MinusCycleQ1` / `MinusCycleM` (`ConfigMinusSnapshots`): move the minus-phase snapshots used for
+  learning. Activity is recorded at the chosen cycle and swapped into ActQ1/ActM only around DWt in
+  training, so readout and logging are unchanged.
+- `LogPatterns` (`ConfigPatternLog`): saves test-mode activity of DG, CA3, CA1 and ECout at three
+  checkpoints per run (init, AB→AC switch, end) as `.npz` files, using separate test loops and a full
+  save/restore of network state, so learning is unaffected. Used for the RSA results.
+- `ThetaJitterCA1` (Lorine's theta jitter, ported from `hip.noise.go`, which was then deleted): a
+  uniform random CA1 phase shift in [−N, N] cycles per AC training trial. Ported verbatim except: no
+  random number is drawn at jitter 0, and pattern-log probes run with the shift set to 0.
+
+**Jitter merge, how it was checked** (summarizing the deleted `merge_noise_plan.md` and
+`noise_implementation.md`): jitter-0 runs were byte-identical to stored results; jitter 10/50
+(continuous) and 25 (discrete) runs were identical to `hip.noise.go`, including hashes of all final
+weights; a per-cycle trace confirmed the shifted cosine gate.
+
+**Finding: discrete theta ignores the shift.** `thetaEC` returns the fixed step for `ThetaKCA1 < 0`,
+so jitter has no effect there. Lorine's write-up describes a newer version that shifts the discrete
+gate. Setting `ThetaKCA1 = ThetaKDG = 1000` (a near-step tanh gate, which wraps around the trial
+because the cosine is periodic) matches discrete theta at jitter 0 and reproduces her discrete results
+(`ch7/hip/results/jitter`, n = 100 per cell):
+
+| Jitter | Near-discrete AB / AC | Continuous AB / AC |
+|---|---|---|
+| 0 | 0.63 / 1.00 | 0.50 / 1.00 |
+| 10 | 0.63 / 1.00 | 0.50 / 0.99 |
+| 25 | 0.58 / 1.00 | 0.47 / 0.98 |
+| 50 | 0.24 / 0.84 | 0.29 / 0.63 |
+
+**Robustness to timing** (decided by the student; the AI proposed measures and made the figures).
+Lipschitz and total-variation estimates over cycles 25–73 did not separate the rules. The final
+figures are:
+
+- `sensitivity_profile`: |change in AB retained| per cycle between neighbouring timings. XCal's
+  steepest change is 0.042 vs 0.085 for snapshot (continuous) and 0.052 vs 0.081 (discrete). A claim
+  that XCal's sensitive regions are narrower was dropped because bar width depends on sweep spacing.
+- `theta_effect_2part`: mean |discrete − continuous| over timings before cycle 75 is 0.046 for XCal vs
+  0.079 for snapshot (paired bootstrap difference −0.032, 95% CI −0.049 to −0.009). The range and the
+  absolute value were chosen after seeing the data.
+
+**Implementation decisions taken by the AI:** the k = 1000 stand-in for discrete jitter; bootstrap
+over seeds for all derived measures; XCal points plotted at cycle 99 − MTau (`sensitivity_profile`
+uses 98 − MTau, the snapshot pairing used to design the sweep).

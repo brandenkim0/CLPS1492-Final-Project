@@ -198,6 +198,8 @@ type Config struct {
 
 	// ThetaJitterCA1 is the maximum random CA1 theta phase shift per AC training trial, in cycles.
 	// Only affects the cosine gate (ThetaKCA1 >= 0): discrete theta ignores the shift.
+	// For jitter on a discrete-like gate, use ThetaKCA1 = ThetaKDG = 1000 (a near-step
+	// tanh gate that matches discrete theta at jitter 0).
 	ThetaJitterCA1 float32 `default:"0" min:"0"`
 
 	// ThetaKDG is the sharpness of the DG -> CA3 gate's rising edge

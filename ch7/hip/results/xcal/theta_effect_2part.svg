@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="545" viewBox="0 0 1180 545" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1180" height="545" fill="#fcfcfb"/>
+<text x="20" y="30" font-size="19" font-weight="600" fill="#1f1f1d">Theta effect on AB retention: discrete − continuous</text>
+<text x="85" y="138" font-size="15" font-weight="600" fill="#1f1f1d">A. Theta effect at each timing</text>
+<text x="20" y="51" font-size="12.5" fill="#5f5e5a">Paired by seed, n = 100 per point, mean ± 95% CI. Above 0 = discrete retains more AB. Axis clipped at −0.2.</text>
+<text x="20" y="69" font-size="12.5" fill="#5f5e5a">Snapshot: ActQ1 = ActM = cycle x. XCal at cycle 99 − MTau (MTau 120, 160 not shown). Original rule (25/75): +0.132 ± 0.042 (95% CI).</text>
+<line x1="20" y1="100" x2="48" y2="100" stroke="#1b8fb0" stroke-width="2"/><circle cx="34" cy="100" r="4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"/>
+<text x="56" y="104" font-size="12.5" fill="#1f1f1d">XCal (AvgM)</text>
+<line x1="180" y1="100" x2="208" y2="100" stroke="#e46f6f" stroke-width="2"/><circle cx="194" cy="100" r="4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"/>
+<text x="216" y="104" font-size="12.5" fill="#1f1f1d">Snapshot</text>
+<line x1="85" y1="450.0" x2="725" y2="450.0" stroke="#e4e2dd"/>
+<text x="77" y="454.0" font-size="11" text-anchor="end" fill="#5f5e5a">-0.2</text>
+<line x1="85" y1="390.0" x2="725" y2="390.0" stroke="#e4e2dd"/>
+<text x="77" y="394.0" font-size="11" text-anchor="end" fill="#5f5e5a">-0.1</text>
+<line x1="85" y1="330.0" x2="725" y2="330.0" stroke="#e4e2dd"/>
+<text x="77" y="334.0" font-size="11" text-anchor="end" fill="#5f5e5a">0</text>
+<line x1="85" y1="270.0" x2="725" y2="270.0" stroke="#e4e2dd"/>
+<text x="77" y="274.0" font-size="11" text-anchor="end" fill="#5f5e5a">+0.1</text>
+<line x1="85" y1="210.0" x2="725" y2="210.0" stroke="#e4e2dd"/>
+<text x="77" y="214.0" font-size="11" text-anchor="end" fill="#5f5e5a">+0.2</text>
+<line x1="85" y1="150.0" x2="725" y2="150.0" stroke="#e4e2dd"/>
+<text x="77" y="154.0" font-size="11" text-anchor="end" fill="#5f5e5a">+0.3</text>
+<rect x="569.8" y="150" width="155.2" height="300" fill="#8a8984" fill-opacity="0.13"/>
+<text x="647.4" y="166" font-size="11" font-weight="600" text-anchor="middle" fill="#5f5e5a">Plus phase (discrete theta)</text>
+<text x="647.4" y="180" font-size="10.5" text-anchor="middle" fill="#5f5e5a">minus snapshot / AvgM centre</text>
+<text x="647.4" y="193" font-size="10.5" text-anchor="middle" fill="#5f5e5a">falls after the guess</text>
+<clipPath id="plot"><rect x="85" y="150" width="640" height="300"/></clipPath>
+<line x1="85.0" y1="150" x2="85.0" y2="450" stroke="#e4e2dd"/>
+<text x="85.0" y="466" font-size="11" text-anchor="middle" fill="#1f1f1d">0</text>
+<line x1="246.6" y1="150" x2="246.6" y2="450" stroke="#e4e2dd"/>
+<text x="246.6" y="466" font-size="11" text-anchor="middle" fill="#1f1f1d">25</text>
+<line x1="408.2" y1="150" x2="408.2" y2="450" stroke="#e4e2dd"/>
+<text x="408.2" y="466" font-size="11" text-anchor="middle" fill="#1f1f1d">50</text>
+<line x1="569.8" y1="150" x2="569.8" y2="450" stroke="#e4e2dd"/>
+<text x="569.8" y="466" font-size="11" text-anchor="middle" fill="#1f1f1d">75</text>
+<line x1="725.0" y1="150" x2="725.0" y2="450" stroke="#e4e2dd"/>
+<text x="725.0" y="466" font-size="11" text-anchor="middle" fill="#1f1f1d">99</text>
+<text x="85.0" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">99</text>
+<text x="143.2" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">90</text>
+<text x="253.1" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">73</text>
+<text x="337.1" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">60</text>
+<text x="401.8" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">50</text>
+<text x="466.4" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">40</text>
+<text x="531.1" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">30</text>
+<text x="563.4" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">25</text>
+<text x="595.7" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">20</text>
+<text x="628.0" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">15</text>
+<text x="660.4" y="483" font-size="10" text-anchor="middle" fill="#5f5e5a">10</text>
+<text x="77" y="466" font-size="10" text-anchor="end" fill="#5f5e5a">cycle</text>
+<text x="77" y="483" font-size="10" text-anchor="end" fill="#5f5e5a">MTau</text>
+<text x="405.0" y="505" font-size="12" text-anchor="middle" fill="#5f5e5a">minus-phase time in trial (earlier ← → later)</text>
+<text transform="translate(35,300.0) rotate(-90)" font-size="12" text-anchor="middle" fill="#5f5e5a">AB retained, discrete − continuous</text>
+<line x1="85" y1="330.0" x2="725" y2="330.0" stroke="#1f1f1d" stroke-width="1.3"/>
+<polyline clip-path="url(#plot)" fill="none" stroke="#e46f6f" stroke-width="2" points="85.0,267.6 117.3,288.0 182.0,295.8 246.6,232.8 330.7,226.2 395.3,312.6 459.9,316.8 524.6,292.2 556.9,312.6 589.2,649.2 621.6,643.8 653.9,403.8"/>
+<circle cx="85.0" cy="267.6" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 0: discrete − continuous +0.104 ± 0.028 (95% CI)</title></circle>
+<path d="M85.0,284.5V250.7M81.0,284.5H89.0M81.0,250.7H89.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 0: discrete − continuous +0.104 ± 0.028 (95% CI)</title></path>
+<circle cx="117.3" cy="288.0" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 5: discrete − continuous +0.070 ± 0.028 (95% CI)</title></circle>
+<path d="M117.3,304.5V271.5M113.3,304.5H121.3M113.3,271.5H121.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 5: discrete − continuous +0.070 ± 0.028 (95% CI)</title></path>
+<circle cx="182.0" cy="295.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 15: discrete − continuous +0.057 ± 0.049 (95% CI)</title></circle>
+<path d="M182.0,325.2V266.4M178.0,325.2H186.0M178.0,266.4H186.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 15: discrete − continuous +0.057 ± 0.049 (95% CI)</title></path>
+<circle cx="246.6" cy="232.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 25: discrete − continuous +0.162 ± 0.053 (95% CI)</title></circle>
+<path d="M246.6,264.6V201.0M242.6,264.6H250.6M242.6,201.0H250.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 25: discrete − continuous +0.162 ± 0.053 (95% CI)</title></path>
+<circle cx="330.7" cy="226.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 38: discrete − continuous +0.173 ± 0.046 (95% CI)</title></circle>
+<path d="M330.7,253.6V198.8M326.7,253.6H334.7M326.7,198.8H334.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 38: discrete − continuous +0.173 ± 0.046 (95% CI)</title></path>
+<circle cx="395.3" cy="312.6" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 48: discrete − continuous +0.029 ± 0.043 (95% CI)</title></circle>
+<path d="M395.3,338.2V287.0M391.3,338.2H399.3M391.3,287.0H399.3" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 48: discrete − continuous +0.029 ± 0.043 (95% CI)</title></path>
+<circle cx="459.9" cy="316.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 58: discrete − continuous +0.022 ± 0.040 (95% CI)</title></circle>
+<path d="M459.9,341.1V292.5M455.9,341.1H463.9M455.9,292.5H463.9" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 58: discrete − continuous +0.022 ± 0.040 (95% CI)</title></path>
+<circle cx="524.6" cy="292.2" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 68: discrete − continuous +0.063 ± 0.042 (95% CI)</title></circle>
+<path d="M524.6,317.2V267.2M520.6,317.2H528.6M520.6,267.2H528.6" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 68: discrete − continuous +0.063 ± 0.042 (95% CI)</title></path>
+<circle cx="556.9" cy="312.6" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 73: discrete − continuous +0.029 ± 0.051 (95% CI)</title></circle>
+<path d="M556.9,343.1V282.1M552.9,343.1H560.9M552.9,282.1H560.9" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 73: discrete − continuous +0.029 ± 0.051 (95% CI)</title></path>
+<path d="M583.2,436.0H595.2L589.2,447.0Z" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 78: discrete − continuous -0.532 ± 0.038 (95% CI) (off scale)</title></path>
+<text x="589.2" y="431.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1f1f1d">-0.53</text>
+<path d="M615.6,436.0H627.6L621.6,447.0Z" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 83: discrete − continuous -0.523 ± 0.032 (95% CI) (off scale)</title></path>
+<text x="621.6" y="431.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1f1f1d">-0.52</text>
+<circle cx="653.9" cy="403.8" r="3.4" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2"><title>snapshot at cycle 88: discrete − continuous -0.123 ± 0.023 (95% CI)</title></circle>
+<path d="M653.9,417.7V389.9M649.9,417.7H657.9M649.9,389.9H657.9" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>snapshot at cycle 88: discrete − continuous -0.123 ± 0.023 (95% CI)</title></path>
+<polyline clip-path="url(#plot)" fill="none" stroke="#1b8fb0" stroke-width="2" points="85.0,329.4 143.2,319.8 253.1,317.4 337.1,315.6 401.8,264.6 466.4,288.6 531.1,289.8 563.4,292.2 595.7,289.8 628.0,301.8 660.4,363.0"/>
+<circle cx="85.0" cy="329.4" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 99 (cycle 0): discrete − continuous +0.001 ± 0.046 (95% CI)</title></circle>
+<path d="M85.0,357.0V301.8M81.0,357.0H89.0M81.0,301.8H89.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 99 (cycle 0): discrete − continuous +0.001 ± 0.046 (95% CI)</title></path>
+<circle cx="143.2" cy="319.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 90 (cycle 9): discrete − continuous +0.017 ± 0.050 (95% CI)</title></circle>
+<path d="M143.2,349.6V290.0M139.2,349.6H147.2M139.2,290.0H147.2" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 90 (cycle 9): discrete − continuous +0.017 ± 0.050 (95% CI)</title></path>
+<circle cx="253.1" cy="317.4" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 73 (cycle 26): discrete − continuous +0.021 ± 0.044 (95% CI)</title></circle>
+<path d="M253.1,343.7V291.1M249.1,343.7H257.1M249.1,291.1H257.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 73 (cycle 26): discrete − continuous +0.021 ± 0.044 (95% CI)</title></path>
+<circle cx="337.1" cy="315.6" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 60 (cycle 39): discrete − continuous +0.024 ± 0.054 (95% CI)</title></circle>
+<path d="M337.1,347.7V283.5M333.1,347.7H341.1M333.1,283.5H341.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 60 (cycle 39): discrete − continuous +0.024 ± 0.054 (95% CI)</title></path>
+<circle cx="401.8" cy="264.6" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 50 (cycle 49): discrete − continuous +0.109 ± 0.041 (95% CI)</title></circle>
+<path d="M401.8,289.3V239.9M397.8,289.3H405.8M397.8,239.9H405.8" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 50 (cycle 49): discrete − continuous +0.109 ± 0.041 (95% CI)</title></path>
+<circle cx="466.4" cy="288.6" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 40 (cycle 59): discrete − continuous +0.069 ± 0.045 (95% CI)</title></circle>
+<path d="M466.4,315.3V261.9M462.4,315.3H470.4M462.4,261.9H470.4" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 40 (cycle 59): discrete − continuous +0.069 ± 0.045 (95% CI)</title></path>
+<circle cx="531.1" cy="289.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 30 (cycle 69): discrete − continuous +0.067 ± 0.051 (95% CI)</title></circle>
+<path d="M531.1,320.1V259.5M527.1,320.1H535.1M527.1,259.5H535.1" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 30 (cycle 69): discrete − continuous +0.067 ± 0.051 (95% CI)</title></path>
+<circle cx="563.4" cy="292.2" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 25 (cycle 74): discrete − continuous +0.063 ± 0.042 (95% CI)</title></circle>
+<path d="M563.4,317.2V267.2M559.4,317.2H567.4M559.4,267.2H567.4" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 25 (cycle 74): discrete − continuous +0.063 ± 0.042 (95% CI)</title></path>
+<circle cx="595.7" cy="289.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 20 (cycle 79): discrete − continuous +0.067 ± 0.034 (95% CI)</title></circle>
+<path d="M595.7,310.0V269.6M591.7,310.0H599.7M591.7,269.6H599.7" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 20 (cycle 79): discrete − continuous +0.067 ± 0.034 (95% CI)</title></path>
+<circle cx="628.0" cy="301.8" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 15 (cycle 84): discrete − continuous +0.047 ± 0.029 (95% CI)</title></circle>
+<path d="M628.0,319.4V284.2M624.0,319.4H632.0M624.0,284.2H632.0" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 15 (cycle 84): discrete − continuous +0.047 ± 0.029 (95% CI)</title></path>
+<circle cx="660.4" cy="363.0" r="3.4" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2"><title>XCal MTau 10 (cycle 89): discrete − continuous -0.055 ± 0.023 (95% CI)</title></circle>
+<path d="M660.4,376.6V349.4M656.4,376.6H664.4M656.4,349.4H664.4" stroke="#1f1f1d" stroke-width="1.2" fill="none"><title>XCal MTau 10 (cycle 89): discrete − continuous -0.055 ± 0.023 (95% CI)</title></path>
+<text x="800" y="138" font-size="15" font-weight="600" fill="#1f1f1d">B. Average theta effect</text>
+<text x="800" y="156" font-size="11.5" fill="#5f5e5a">mean |discrete − continuous| over timings before 75</text>
+<text x="800" y="171" font-size="11.5" fill="#5f5e5a">(lower = less affected by theta); 95% bootstrap CI over seeds</text>
+<line x1="860" y1="450.0" x2="1110" y2="450.0" stroke="#e4e2dd"/>
+<text x="852" y="454.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.00</text>
+<line x1="860" y1="407.5" x2="1110" y2="407.5" stroke="#e4e2dd"/>
+<text x="852" y="411.5" font-size="11" text-anchor="end" fill="#5f5e5a">0.02</text>
+<line x1="860" y1="365.0" x2="1110" y2="365.0" stroke="#e4e2dd"/>
+<text x="852" y="369.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.04</text>
+<line x1="860" y1="322.5" x2="1110" y2="322.5" stroke="#e4e2dd"/>
+<text x="852" y="326.5" font-size="11" text-anchor="end" fill="#5f5e5a">0.06</text>
+<line x1="860" y1="280.0" x2="1110" y2="280.0" stroke="#e4e2dd"/>
+<text x="852" y="284.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.08</text>
+<line x1="860" y1="237.5" x2="1110" y2="237.5" stroke="#e4e2dd"/>
+<text x="852" y="241.5" font-size="11" text-anchor="end" fill="#5f5e5a">0.10</text>
+<line x1="860" y1="195.0" x2="1110" y2="195.0" stroke="#e4e2dd"/>
+<text x="852" y="199.0" font-size="11" text-anchor="end" fill="#5f5e5a">0.12</text>
+<line x1="860" y1="450" x2="1110" y2="450" stroke="#1f1f1d"/>
+<text transform="translate(812,322.5) rotate(-90)" font-size="12" text-anchor="middle" fill="#5f5e5a">mean |Δ AB retained|</text>
+<path d="M935.0,370.8V309.5M928.0,370.8H942.0M928.0,309.5H942.0" stroke="#1b8fb0" stroke-width="2.2" fill="none"/>
+<circle cx="935.0" cy="351.5" r="6.5" fill="#1b8fb0" stroke="#1b8fb0" stroke-width="2.5"/>
+<text x="949.0" y="355.5" font-size="12.5" fill="#1f1f1d">0.046</text>
+<text x="935.0" y="468" font-size="13" font-weight="600" text-anchor="middle" fill="#1b8fb0">XCal</text>
+<text x="935.0" y="484" font-size="11" text-anchor="middle" fill="#5f5e5a">8 timings</text>
+<path d="M1035.0,310.0V250.2M1028.0,310.0H1042.0M1028.0,250.2H1042.0" stroke="#e46f6f" stroke-width="2.2" fill="none"/>
+<circle cx="1035.0" cy="282.6" r="6.5" fill="#fcfcfb" stroke="#e46f6f" stroke-width="2.5"/>
+<text x="1049.0" y="286.6" font-size="12.5" fill="#1f1f1d">0.079</text>
+<text x="1035.0" y="468" font-size="13" font-weight="600" text-anchor="middle" fill="#e46f6f">Snapshot</text>
+<text x="1035.0" y="484" font-size="11" text-anchor="middle" fill="#5f5e5a">9 timings</text>
+<text x="800" y="512" font-size="12.5" font-weight="600" fill="#1f1f1d">Paired XCal − snapshot: -0.032 [-0.049, -0.009]</text>
+</svg>
