@@ -32,7 +32,7 @@ The output has the columns `cond, kCA1, kDG, xcal, mtau, minusQ1, minusM, run, l
 
 | Data file | Command settings |
 |---|---|
-| `theta_n100/theta_runs.csv` (Branden, paper Fig. 9) | `HIP_SET=theta HIP_RUNS=100` |
+| `theta_n100/abmem_all_runs.csv` (Branden's runs, paper Fig. 9) | `HIP_SET=theta HIP_RUNS=100` reproduces all 700 runs exactly (conditions are named `both_k<k>` instead of `disc`, `cos`, `k1`, ...) |
 | `n100/sweep_runs.csv` | `HIP_SET=sweep HIP_RUNS=100` |
 | `sweep_runs.csv` (10-run pilot) | `HIP_SET=sweep HIP_RUNS=10` (the pilot had no k = 0 conditions) |
 | `n100/grid_runs.csv` | `HIP_SET=grid HIP_RUNS=100` |
